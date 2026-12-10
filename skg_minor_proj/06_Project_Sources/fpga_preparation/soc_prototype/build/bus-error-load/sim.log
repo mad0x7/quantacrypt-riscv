@@ -1,0 +1,9 @@
+Checking CPU-visible NTT access exception
+PASS: expected CPU access exception cause=00000005
+ALL TESTS PASSED
+Boot 1 passed after 633062 clocks.
+Checking CPU-visible NTT access exception
+PASS: expected CPU access exception cause=00000005
+ALL TESTS PASSED
+Boot 2 passed after 633062 clocks.
+PASS: two successful Ibex boots, including reset with retained RAM.

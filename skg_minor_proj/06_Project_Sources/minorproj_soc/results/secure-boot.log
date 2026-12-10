@@ -1,0 +1,84 @@
+Running: /tmp/minorproj_soc/build/sim/local_quantacrypt_secure_soc_1.0/sim-verilator/Vsecure_sim_top /tmp/minorproj_soc/build/firmware/flash/valid.bin PASS /tmp/minorproj_soc/build/firmware/flash/storage.bin STORAGE /tmp/minorproj_soc/build/firmware/flash/valid.bin PASS /tmp/minorproj_soc/build/firmware/flash/digest.bin DIGEST /tmp/minorproj_soc/build/firmware/flash/format.bin FORMAT /tmp/minorproj_soc/build/firmware/flash/length.bin FORMAT /tmp/minorproj_soc/build/firmware/flash/ecdsa.bin ECDSA /tmp/minorproj_soc/build/firmware/flash/mldsa.bin MLDSA /tmp/minorproj_soc/build/firmware/flash/rollback.bin ROLLBACK /tmp/minorproj_soc/build/firmware/flash/policy.bin POLICY /tmp/minorproj_soc/build/firmware/flash/counter.bin STORAGE /tmp/minorproj_soc/build/firmware/flash/tag.bin STORAGE /tmp/minorproj_soc/build/firmware/flash/record-length.bin STORAGE
+CASE /tmp/minorproj_soc/build/firmware/flash/valid.bin expected PASS
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a45e driver=0x000000000004653b map_clear=0x0000000000030808
+HMAC AND AES OK
+HANDOFF
+PAYLOAD PASS
+PASS after 68865231 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/storage.bin expected STORAGE
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a45e driver=0x000000000004653b map_clear=0x0000000000030808
+REJECT STORAGE
+PASS after 68793115 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/valid.bin expected PASS
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a45e driver=0x000000000004653b map_clear=0x0000000000030808
+HMAC AND AES OK
+HANDOFF
+PAYLOAD PASS
+PASS after 68865231 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/digest.bin expected DIGEST
+SECURE BOOT
+REJECT DIGEST
+PASS after 767134 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/format.bin expected FORMAT
+SECURE BOOT
+REJECT FORMAT
+PASS after 471832 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/length.bin expected FORMAT
+SECURE BOOT
+REJECT FORMAT
+PASS after 471822 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/ecdsa.bin expected ECDSA
+SECURE BOOT
+SHA256 OK
+REJECT ECDSA
+PASS after 61909839 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/mldsa.bin expected MLDSA
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+REJECT MLDSA
+PASS after 68336840 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/rollback.bin expected ROLLBACK
+SECURE BOOT
+REJECT ROLLBACK
+PASS after 476196 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/policy.bin expected POLICY
+SECURE BOOT
+REJECT POLICY
+PASS after 471830 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/counter.bin expected STORAGE
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a45e driver=0x000000000004653b map_clear=0x0000000000030808
+REJECT STORAGE
+PASS after 68793115 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/tag.bin expected STORAGE
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a45e driver=0x000000000004653b map_clear=0x0000000000030808
+REJECT STORAGE
+PASS after 68793115 clocks
+CASE /tmp/minorproj_soc/build/firmware/flash/record-length.bin expected STORAGE
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a45e driver=0x000000000004653b map_clear=0x0000000000030808
+REJECT STORAGE
+PASS after 68689340 clocks

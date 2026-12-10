@@ -1,0 +1,71 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 20-oct-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Mon Nov 16 17:13:47 2026
+# Process ID         : 173224
+# Current directory  : /home/shaunak08/minor_project_fpga/ntt_accelerator_standalone
+# Command line       : vivado -mode batch -source fpga/scripts/preflight.tcl -log build/linux_preflight.log -journal build/linux_preflight.jou
+# Log file           : /home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/linux_preflight.log
+# Journal file       : /home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/linux_preflight.jou
+# Running On         : SKG-DELL
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 155H
+# CPU Frequency      : 1847.801 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 22
+# Host memory        : 15645 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 19940 MB
+# Available Virtual  : 10182 MB
+#-----------------------------------------------------------
+source fpga/scripts/preflight.tcl
+# source [file join [file dirname [info script]] common.tcl]
+## set ntt_root [file dirname [file dirname [file dirname [info script]]]]
+## if {[file pathtype $ntt_root] ne "absolute"} { set ntt_root [file join [pwd] $ntt_root] }
+## set ntt_part xc7a100tcsg324-1
+## set ntt_top ntt_fpga_top
+## set ntt_sources {}
+## set source_list [open [file join $ntt_root rtl files.f] r]
+## foreach line [split [read $source_list] \n] {
+##     set line [string trim $line]
+##     if {$line ne "" && ![string match {#*} $line]} {
+##         lappend ntt_sources [file join $ntt_root $line]
+##     }
+## }
+## close $source_list
+## foreach name {ntt_uart_rx.sv ntt_uart_tx.sv ntt_uart_bridge.sv ntt_fpga_clock_reset.sv ntt_fpga_top.sv} {
+##     lappend ntt_sources [file join $ntt_root fpga rtl $name]
+## }
+## set ntt_xdc [file join $ntt_root fpga constraints arty_a7_100t.xdc]
+## proc ntt_write_text {path value} {
+##     set channel [open $path w]
+##     puts $channel $value
+##     close $channel
+## }
+## proc ntt_check_sources {} {
+##     global ntt_sources ntt_xdc ntt_part
+##     foreach path [concat $ntt_sources [list $ntt_xdc]] {
+##         if {![file isfile $path]} { error "Required source is missing: $path" }
+##     }
+##     if {[llength [get_parts -quiet $ntt_part]] != 1} {
+##         error "Part $ntt_part is unavailable. Add Artix-7 device support using the Vivado installer."
+##     }
+## }
+# if {[catch {ntt_check_sources} message]} {
+#     puts stderr "NTT_PREFLIGHT_FAILED: $message"
+#     exit 1
+# }
+# puts "Vivado: [version -short]"
+Vivado: 2026.1
+# puts "Part available: $ntt_part"
+Part available: xc7a100tcsg324-1
+# puts "Sources present: [llength $ntt_sources] RTL files and board XDC"
+Sources present: 10 RTL files and board XDC
+# puts "NTT_PREFLIGHT_PASS (no synthesis, simulation, timing, or board programming performed)"
+NTT_PREFLIGHT_PASS (no synthesis, simulation, timing, or board programming performed)
+# exit 0
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 16 17:13:49 2026...

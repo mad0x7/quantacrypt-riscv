@@ -1,0 +1,357 @@
+{
+  "prepared_local_date": "2026-11-15",
+  "lab_local_date": "2026-11-16",
+  "board": "Digilent Arty A7-100T",
+  "part": "xc7a100tcsg324-1",
+  "target_clock_mhz": 25,
+  "status": "SIMULATION_VERIFIED_AWAITING_VIVADO_AND_BOARD",
+  "hdl_testbenches": [
+    {
+      "testbench": "tb_modmul",
+      "status": "PASS",
+      "report": "build/verification_report.json",
+      "log": "build/logs/simulate_tb_modmul.log",
+      "success_marker": "PASS tb_modmul: 17123 pipeline results, 20142 add/sub/full-width reductions",
+      "source_audit": [
+        {
+          "file": "rtl/ntt_pkg.sv",
+          "recorded_sha256": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+          "current_sha256": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_modmul.sv",
+          "recorded_sha256": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+          "current_sha256": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_twiddle_rom.sv",
+          "recorded_sha256": "12d0e5c7851a7946b614e411c91c1fea6d4013df82c6be19a59ca2a415cebbb2",
+          "current_sha256": "1908000771bcaf750743d1630fae408f790e19919ba0bc73c77be968532aa869",
+          "match": "IDENTICAL_TEXT_CRLF_TO_LF_ONLY"
+        },
+        {
+          "file": "rtl/ntt_accelerator.sv",
+          "recorded_sha256": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+          "current_sha256": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_mmio.sv",
+          "recorded_sha256": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+          "current_sha256": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+          "match": "EXACT"
+        },
+        {
+          "file": "tb/tb_modmul.sv",
+          "recorded_sha256": "fe6c8103cb34206a4c4c58bc9e74b8b19e8331c80f5b21a4171f7e8657f6d28f",
+          "current_sha256": "fe6c8103cb34206a4c4c58bc9e74b8b19e8331c80f5b21a4171f7e8657f6d28f",
+          "match": "EXACT"
+        }
+      ]
+    },
+    {
+      "testbench": "tb_ntt_accelerator",
+      "status": "PASS",
+      "report": "build/verification_report.json",
+      "log": "build/logs/simulate_tb_ntt_accelerator.log",
+      "success_marker": "PASS tb_ntt_accelerator: 33 complete transforms; sharewise/vector correctness, fixed traces, protocol and zeroization",
+      "source_audit": [
+        {
+          "file": "rtl/ntt_pkg.sv",
+          "recorded_sha256": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+          "current_sha256": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_modmul.sv",
+          "recorded_sha256": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+          "current_sha256": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_twiddle_rom.sv",
+          "recorded_sha256": "12d0e5c7851a7946b614e411c91c1fea6d4013df82c6be19a59ca2a415cebbb2",
+          "current_sha256": "1908000771bcaf750743d1630fae408f790e19919ba0bc73c77be968532aa869",
+          "match": "IDENTICAL_TEXT_CRLF_TO_LF_ONLY"
+        },
+        {
+          "file": "rtl/ntt_accelerator.sv",
+          "recorded_sha256": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+          "current_sha256": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_mmio.sv",
+          "recorded_sha256": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+          "current_sha256": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+          "match": "EXACT"
+        },
+        {
+          "file": "tb/tb_ntt_accelerator.sv",
+          "recorded_sha256": "f5ba9953ffb9c46d340293d12cfb744565709e0a537d84ab71feb9a34455e1cb",
+          "current_sha256": "f5ba9953ffb9c46d340293d12cfb744565709e0a537d84ab71feb9a34455e1cb",
+          "match": "EXACT"
+        }
+      ]
+    },
+    {
+      "testbench": "tb_mmio",
+      "status": "PASS",
+      "report": "build/verification_report.json",
+      "log": "build/logs/simulate_tb_mmio.log",
+      "success_marker": "PASS tb_mmio: 14514 checked responses, forward/inverse and protocol recovery",
+      "source_audit": [
+        {
+          "file": "rtl/ntt_pkg.sv",
+          "recorded_sha256": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+          "current_sha256": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_modmul.sv",
+          "recorded_sha256": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+          "current_sha256": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_twiddle_rom.sv",
+          "recorded_sha256": "12d0e5c7851a7946b614e411c91c1fea6d4013df82c6be19a59ca2a415cebbb2",
+          "current_sha256": "1908000771bcaf750743d1630fae408f790e19919ba0bc73c77be968532aa869",
+          "match": "IDENTICAL_TEXT_CRLF_TO_LF_ONLY"
+        },
+        {
+          "file": "rtl/ntt_accelerator.sv",
+          "recorded_sha256": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+          "current_sha256": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_mmio.sv",
+          "recorded_sha256": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+          "current_sha256": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+          "match": "EXACT"
+        },
+        {
+          "file": "tb/tb_mmio.sv",
+          "recorded_sha256": "2dca525e7e8602c3a83e715d5729afe2655afff450fdf3e8968722f4e807a9f1",
+          "current_sha256": "2dca525e7e8602c3a83e715d5729afe2655afff450fdf3e8968722f4e807a9f1",
+          "match": "EXACT"
+        }
+      ]
+    },
+    {
+      "testbench": "tb_ntt_uart_bridge",
+      "status": "PASS",
+      "report": "build/fpga/fpga_verification_report.json",
+      "log": "build/fpga/logs/simulate_tb_ntt_uart_bridge.log",
+      "success_marker": "PASS tb_ntt_uart_bridge: 2091 serial responses, 2080 MMIO edges, forward/inverse lanes, corruption/timeouts/reset",
+      "source_audit": [
+        {
+          "file": "rtl/ntt_pkg.sv",
+          "recorded_sha256": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+          "current_sha256": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_modmul.sv",
+          "recorded_sha256": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+          "current_sha256": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_twiddle_rom.sv",
+          "recorded_sha256": "1908000771bcaf750743d1630fae408f790e19919ba0bc73c77be968532aa869",
+          "current_sha256": "1908000771bcaf750743d1630fae408f790e19919ba0bc73c77be968532aa869",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_accelerator.sv",
+          "recorded_sha256": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+          "current_sha256": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_mmio.sv",
+          "recorded_sha256": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+          "current_sha256": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/rtl/ntt_uart_rx.sv",
+          "recorded_sha256": "59326d05ce033f760929789a660714dc6feada05016cf3b118dd2564ce543976",
+          "current_sha256": "59326d05ce033f760929789a660714dc6feada05016cf3b118dd2564ce543976",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/rtl/ntt_uart_tx.sv",
+          "recorded_sha256": "e0e7ce0ca2f05164b6f4b8fd72be6f2cd2c5d0f40c9edbdcd5269c8aca6ead7f",
+          "current_sha256": "e0e7ce0ca2f05164b6f4b8fd72be6f2cd2c5d0f40c9edbdcd5269c8aca6ead7f",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/rtl/ntt_uart_bridge.sv",
+          "recorded_sha256": "4913448b233d972681f3ac7f5a2ede262f1e47d029d9a3bf7f4aeb0d5a4e89c8",
+          "current_sha256": "4913448b233d972681f3ac7f5a2ede262f1e47d029d9a3bf7f4aeb0d5a4e89c8",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/tb/tb_ntt_uart_bridge.sv",
+          "recorded_sha256": "0e9d81a6d177ca7e78e8d56abbaf117c0f62343ca5eb094222f9c4ba035686fd",
+          "current_sha256": "0e9d81a6d177ca7e78e8d56abbaf117c0f62343ca5eb094222f9c4ba035686fd",
+          "match": "EXACT"
+        }
+      ]
+    },
+    {
+      "testbench": "tb_ntt_uart_phy",
+      "status": "PASS",
+      "report": "build/fpga/fpga_verification_report.json",
+      "log": "build/fpga/logs/simulate_tb_ntt_uart_phy.log",
+      "success_marker": "PASS tb_ntt_uart_phy: 13 byte checks, production divisor 217, baud mismatch, glitch/break/framing/reset",
+      "source_audit": [
+        {
+          "file": "fpga/rtl/ntt_uart_rx.sv",
+          "recorded_sha256": "59326d05ce033f760929789a660714dc6feada05016cf3b118dd2564ce543976",
+          "current_sha256": "59326d05ce033f760929789a660714dc6feada05016cf3b118dd2564ce543976",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/rtl/ntt_uart_tx.sv",
+          "recorded_sha256": "e0e7ce0ca2f05164b6f4b8fd72be6f2cd2c5d0f40c9edbdcd5269c8aca6ead7f",
+          "current_sha256": "e0e7ce0ca2f05164b6f4b8fd72be6f2cd2c5d0f40c9edbdcd5269c8aca6ead7f",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/tb/tb_ntt_uart_phy.sv",
+          "recorded_sha256": "f4aa6c1955048d6340081d73759786349deb63f6bb6d8644badfb5bbb4f3e212",
+          "current_sha256": "f4aa6c1955048d6340081d73759786349deb63f6bb6d8644badfb5bbb4f3e212",
+          "match": "EXACT"
+        }
+      ]
+    },
+    {
+      "testbench": "tb_ntt_fpga_clock_reset",
+      "status": "PASS",
+      "report": "build/fpga/fpga_verification_tb_ntt_fpga_clock_reset.json",
+      "log": "build/fpga/logs/simulate_tb_ntt_fpga_clock_reset.log",
+      "success_marker": "PASS tb_ntt_fpga_clock_reset: 276 clock periods, startup/reset/lock-loss wiring (simplified primitives only)",
+      "source_audit": [
+        {
+          "file": "rtl/ntt_pkg.sv",
+          "recorded_sha256": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+          "current_sha256": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_modmul.sv",
+          "recorded_sha256": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+          "current_sha256": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_twiddle_rom.sv",
+          "recorded_sha256": "1908000771bcaf750743d1630fae408f790e19919ba0bc73c77be968532aa869",
+          "current_sha256": "1908000771bcaf750743d1630fae408f790e19919ba0bc73c77be968532aa869",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_accelerator.sv",
+          "recorded_sha256": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+          "current_sha256": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+          "match": "EXACT"
+        },
+        {
+          "file": "rtl/ntt_mmio.sv",
+          "recorded_sha256": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+          "current_sha256": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/rtl/ntt_uart_rx.sv",
+          "recorded_sha256": "59326d05ce033f760929789a660714dc6feada05016cf3b118dd2564ce543976",
+          "current_sha256": "59326d05ce033f760929789a660714dc6feada05016cf3b118dd2564ce543976",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/rtl/ntt_uart_tx.sv",
+          "recorded_sha256": "e0e7ce0ca2f05164b6f4b8fd72be6f2cd2c5d0f40c9edbdcd5269c8aca6ead7f",
+          "current_sha256": "e0e7ce0ca2f05164b6f4b8fd72be6f2cd2c5d0f40c9edbdcd5269c8aca6ead7f",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/rtl/ntt_uart_bridge.sv",
+          "recorded_sha256": "4913448b233d972681f3ac7f5a2ede262f1e47d029d9a3bf7f4aeb0d5a4e89c8",
+          "current_sha256": "4913448b233d972681f3ac7f5a2ede262f1e47d029d9a3bf7f4aeb0d5a4e89c8",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/rtl/ntt_fpga_clock_reset.sv",
+          "recorded_sha256": "ce5c23f56b2899f11f4b9ec02cb5e95861fbd9274f1f4c112fe8e993fe6f0f67",
+          "current_sha256": "ce5c23f56b2899f11f4b9ec02cb5e95861fbd9274f1f4c112fe8e993fe6f0f67",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/rtl/ntt_fpga_top.sv",
+          "recorded_sha256": "1564f566177de574b435040142993b165ece3b45aa1bf8e61a9ca22d528b447a",
+          "current_sha256": "1564f566177de574b435040142993b165ece3b45aa1bf8e61a9ca22d528b447a",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/tb/xilinx_clock_sim_models.sv",
+          "recorded_sha256": "78e1b4014888648c1200e84f1bafd53a73ecda16b3e55d8fbb2245d83365d0c1",
+          "current_sha256": "78e1b4014888648c1200e84f1bafd53a73ecda16b3e55d8fbb2245d83365d0c1",
+          "match": "EXACT"
+        },
+        {
+          "file": "fpga/tb/tb_ntt_fpga_clock_reset.sv",
+          "recorded_sha256": "5382b0e1719cf08669a81fdf0b98e930ee16aac25a92fbeb2d1f4e4cf1f91b80",
+          "current_sha256": "5382b0e1719cf08669a81fdf0b98e930ee16aac25a92fbeb2d1f4e4cf1f91b80",
+          "match": "EXACT"
+        }
+      ]
+    }
+  ],
+  "host_tests": {
+    "status": "PASS",
+    "test_count": 8,
+    "log": "build/fpga/logs/host_unit_tests.log",
+    "source_audit": [
+      {
+        "file": "fpga/host/ntt_fpga.py",
+        "recorded_sha256": "f4a8e49eff7490a7a86cf073ac52a7f286e0b3730daac0c919a7cd61cc09d525",
+        "current_sha256": "f4a8e49eff7490a7a86cf073ac52a7f286e0b3730daac0c919a7cd61cc09d525",
+        "match": "EXACT"
+      },
+      {
+        "file": "fpga/host/tests/test_host.py",
+        "recorded_sha256": "b939bd6eb19899ecb2b2a0426a8be56dd001bd08f17a2cf2e2e6d57f270b6bed",
+        "current_sha256": "b939bd6eb19899ecb2b2a0426a8be56dd001bd08f17a2cf2e2e6d57f270b6bed",
+        "match": "EXACT"
+      },
+      {
+        "file": "tools/reference_model.py",
+        "recorded_sha256": "b903fa24d0b7443dde654e4b92dbe8253bc4b21ecf9f458eb122accf122dfe6b",
+        "current_sha256": "b903fa24d0b7443dde654e4b92dbe8253bc4b21ecf9f458eb122accf122dfe6b",
+        "match": "EXACT"
+      }
+    ]
+  },
+  "core_reference_tests": {
+    "status": "PASS",
+    "test_count": 12,
+    "includes_compiled_c_reference": true,
+    "report": "build/verification_report.json"
+  },
+  "static_checks": {
+    "python_syntax": "PASS",
+    "powershell_parser": "PASS",
+    "tcl_structure_and_source_inventory": "PASS",
+    "local_documentation_links": "PASS"
+  },
+  "vivado_synthesis_implementation_timing": "NOT_RUN",
+  "physical_board_test": "NOT_RUN",
+  "provenance": "Icarus 12.0 was run by the user in WSL; the assistant inspected generated logs/reports and audited source hashes. Results are combined from separate runs, retaining the earlier overall FAIL and a later passing clock subset. No hardware RTL changed after its passing component tests.",
+  "rom_hash_note": "The old runner hashed the generated ROM before generation. CRLF->LF was verified as the only ROM byte difference; generators now emit stable LF and runners fingerprint the generated ROM after generation."
+}

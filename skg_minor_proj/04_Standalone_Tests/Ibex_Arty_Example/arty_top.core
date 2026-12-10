@@ -1,0 +1,31 @@
+CAPI=2:
+name: "local:ibex:arty_top:0.1"
+description: "Ibex on Digilent Arty A7"
+
+filesets:
+  files_rtl:
+    depend:
+      - lowrisc:ibex:ibex_top
+    files:
+      - arty_top.sv
+    file_type: systemVerilogSource
+  files_xdc:
+    files:
+      - arty.xdc
+    file_type: xdc
+
+parameters:
+  MEM_FILE:
+    datatype: str
+    paramtype: vlogparam
+    default: program.mem
+
+targets:
+  default:
+    default_tool: vivado
+    filesets: [files_rtl, files_xdc]
+    toplevel: arty_top
+    parameters: [MEM_FILE]
+    tools:
+      vivado:
+        part: xc7a35ticsg324-1L

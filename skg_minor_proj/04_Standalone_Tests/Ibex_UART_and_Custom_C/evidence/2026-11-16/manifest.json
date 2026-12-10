@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-16",
+  "timezone": "Asia/Kolkata",
+  "evidence": [
+    {
+      "file": "01_uart_original_firmware_pass.png",
+      "original_attachment_path": "/tmp/codex-clipboard-e66dc54c-70d0-4138-b796-05bbdc641ac7.png",
+      "caption": "User screenshot: original firmware UART output, startup/RAM-GPIO PASS/tick; desktop clock shows Nov 16 16:02.",
+      "size_bytes": 121623,
+      "sha256": "f0e0c330f0d24bbc27fcbe134675fba7a921926c321a6ea9c8404b2b45e126f7",
+      "copy_method": "Unmodified byte-for-byte copy of the user-provided attachment"
+    },
+    {
+      "file": "02_screen_trailing_backslash_error.png",
+      "original_attachment_path": "/tmp/codex-clipboard-098dd488-92ae-4973-9ca9-c0244ed023f5.png",
+      "caption": "User screenshot: screen command ending with backslash, continuation prompt and clear, then termination.",
+      "size_bytes": 30909,
+      "sha256": "1b4ff5c9f98b7197eaa2394a9c49512cc9b70d464917ca98ea5be2a62e299b5a",
+      "copy_method": "Unmodified byte-for-byte copy of the user-provided attachment"
+    },
+    {
+      "file": "03_screen_correct_command_termination.png",
+      "original_attachment_path": "/tmp/codex-clipboard-00c170e4-1981-404c-9d8d-983152fbdca8.png",
+      "caption": "User screenshot: correctly entered screen command still terminates; UART by-id link maps to ttyUSB1.",
+      "size_bytes": 32814,
+      "sha256": "b5af603905d846095b51d0e2b70efe3be6b81583d062efb3abc97848943bf75a",
+      "copy_method": "Unmodified byte-for-byte copy of the user-provided attachment"
+    }
+  ]
+}

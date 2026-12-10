@@ -1,0 +1,23 @@
+{
+  "scope": "physical_fpga_uart",
+  "status": "PASS",
+  "port": "/dev/ttyUSB1",
+  "action": "custom",
+  "baud": 115200,
+  "started_utc": "2026-11-16T13:05:26.882129+00:00",
+  "checks": [
+    {
+      "name": "design_identity",
+      "status": "PASS"
+    },
+    {
+      "name": "custom",
+      "status": "PASS",
+      "coefficients_per_share": 256,
+      "host_elapsed_seconds": 16.502,
+      "output_sha256": "75fce17cbdf5befd93a6c4662b06baf04f9d54916fc9e62e8f608896c4c443a4"
+    }
+  ],
+  "limitation": "Public functional tests; wall times include USB/UART/OS delays. No leakage or maximum-frequency claim.",
+  "finished_utc": "2026-11-16T13:05:43.510793+00:00"
+}

@@ -1,0 +1,3 @@
+INFO tb_ntt_fpga_clock_reset: starting clock/reset wiring regression
+PASS tb_ntt_fpga_clock_reset: 276 clock periods, startup/reset/lock-loss wiring (simplified primitives only)
+fpga/tb/tb_ntt_fpga_clock_reset.sv:74: $finish called at 11655000 (1ps)

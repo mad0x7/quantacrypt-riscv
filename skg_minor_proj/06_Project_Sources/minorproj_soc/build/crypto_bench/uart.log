@@ -1,0 +1,11 @@
+CRYPTO BENCH START
+MODE: SHA-256
+CLOCK_HZ: 50000000
+TEST SHA-256
+  MEASURE SHA-256 hash 3 B: 21478 cycles (429.56 us)
+  VALUE Digest of abc: ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+  CHECK Known abc digest: PASS
+  MEASURE SHA-256 stream 56 B (13 + 43): 42115 cycles (842.30 us)
+  CHECK Known digest at 56-byte padding boundary: PASS
+RESULT SHA-256: PASS
+CRYPTO BENCH PASSED

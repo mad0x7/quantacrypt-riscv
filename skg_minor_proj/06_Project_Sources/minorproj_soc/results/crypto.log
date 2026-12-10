@@ -1,0 +1,12 @@
+mkdir -p build/host
+gcc -std=c11 -O2 -Wall -Wextra -Werror -ffunction-sections -fdata-sections -fPIC -shared -Wl,--gc-sections,--version-script=encryption_algorithms/tests/api.map -Iencryption_algorithms/include -Iencryption_algorithms/vendor/p256-m encryption_algorithms/aes128_ctr/src/aes128_ctr.c encryption_algorithms/ecdsa_p256/src/ecdsa_p256.c encryption_algorithms/hmac_sha256/src/hmac_sha256.c encryption_algorithms/sha256/src/sha256.c encryption_algorithms/vendor/p256-m/p256-m.c -o build/host/crypto.so
+PYTHONPATH=encryption_algorithms/sha256/python python3 encryption_algorithms/tests/test_crypto.py
+test_aes128_ctr (__main__.CryptoTests.test_aes128_ctr) ... ok
+test_ecdsa_p256 (__main__.CryptoTests.test_ecdsa_p256) ... ok
+test_hmac_sha256 (__main__.CryptoTests.test_hmac_sha256) ... ok
+test_sha256 (__main__.CryptoTests.test_sha256) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.074s
+
+OK

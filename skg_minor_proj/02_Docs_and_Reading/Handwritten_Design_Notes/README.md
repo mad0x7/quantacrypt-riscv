@@ -1,0 +1,1 @@
+The original four-page notebook is unchanged. The numbered PNGs reproduce its handwriting in monochrome for reading without the note-taking app. The original is authoritative for ink styling and page layout.

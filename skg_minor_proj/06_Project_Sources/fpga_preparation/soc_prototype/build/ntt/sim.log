@@ -1,0 +1,59 @@
+Ibex-controlled BRAM NTT self-test clock_hz=25000000
+PASS: NTT case=00000000 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000001 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000002 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000003 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000004 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000005 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000006 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000007 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000008 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000009 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=0000000a inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=0000000b inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=0000000c inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=0000000d inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=0000000e inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=0000000f inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000010 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000011 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000012 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000013 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000014 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000015 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000016 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000017 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: timeout bound, mid-compute zeroize and checked recovery
+STACK used_bytes=0x00000000000000b8 reserve_bytes=0x00020000
+ALL TESTS PASSED
+Boot 1 passed after 13453750 clocks.
+Ibex-controlled BRAM NTT self-test clock_hz=25000000
+PASS: NTT case=00000000 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000001 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000002 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000003 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000004 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000005 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000006 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000007 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000008 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000009 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=0000000a inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=0000000b inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=0000000c inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=0000000d inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=0000000e inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=0000000f inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000010 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000011 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000012 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000013 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000014 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000015 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: NTT case=00000016 inverse=00000000 driver_cycles=0x000000000000a080
+PASS: NTT case=00000017 inverse=00000001 driver_cycles=0x000000000000a776
+PASS: timeout bound, mid-compute zeroize and checked recovery
+STACK used_bytes=0x00000000000000b8 reserve_bytes=0x00020000
+ALL TESTS PASSED
+Boot 2 passed after 13453750 clocks.
+PASS: two successful Ibex boots, including reset with retained RAM.

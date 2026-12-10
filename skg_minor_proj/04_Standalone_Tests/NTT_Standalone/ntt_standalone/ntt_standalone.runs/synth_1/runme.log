@@ -1,0 +1,474 @@
+
+*** Running vivado
+    with args -log ntt_fpga_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source ntt_fpga_top.tcl
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 20-oct-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Mon Nov 16 18:16:55 2026
+# Process ID         : 40154
+# Current directory  : /home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/synth_1
+# Command line       : vivado -log ntt_fpga_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ntt_fpga_top.tcl
+# Log file           : /home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/synth_1/ntt_fpga_top.vds
+# Journal file       : /home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/synth_1/vivado.jou
+# Running On         : SKG-DELL
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 155H
+# CPU Frequency      : 400.000 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 22
+# Host memory        : 15645 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 19940 MB
+# Available Virtual  : 13767 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Mon Nov 16 18:16:55 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source ntt_fpga_top.tcl -notrace
+Command: synth_design -top ntt_fpga_top -part xc7a100tcsg324-1 -directive AreaOptimized_medium -control_set_opt_threshold 1
+INFO: [Vivado_Tcl 97-128] Directive used for synth_design is: areaoptimized_medium
+INFO: [Vivado_Tcl 97-129] Option control_set_opt_threshold used for synth_design is: 1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 40196
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2387.027 ; gain = 517.031 ; free physical = 5224 ; free virtual = 11800
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ntt_fpga_top' [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/rtl/ntt_fpga_top.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'ntt_fpga_clock_reset' [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/rtl/ntt_fpga_clock_reset.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_BASE' [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:95844]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 1.000000e+01 - type: double 
+	Parameter CLKIN1_PERIOD bound to: 1.000000e+01 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 4.000000e+01 - type: double 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_BASE' (0#1) [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:95844]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'ntt_fpga_clock_reset' (0#1) [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/rtl/ntt_fpga_clock_reset.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ntt_uart_bridge' [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/rtl/ntt_uart_bridge.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'ntt_uart_rx' [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/rtl/ntt_uart_rx.sv:3]
+	Parameter CLK_HZ bound to: 25000000 - type: integer 
+	Parameter BAUD bound to: 115200 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ntt_uart_rx' (0#1) [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/rtl/ntt_uart_rx.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ntt_uart_tx' [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/rtl/ntt_uart_tx.sv:3]
+	Parameter CLK_HZ bound to: 25000000 - type: integer 
+	Parameter BAUD bound to: 115200 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ntt_uart_tx' (0#1) [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/rtl/ntt_uart_tx.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ntt_mmio' [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_mmio.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'ntt_accelerator' [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_accelerator.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'ntt_twiddle_rom' [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_twiddle_rom.sv:4]
+INFO: [Synth 8-226] default block is never used [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_twiddle_rom.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'ntt_twiddle_rom' (0#1) [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_twiddle_rom.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'ntt_modmul' [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_modmul.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'ntt_modmul' (0#1) [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_modmul.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'ntt_accelerator' (0#1) [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_accelerator.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'ntt_mmio' (0#1) [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_mmio.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'ntt_uart_bridge' (0#1) [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/rtl/ntt_uart_bridge.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'ntt_fpga_top' (0#1) [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/rtl/ntt_fpga_top.sv:2]
+WARNING: [Synth 8-7137] Register mem0_reg in module ntt_accelerator has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-7137] Register mem1_reg in module ntt_accelerator has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-4767] Trying to implement RAM 'mem0_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons. [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_accelerator.sv:141]
+Reason is one or more of the following :
+	1: RAM has multiple writes via different ports in same process. If RAM inferencing intended, write to one port per process. 
+	2: Invalid write to RAM. 
+	3: Invalid write to RAM. 
+	4: Found multiple writes to the RAM with same address. 
+	5: Invalid write to RAM. 
+	6: Invalid write to RAM. 
+	7: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+WARNING: [Synth 8-4767] Trying to implement RAM 'mem1_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons. [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_accelerator.sv:142]
+Reason is one or more of the following :
+	1: RAM has multiple writes via different ports in same process. If RAM inferencing intended, write to one port per process. 
+	2: Invalid write to RAM. 
+	3: Invalid write to RAM. 
+	4: Found multiple writes to the RAM with same address. 
+	5: Invalid write to RAM. 
+	6: Invalid write to RAM. 
+	7: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2585.496 ; gain = 715.500 ; free physical = 5129 ; free virtual = 11590
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2585.496 ; gain = 715.500 ; free physical = 5126 ; free virtual = 11588
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2585.496 ; gain = 715.500 ; free physical = 5126 ; free virtual = 11588
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.16 ; elapsed = 00:00:00.16 . Memory (MB): peak = 2585.496 ; gain = 0.000 ; free physical = 5150 ; free virtual = 11586
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/constraints/arty_a7_100t.xdc]
+CRITICAL WARNING: [Designutils 20-1307] Command 'if' is not supported in the xdc constraint file. [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/constraints/arty_a7_100t.xdc:25]
+CRITICAL WARNING: [Designutils 20-1307] Command 'if' is not supported in the xdc constraint file. [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/constraints/arty_a7_100t.xdc:36]
+WARNING: [Constraints 18-402] set_false_path: 'u_clock_reset/u_mmcm/LOCKED' is not a valid startpoint. [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/constraints/arty_a7_100t.xdc:41]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+CRITICAL WARNING: [Constraints 18-513] set_false_path: list of objects specified for '-from' option contains no valid startpoints. Please check to make sure at least one valid startpoint is specified. [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/constraints/arty_a7_100t.xdc:41]
+Finished Parsing XDC File [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/constraints/arty_a7_100t.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/constraints/arty_a7_100t.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ntt_fpga_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/ntt_fpga_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Timing 38-2] Deriving generated clocks
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2728.867 ; gain = 0.000 ; free physical = 5165 ; free virtual = 11548
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  MMCME2_BASE => MMCME2_ADV: 1 instance 
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2728.902 ; gain = 0.000 ; free physical = 5165 ; free virtual = 11548
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:12 . Memory (MB): peak = 2728.902 ; gain = 858.906 ; free physical = 5122 ; free virtual = 11551
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:12 . Memory (MB): peak = 2736.871 ; gain = 866.875 ; free physical = 5122 ; free virtual = 11550
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:12 . Memory (MB): peak = 2736.871 ; gain = 866.875 ; free physical = 5122 ; free virtual = 11550
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_q_reg' in module 'ntt_uart_rx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_q_reg' in module 'ntt_accelerator'
+INFO: [Synth 8-802] inferred FSM for state register 'state_q_reg' in module 'ntt_uart_bridge'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+                   START |                              001 |                              001
+                    DATA |                              010 |                              010
+                    STOP |                              011 |                              011
+               WAIT_HIGH |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_q_reg' using encoding 'sequential' in module 'ntt_uart_rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 S_SCRUB |                         00000001 |                             0000
+                 S_FAULT |                         00000010 |                             0111
+                 S_INPUT |                         00000100 |                             0001
+                 S_READY |                         00001000 |                             0010
+                  S_READ |                         00010000 |                             0011
+                 S_ISSUE |                         00100000 |                             0100
+                  S_WAIT |                         01000000 |                             0101
+                S_OUTPUT |                         10000000 |                             0110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_q_reg' using encoding 'one-hot' in module 'ntt_accelerator'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+                 COLLECT |                              001 |                              001
+                BUS_WAIT |                              010 |                              010
+                    SEND |                              011 |                              011
+                TX_DRAIN |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_q_reg' using encoding 'sequential' in module 'ntt_uart_bridge'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:27 ; elapsed = 00:00:27 . Memory (MB): peak = 2736.871 ; gain = 866.875 ; free physical = 5181 ; free virtual = 11568
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   4 Input   36 Bit       Adders := 2     
+	   4 Input   27 Bit       Adders := 2     
+	   3 Input   24 Bit       Adders := 4     
+	   2 Input   24 Bit       Adders := 9     
+	   4 Input   24 Bit       Adders := 2     
+	   2 Input   23 Bit       Adders := 5     
+	   4 Input   23 Bit       Adders := 2     
+	   2 Input   19 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 2     
+	   3 Input    9 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 6     
+	   2 Input    6 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 2     
++---XORs : 
+	   2 Input      8 Bit         XORs := 1     
+	   6 Input      8 Bit         XORs := 1     
++---Registers : 
+	               56 Bit    Registers := 1     
+	               46 Bit    Registers := 2     
+	               36 Bit    Registers := 2     
+	               32 Bit    Registers := 2     
+	               27 Bit    Registers := 2     
+	               24 Bit    Registers := 1     
+	               23 Bit    Registers := 519   
+	               19 Bit    Registers := 1     
+	               16 Bit    Registers := 1     
+	               10 Bit    Registers := 1     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 9     
+	                6 Bit    Registers := 1     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 3     
+	                1 Bit    Registers := 20    
++---Muxes : 
+	   8 Input 5888 Bit        Muxes := 2     
+	   2 Input 5888 Bit        Muxes := 2     
+	   2 Input   56 Bit        Muxes := 1     
+	   5 Input   56 Bit        Muxes := 1     
+	   2 Input   55 Bit        Muxes := 1     
+	   2 Input   46 Bit        Muxes := 4     
+	   2 Input   36 Bit        Muxes := 4     
+	   2 Input   32 Bit        Muxes := 6     
+	  11 Input   32 Bit        Muxes := 1     
+	   5 Input   32 Bit        Muxes := 1     
+	   2 Input   27 Bit        Muxes := 4     
+	   8 Input   23 Bit        Muxes := 6     
+	   2 Input   23 Bit        Muxes := 36    
+	   2 Input   19 Bit        Muxes := 2     
+	   5 Input   19 Bit        Muxes := 1     
+	  11 Input   16 Bit        Muxes := 1     
+	   5 Input   16 Bit        Muxes := 1     
+	   8 Input    9 Bit        Muxes := 3     
+	   2 Input    9 Bit        Muxes := 6     
+	  18 Input    8 Bit        Muxes := 1     
+	   8 Input    8 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 8     
+	   5 Input    8 Bit        Muxes := 3     
+	   5 Input    6 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 4     
+	   5 Input    4 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 2     
+	  18 Input    3 Bit        Muxes := 1     
+	   8 Input    1 Bit        Muxes := 15    
+	   2 Input    1 Bit        Muxes := 66    
+	   4 Input    1 Bit        Muxes := 6     
+	   5 Input    1 Bit        Muxes := 19    
+	  10 Input    1 Bit        Muxes := 1     
+	   9 Input    1 Bit        Muxes := 7     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP product_q1, operation Mode is: A*B.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: Generating DSP product_q1, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: Generating DSP product_q1, operation Mode is: A*B.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: Generating DSP product_q1, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:52 ; elapsed = 00:01:10 . Memory (MB): peak = 2803.797 ; gain = 933.801 ; free physical = 353 ; free virtual = 3663
+---------------------------------------------------------------------------------
+ Sort Area is ntt_accelerator__GCB6 product_q1_0 : 0 0 : 3340 4366 : Used 1 time 0
+ Sort Area is ntt_accelerator__GCB3 product_q1_0 : 0 0 : 3340 4366 : Used 1 time 0
+ Sort Area is ntt_accelerator__GCB6 product_q1_0 : 0 1 : 1026 4366 : Used 1 time 0
+ Sort Area is ntt_accelerator__GCB3 product_q1_0 : 0 1 : 1026 4366 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++----------------+------------+---------------+----------------+
+|Module Name     | RTL Object | Depth x Width | Implemented As | 
++----------------+------------+---------------+----------------+
+|ntt_twiddle_rom | zeta_o     | 256x23        | LUT            | 
++----------------+------------+---------------+----------------+
+
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|ntt_modmul  | A*B            | 24     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ntt_modmul  | (PCIN>>17)+A*B | 24     | 7      | -      | -      | 29     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ntt_modmul  | A*B            | 24     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ntt_modmul  | (PCIN>>17)+A*B | 24     | 7      | -      | -      | 29     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:48 ; elapsed = 00:01:21 . Memory (MB): peak = 2925.883 ; gain = 1055.887 ; free physical = 2100 ; free virtual = 5672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:36 ; elapsed = 00:02:10 . Memory (MB): peak = 3367.922 ; gain = 1497.926 ; free physical = 1670 ; free virtual = 5297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3886] merging instance 'u_corei_6/u_bridge/u_mmio/u_core/u_mul0/valid_q_reg[0]' (FDC) to 'u_corei_6/u_bridge/u_mmio/u_core/u_mul1/valid_q_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_corei_6/u_bridge/u_mmio/u_core/u_mul0/valid_q_reg[1]' (FDC) to 'u_corei_6/u_bridge/u_mmio/u_core/u_mul1/valid_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'u_corei_6/u_bridge/u_mmio/u_core/u_mul0/valid_q_reg[2]' (FDC) to 'u_corei_6/u_bridge/u_mmio/u_core/u_mul1/valid_q_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_corei_6/u_bridge/u_mmio/u_core/u_mul1/valid_q_reg[3]' (FDC) to 'u_corei_6/u_bridge/u_mmio/u_core/u_mul0/valid_q_reg[3]'
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:47 ; elapsed = 00:02:27 . Memory (MB): peak = 3401.520 ; gain = 1531.523 ; free physical = 389 ; free virtual = 3369
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:57 ; elapsed = 00:02:39 . Memory (MB): peak = 3401.520 ; gain = 1531.523 ; free physical = 164 ; free virtual = 3365
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:58 ; elapsed = 00:02:39 . Memory (MB): peak = 3401.520 ; gain = 1531.523 ; free physical = 163 ; free virtual = 3365
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:03:03 ; elapsed = 00:02:45 . Memory (MB): peak = 3401.520 ; gain = 1531.523 ; free physical = 161 ; free virtual = 3363
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:03:04 ; elapsed = 00:02:46 . Memory (MB): peak = 3401.520 ; gain = 1531.523 ; free physical = 161 ; free virtual = 3363
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:03:07 ; elapsed = 00:02:49 . Memory (MB): peak = 3401.520 ; gain = 1531.523 ; free physical = 157 ; free virtual = 3360
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:03:07 ; elapsed = 00:02:49 . Memory (MB): peak = 3401.520 ; gain = 1531.523 ; free physical = 156 ; free virtual = 3359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping  | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|ntt_modmul  | A*B          | 23     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ntt_modmul  | PCIN>>17+A*B | 23     | 6      | -      | -      | 29     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ntt_modmul  | A*B          | 23     | 17     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ntt_modmul  | PCIN>>17+A*B | 23     | 6      | -      | -      | 29     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |BUFG        |     2|
+|2     |CARRY4      |   180|
+|3     |DSP48E1     |     4|
+|4     |LUT1        |   103|
+|5     |LUT2        |   582|
+|6     |LUT3        |  5898|
+|7     |LUT4        |  1743|
+|8     |LUT5        | 26368|
+|9     |LUT6        | 27345|
+|10    |MMCME2_BASE |     1|
+|11    |MUXF7       |  4670|
+|12    |MUXF8       |  2300|
+|13    |FDCE        |   776|
+|14    |FDPE        |    12|
+|15    |FDRE        | 11776|
+|16    |IBUF        |     3|
+|17    |OBUF        |     5|
++------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:03:07 ; elapsed = 00:02:49 . Memory (MB): peak = 3401.520 ; gain = 1531.523 ; free physical = 157 ; free virtual = 3360
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:03:02 ; elapsed = 00:02:51 . Memory (MB): peak = 3401.520 ; gain = 1388.117 ; free physical = 6429 ; free virtual = 10783
+Synthesis Optimization Complete : Time (s): cpu = 00:03:07 ; elapsed = 00:02:54 . Memory (MB): peak = 3401.520 ; gain = 1531.523 ; free physical = 6442 ; free virtual = 10785
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.33 ; elapsed = 00:00:00.33 . Memory (MB): peak = 3401.520 ; gain = 0.000 ; free physical = 6442 ; free virtual = 10788
+INFO: [Netlist 29-17] Analyzing 7155 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3445.621 ; gain = 0.000 ; free physical = 6440 ; free virtual = 10799
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  MMCME2_BASE => MMCME2_ADV: 1 instance 
+
+Synth Design complete | Checksum: d034e3c0
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+54 Infos, 5 Warnings, 3 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:17 ; elapsed = 00:03:05 . Memory (MB): peak = 3445.656 ; gain = 1736.809 ; free physical = 6326 ; free virtual = 10782
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 8730.765; main = 2076.188; forked = 7427.570
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 18904.543; main = 3445.625; forked = 16104.652
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.12 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3469.633 ; gain = 0.000 ; free physical = 6320 ; free virtual = 10784
+INFO: [Common 17-1381] The checkpoint '/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/synth_1/ntt_fpga_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file ntt_fpga_top_utilization_synth.rpt -pb ntt_fpga_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 16 18:20:07 2026...

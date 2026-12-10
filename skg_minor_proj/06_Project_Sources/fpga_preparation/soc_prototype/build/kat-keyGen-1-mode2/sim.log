@@ -1,0 +1,13 @@
+ACVP mode=00000002
+NTT_STATS fwd_calls=0x0000000000000004 inv_calls=0x0000000000000004 convert=0x0000000000019964 driver=0x00000000000377b0 map_clear=0x0000000000021960
+STACK used_bytes=0x00000000000096c8 reserve_bytes=0x00020000
+PASS: ACVP reference case
+ALL TESTS PASSED
+Boot 1 passed after 6193640 clocks.
+ACVP mode=00000002
+NTT_STATS fwd_calls=0x0000000000000004 inv_calls=0x0000000000000004 convert=0x0000000000019964 driver=0x00000000000377b0 map_clear=0x0000000000021960
+STACK used_bytes=0x00000000000096c8 reserve_bytes=0x00020000
+PASS: ACVP reference case
+ALL TESTS PASSED
+Boot 2 passed after 6193640 clocks.
+PASS: two successful Ibex boots, including reset with retained RAM.

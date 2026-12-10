@@ -1,0 +1,2 @@
+PASS tb_modmul: 17123 pipeline results, 20142 add/sub/full-width reductions
+tb/tb_modmul.sv:84: $finish called at 200590000 (1ps)

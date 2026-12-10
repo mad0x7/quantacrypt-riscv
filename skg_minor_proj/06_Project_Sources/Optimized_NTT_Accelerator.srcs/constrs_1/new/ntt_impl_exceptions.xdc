@@ -1,0 +1,2 @@
+set_false_path -from [get_ports uart_rx_i] -to [get_pins -hier -filter {NAME =~ */rx_meta_q_reg/D}]
+set_false_path -through [get_pins -hier -filter {NAME =~ */u_mmcm/LOCKED}] -to [get_cells -hier -filter {NAME =~ */release_q_reg*}]

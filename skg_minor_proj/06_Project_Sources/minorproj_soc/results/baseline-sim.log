@@ -1,0 +1,1031 @@
+INFO: Preparing lowrisc:dv:dv_fcov_macros:0
+INFO: Preparing lowrisc:ibex:ibex_pkg:0.1
+INFO: Preparing lowrisc:prim_generic:ram_1p_pkg:0
+INFO: Preparing lowrisc:prim_generic:ram_2p_pkg:0
+INFO: Preparing lowrisc:prim_generic:rom_pkg:0
+INFO: Preparing lowrisc:prim:util_get_scramble_params:0
+INFO: Preparing lowrisc:prim:util_memload:0
+INFO: Preparing lowrisc:tool:check_tool_requirements:0.1
+INFO: Preparing lowrisc:lint:common:0.1
+INFO: Preparing lowrisc:prim_generic:ram_1r1w_pkg:0
+INFO: Preparing lowrisc:prim:assert:0.1
+INFO: Preparing lowrisc:prim:cipher_pkg:0.1
+INFO: Preparing lowrisc:prim_generic:and2:0
+INFO: Preparing lowrisc:prim_generic:buf:0
+INFO: Preparing lowrisc:prim_generic:clock_buf:0
+INFO: Preparing lowrisc:prim_generic:clock_gating:0
+INFO: Preparing lowrisc:prim_generic:flop:0
+INFO: Preparing lowrisc:prim_generic:flop_no_rst:0
+INFO: Preparing lowrisc:prim_generic:prim_pkg:0
+INFO: Preparing lowrisc:prim_generic:usb_diff_rx:0
+INFO: Preparing lowrisc:prim_generic:xnor2:0
+INFO: Preparing lowrisc:prim_generic:xor2:0
+INFO: Preparing lowrisc:prim:pad_wrapper_pkg:0
+INFO: Preparing lowrisc:prim:secded:0.1
+INFO: Preparing lowrisc:ibex:ibex_icache:0.1
+INFO: Preparing lowrisc:prim:cdc_rand_delay:0
+INFO: Preparing lowrisc:prim:cipher:0
+INFO: Preparing lowrisc:prim:count:0
+INFO: Preparing lowrisc:prim_generic:clock_mux2:0
+INFO: Preparing lowrisc:prim_generic:pad_attr:0
+INFO: Preparing lowrisc:prim_generic:pad_wrapper:0
+INFO: Preparing lowrisc:prim_generic:ram_1p:0
+INFO: Preparing lowrisc:prim_generic:ram_1r1w:0
+INFO: Preparing lowrisc:prim_generic:ram_2p:0
+INFO: Preparing lowrisc:prim_generic:rom:0
+INFO: Preparing lowrisc:prim:lfsr:0.1
+INFO: Preparing lowrisc:prim:mubi_pkg:0.1
+INFO: Preparing lowrisc:prim:sec_anchor:0.1
+INFO: Preparing lowrisc:prim:util:0.1
+INFO: Preparing pulp-platform:common_cells:common_cells:0.1
+INFO: Preparing lowrisc:prim_generic:clock_inv:0
+INFO: Preparing lowrisc:prim_generic:flop_2sync:0
+INFO: Preparing lowrisc:prim_generic:flop_en:0
+INFO: Preparing lowrisc:prim:mubi:0.1
+INFO: Preparing lowrisc:prim:onehot:0
+INFO: Preparing lowrisc:prim:ram_1p_adv:0.1
+INFO: Preparing lowrisc:ibex:ibex_core:0.1
+INFO: Preparing lowrisc:prim:fifo:0
+INFO: Preparing lowrisc:prim_generic:clock_div:0
+INFO: Preparing lowrisc:prim_generic:rst_sync:0
+INFO: Preparing lowrisc:prim:ram_1p_scr:0.1
+INFO: Preparing lowrisc:prim_generic:all:0.1
+INFO: Preparing lowrisc:ibex:ibex_top:0.1
+INFO: Preparing local:quantacrypt:ntt_soc:0.1
+WARNING: The file ../ntt_accelerator/rtl/ntt_pkg.sv in /tmp/minorproj_soc/soc_prototype/prototype.core is not within the directory containing the core file. This is deprecated and will be an error in a future FuseSoC version. A typical solution is to move core file into the root directory of the IP block it describes.
+WARNING: The file ../ntt_accelerator/rtl/ntt_modmul.sv in /tmp/minorproj_soc/soc_prototype/prototype.core is not within the directory containing the core file. This is deprecated and will be an error in a future FuseSoC version. A typical solution is to move core file into the root directory of the IP block it describes.
+WARNING: The file ../ntt_accelerator/rtl/ntt_twiddle_rom.sv in /tmp/minorproj_soc/soc_prototype/prototype.core is not within the directory containing the core file. This is deprecated and will be an error in a future FuseSoC version. A typical solution is to move core file into the root directory of the IP block it describes.
+WARNING: The file ../ntt_accelerator/optimized/rtl/ntt_accelerator.sv in /tmp/minorproj_soc/soc_prototype/prototype.core is not within the directory containing the core file. This is deprecated and will be an error in a future FuseSoC version. A typical solution is to move core file into the root directory of the IP block it describes.
+WARNING: The file ../ntt_accelerator/rtl/ntt_mmio.sv in /tmp/minorproj_soc/soc_prototype/prototype.core is not within the directory containing the core file. This is deprecated and will be an error in a future FuseSoC version. A typical solution is to move core file into the root directory of the IP block it describes.
+WARNING: The file ../ibex_setup/rtl/uart_tx.sv in /tmp/minorproj_soc/soc_prototype/prototype.core is not within the directory containing the core file. This is deprecated and will be an error in a future FuseSoC version. A typical solution is to move core file into the root directory of the IP block it describes.
+INFO: Setting up project
+WARNING: This backend is deprecated and will eventually be removed. Please migrate to the flow API instead.  See https://edalize.readthedocs.io/en/latest/ref/migrations.html#migrating-from-the-tool-api-to-the-flow-api for more details.
+Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
+make[1]: Entering directory '/tmp/quantacrypt-sim-g9rmqbz9/local_quantacrypt_ntt_soc_0.1/sim-verilator'
+verilator -f local_quantacrypt_ntt_soc_0.1.vc -DDISABLE_PRIM_CDC_RAND_DELAY -Wno-fatal --unroll-count 72
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_pkg_0.1/rtl/ibex_pkg.sv:10:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   10 | package ibex_pkg;
+      |         ^~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+                       ... For warning description see https://verilator.org/warn/TIMESCALEMOD?v=5.032
+                       ... Use "/* verilator lint_off TIMESCALEMOD */" and lint_on around source to disable this message.
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_pkg_0.1/rtl/ibex_cheriot_pkg.sv:8:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    8 | package ibex_cheriot_pkg;
+      |         ^~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_ram_1p_pkg_0/rtl/prim_ram_1p_pkg.sv:6:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | package prim_ram_1p_pkg;
+      |         ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_ram_2p_pkg_0/rtl/prim_ram_2p_pkg.sv:6:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | package prim_ram_2p_pkg;
+      |         ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_rom_pkg_0/rtl/prim_rom_pkg.sv:6:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | package prim_rom_pkg;
+      |         ^~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_ram_1r1w_pkg_0/rtl/prim_ram_1r1w_pkg.sv:6:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | package prim_ram_1r1w_pkg;
+      |         ^~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_cipher_pkg_0.1/rtl/prim_cipher_pkg.sv:17:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   17 | package prim_cipher_pkg;
+      |         ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_and2_0/rtl/prim_and2.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_and2 #(
+      |        ^~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_buf_0/rtl/prim_buf.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_buf #(
+      |        ^~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_clock_buf_0/rtl/prim_clock_buf.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_clock_buf #(
+      |        ^~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_clock_gating_0/rtl/prim_clock_gating.sv:10:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   10 | module prim_clock_gating #(
+      |        ^~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_flop_0/rtl/prim_flop.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_flop #(
+      |        ^~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_flop_no_rst_0/rtl/prim_flop_no_rst.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_flop_no_rst #(
+      |        ^~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_prim_pkg_0/rtl/prim_pkg.sv:6:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | package prim_pkg;
+      |         ^~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_usb_diff_rx_0/rtl/prim_usb_diff_rx.sv:10:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   10 | module prim_usb_diff_rx #(
+      |        ^~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_xnor2_0/rtl/prim_xnor2.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_xnor2 #(
+      |        ^~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_xor2_0/rtl/prim_xor2.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_xor2 #(
+      |        ^~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_pad_wrapper_pkg_0/rtl/prim_pad_wrapper_pkg.sv:5:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    5 | package prim_pad_wrapper_pkg;
+      |         ^~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_pkg.sv:8:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    8 | package prim_secded_pkg;
+      |         ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_22_16_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_22_16_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_22_16_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_22_16_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_28_22_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_28_22_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_28_22_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_28_22_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_39_32_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_39_32_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_39_32_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_39_32_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_64_57_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_64_57_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_64_57_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_64_57_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_72_64_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_72_64_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_72_64_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_72_64_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_hamming_22_16_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_hamming_22_16_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_hamming_22_16_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_hamming_22_16_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_hamming_39_32_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_hamming_39_32_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_hamming_39_32_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_hamming_39_32_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_hamming_72_64_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_hamming_72_64_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_hamming_72_64_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_hamming_72_64_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_hamming_76_68_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_hamming_76_68_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_hamming_76_68_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_hamming_76_68_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_22_16_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_22_16_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_22_16_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_22_16_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_28_22_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_28_22_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_28_22_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_28_22_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_39_32_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_39_32_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_39_32_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_39_32_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_64_57_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_64_57_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_64_57_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_64_57_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_72_64_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_72_64_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_72_64_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_72_64_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_hamming_22_16_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_hamming_22_16_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_hamming_22_16_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_hamming_22_16_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_hamming_39_32_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_hamming_39_32_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_hamming_39_32_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_hamming_39_32_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_hamming_72_64_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_hamming_72_64_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_hamming_72_64_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_hamming_72_64_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_hamming_76_68_dec.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_hamming_76_68_dec (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_secded_0.1/rtl/prim_secded_inv_hamming_76_68_enc.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_secded_inv_hamming_76_68_enc (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_icache_0.1/rtl/ibex_icache.sv:13:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   13 | module ibex_icache import ibex_pkg::*; #(
+      |        ^~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_cdc_rand_delay_0/rtl/prim_cdc_rand_delay.sv:17:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   17 | module prim_cdc_rand_delay #(
+      |        ^~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_cipher_0/rtl/prim_subst_perm.sv:12:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   12 | module prim_subst_perm #(
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_cipher_0/rtl/prim_present.sv:25:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   25 | module prim_present #(
+      |        ^~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_cipher_0/rtl/prim_prince.sv:26:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   26 | module prim_prince #(
+      |        ^~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_count_0/rtl/prim_count_pkg.sv:5:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    5 | package prim_count_pkg;
+      |         ^~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_count_0/rtl/prim_count.sv:28:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   28 | module prim_count
+      |        ^~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_clock_mux2_0/rtl/prim_clock_mux2.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_clock_mux2 #(
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_pad_attr_0/rtl/prim_pad_attr.sv:8:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    8 | module prim_pad_attr
+      |        ^~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_pad_wrapper_0/rtl/prim_pad_wrapper.sv:10:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   10 | module prim_pad_wrapper
+      |        ^~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_ram_1p_0/rtl/prim_ram_1p.sv:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module prim_ram_1p import prim_ram_1p_pkg::*; #(
+      |        ^~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_ram_1r1w_0/rtl/prim_ram_1r1w.sv:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module prim_ram_1r1w import prim_ram_1r1w_pkg::*; #(
+      |        ^~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_ram_2p_0/rtl/prim_ram_2p.sv:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module prim_ram_2p import prim_ram_2p_pkg::*; #(
+      |        ^~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_rom_0/rtl/prim_rom.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_rom import prim_rom_pkg::*; #(
+      |        ^~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_lfsr_0.1/rtl/prim_lfsr.sv:29:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   29 | module prim_lfsr #(
+      |        ^~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_pkg_0.1/rtl/prim_mubi_pkg.sv:15:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | package prim_mubi_pkg;
+      |         ^~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_sec_anchor_0.1/rtl/prim_sec_anchor_buf.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_sec_anchor_buf #(
+      |        ^~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_sec_anchor_0.1/rtl/prim_sec_anchor_flop.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_sec_anchor_flop #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_util_0.1/rtl/prim_util_pkg.sv:9:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | package prim_util_pkg;
+      |         ^~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/pulp-platform_common_cells_common_cells_0.1/pulp_common_cells/rtl/stream_fork.sv:21:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   21 | module stream_fork #(
+      |        ^~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/pulp-platform_common_cells_common_cells_0.1/pulp_common_cells/rtl/stream_join_dynamic.sv:20:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   20 | module stream_join_dynamic #(
+      |        ^~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_clock_inv_0/rtl/prim_clock_inv.sv:8:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    8 | module prim_clock_inv #(
+      |        ^~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_flop_2sync_0/rtl/prim_flop_2sync.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_flop_2sync #(
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_flop_en_0/rtl/prim_flop_en.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_flop_en #(
+      |        ^~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi4_sender.sv:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module prim_mubi4_sender
+      |        ^~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi4_sync.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi4_sync
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi4_dec.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi4_dec
+      |        ^~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi8_sender.sv:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module prim_mubi8_sender
+      |        ^~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi8_sync.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi8_sync
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi8_dec.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi8_dec
+      |        ^~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi12_sender.sv:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module prim_mubi12_sender
+      |        ^~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi12_sync.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi12_sync
+      |        ^~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi12_dec.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi12_dec
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi16_sender.sv:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module prim_mubi16_sender
+      |        ^~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi16_sync.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi16_sync
+      |        ^~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi16_dec.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi16_dec
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi20_sender.sv:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module prim_mubi20_sender
+      |        ^~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi20_sync.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi20_sync
+      |        ^~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi20_dec.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi20_dec
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi24_sender.sv:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module prim_mubi24_sender
+      |        ^~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi24_sync.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi24_sync
+      |        ^~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi24_dec.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi24_dec
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi28_sender.sv:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module prim_mubi28_sender
+      |        ^~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi28_sync.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi28_sync
+      |        ^~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi28_dec.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi28_dec
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi32_sender.sv:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module prim_mubi32_sender
+      |        ^~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi32_sync.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi32_sync
+      |        ^~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_mubi_0.1/rtl/prim_mubi32_dec.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_mubi32_dec
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_onehot_0/rtl/prim_onehot_enc.sv:8:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    8 | module prim_onehot_enc #(
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_onehot_0/rtl/prim_onehot_mux.sv:10:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   10 | module prim_onehot_mux #(
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_ram_1p_adv_0.1/rtl/prim_ram_1p_adv.sv:18:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   18 | module prim_ram_1p_adv import prim_ram_1p_pkg::*; #(
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_cheriot_ex.sv:5:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    5 | module ibex_cheriot_ex import ibex_cheriot_pkg::*; import ibex_pkg::*; #(
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_alu.sv:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module ibex_alu #(
+      |        ^~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_branch_predict.sv:20:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   20 | module ibex_branch_predict (
+      |        ^~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_compressed_decoder.sv:17:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   17 | module ibex_compressed_decoder import ibex_pkg::*; #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_controller.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module ibex_controller import ibex_pkg::*; #(
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_cs_registers.sv:13:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   13 | module ibex_cs_registers import ibex_pkg::*, ibex_cheriot_pkg::*; #(
+      |        ^~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_csr.sv:11:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   11 | module ibex_csr #(
+      |        ^~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_counter.sv:5:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    5 | module ibex_counter #(
+      |        ^~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_decoder.sv:12:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   12 | module ibex_decoder import ibex_cheriot_pkg::*; #(
+      |        ^~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_ex_block.sv:11:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   11 | module ibex_ex_block #(
+      |        ^~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_fetch_fifo.sv:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module ibex_fetch_fifo #(
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_id_stage.sv:21:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   21 | module ibex_id_stage import ibex_cheriot_pkg::*; #(
+      |        ^~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_if_stage.sv:17:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   17 | module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+      |        ^~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_load_store_unit.sv:18:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   18 | module ibex_load_store_unit import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_multdiv_fast.sv:17:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   17 | module ibex_multdiv_fast #(
+      |        ^~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_multdiv_slow.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module ibex_multdiv_slow
+      |        ^~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_prefetch_buffer.sv:12:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   12 | module ibex_prefetch_buffer #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_pmp.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module ibex_pmp import ibex_pkg::*; #(
+      |        ^~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_wb_stage.sv:18:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   18 | module ibex_wb_stage import ibex_cheriot_pkg::*; #(
+      |        ^~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_dummy_instr.sv:12:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   12 | module ibex_dummy_instr import ibex_pkg::*; #(
+      |        ^~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_core.sv:17:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   17 | module ibex_core import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+      |        ^~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_fifo_0/rtl/prim_fifo_async_sram_adapter.sv:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module prim_fifo_async_sram_adapter #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_fifo_0/rtl/prim_fifo_async_simple.sv:8:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    8 | module prim_fifo_async_simple #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_fifo_0/rtl/prim_fifo_async.sv:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module prim_fifo_async #(
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_fifo_0/rtl/prim_fifo_sync.sv:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module prim_fifo_sync #(
+      |        ^~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_fifo_0/rtl/prim_fifo_sync_cnt.sv:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module prim_fifo_sync_cnt #(
+      |        ^~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_clock_div_0/rtl/prim_clock_div.sv:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module prim_clock_div #(
+      |        ^~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_generic_rst_sync_0/rtl/prim_rst_sync.sv:10:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   10 | module prim_rst_sync #(
+      |        ^~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_prim_ram_1p_scr_0.1/rtl/prim_ram_1p_scr.sv:26:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   26 | module prim_ram_1p_scr import prim_ram_1p_pkg::*; #(
+      |        ^~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_top_0.1/rtl/ibex_register_file_ff.sv:38:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   38 | module ibex_register_file_ff import ibex_pkg::*; #(
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_top_0.1/rtl/ibex_register_file_fpga.sv:39:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   39 | module ibex_register_file_fpga import ibex_pkg::*; #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_top_0.1/rtl/ibex_register_file_latch.sv:39:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   39 | module ibex_register_file_latch import ibex_pkg::*; #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_top_0.1/rtl/ibex_trvk.sv:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module ibex_trvk #(
+      |        ^~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_top_0.1/rtl/ibex_lockstep.sv:11:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   11 | module ibex_lockstep import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+      |        ^~~~~~~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+%Warning-TIMESCALEMOD: src/lowrisc_ibex_ibex_top_0.1/rtl/ibex_top.sv:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module ibex_top import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+      |        ^~~~~~~~
+                       src/local_quantacrypt_ntt_soc_0.1/../ntt_accelerator/rtl/ntt_pkg.sv:3:9: ... Location of module with timescale
+    3 | package ntt_pkg;
+      |         ^~~~~~~
+- V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
+- Verilator: Built from 86.278 MB sources in 154 modules, into 1.864 MB in 11 C++ files needing 0.002 MB
+- Verilator: Walltime 0.545 s (elab=0.141, cvt=0.228, bld=0.000); cpu 0.545 s on 1 threads; alloced 66.434 MB
+make -j2 -f Vibex_ntt_soc.mk
+make[2]: Entering directory '/tmp/quantacrypt-sim-g9rmqbz9/local_quantacrypt_ntt_soc_0.1/sim-verilator'
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -Os  -c -o sim_main.o src/local_quantacrypt_ntt_soc_0.1/sim/sim_main.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -c -o verilated.o /usr/share/verilator/include/verilated.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -c -o verilated_dpi.o /usr/share/verilator/include/verilated_dpi.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -c -o verilated_threads.o /usr/share/verilator/include/verilated_threads.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -x c++-header Vibex_ntt_soc__pch.h -o Vibex_ntt_soc__pch.h.fast.gch
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -x c++-header Vibex_ntt_soc__pch.h -o Vibex_ntt_soc__pch.h.slow.gch
+echo "" > Vibex_ntt_soc__ALL.verilator_deplist.tmp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -include Vibex_ntt_soc__pch.h.fast -c -o Vibex_ntt_soc.o Vibex_ntt_soc.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -include Vibex_ntt_soc__pch.h.fast -c -o Vibex_ntt_soc__Dpi_Export__0.o Vibex_ntt_soc__Dpi_Export__0.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -include Vibex_ntt_soc__pch.h.fast -c -o Vibex_ntt_soc___024root__DepSet_h258e51bf__0.o Vibex_ntt_soc___024root__DepSet_h258e51bf__0.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -include Vibex_ntt_soc__pch.h.fast -c -o Vibex_ntt_soc___024root__DepSet_h1b4900ce__0.o Vibex_ntt_soc___024root__DepSet_h1b4900ce__0.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -include Vibex_ntt_soc__pch.h.fast -c -o Vibex_ntt_soc___024root__DepSet_h1b4900ce__1.o Vibex_ntt_soc___024root__DepSet_h1b4900ce__1.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -include Vibex_ntt_soc__pch.h.fast -c -o Vibex_ntt_soc__Dpi.o Vibex_ntt_soc__Dpi.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -include Vibex_ntt_soc__pch.h.slow -c -o Vibex_ntt_soc__ConstPool_0.o Vibex_ntt_soc__ConstPool_0.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -include Vibex_ntt_soc__pch.h.slow -c -o Vibex_ntt_soc___024root__Slow.o Vibex_ntt_soc___024root__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -include Vibex_ntt_soc__pch.h.slow -c -o Vibex_ntt_soc___024root__DepSet_h258e51bf__0__Slow.o Vibex_ntt_soc___024root__DepSet_h258e51bf__0__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -include Vibex_ntt_soc__pch.h.slow -c -o Vibex_ntt_soc___024root__DepSet_h1b4900ce__0__Slow.o Vibex_ntt_soc___024root__DepSet_h1b4900ce__0__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -Isrc/lowrisc_dv_dv_fcov_macros_0 -Isrc/lowrisc_prim_util_get_scramble_params_0/rtl -Isrc/lowrisc_prim_util_memload_0/rtl -Isrc/lowrisc_prim_assert_0.1/rtl -Isrc/lowrisc_prim_secded_0.1/rtl -Isrc/lowrisc_prim_fifo_0/rtl   -include Vibex_ntt_soc__pch.h.slow -c -o Vibex_ntt_soc__Syms.o Vibex_ntt_soc__Syms.cpp
+g++    sim_main.o verilated.o verilated_dpi.o verilated_threads.o Vibex_ntt_soc__ALL.a    -pthread -lpthread -latomic   -o Vibex_ntt_soc
+rm Vibex_ntt_soc__ALL.verilator_deplist.tmp
+make[2]: Leaving directory '/tmp/quantacrypt-sim-g9rmqbz9/local_quantacrypt_ntt_soc_0.1/sim-verilator'
+make[1]: Leaving directory '/tmp/quantacrypt-sim-g9rmqbz9/local_quantacrypt_ntt_soc_0.1/sim-verilator'
+Ibex ML-DSA-44 prototype clock_hz=25000000
+DEMO ONLY: public fixed seed/randomness
+MODE 00000000
+BENCH mode=00000000 op=keygen cycles=0x000000000049fc24
+PASS: keygen reference bytes
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000000 op=verify cycles=0x00000000004eb6c7
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000000 inv_calls=0x0000000000000000 convert=0x0000000000000000 driver=0x0000000000000000 map_clear=0x0000000000000000
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+BENCH mode=00000001 op=ntt_software cycles=0x00000000000136bc
+BENCH mode=00000001 op=ntt_offload_total cycles=0x000000000000cf98
+BENCH mode=00000001 op=intt_software cycles=0x0000000000015088
+BENCH mode=00000001 op=intt_offload_total cycles=0x000000000000ff98
+PASS: independent forward/inverse software comparison
+MODE 00000001
+BENCH mode=00000001 op=keygen cycles=0x0000000000485ca8
+PASS: keygen reference bytes
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000001 op=verify cycles=0x00000000004b0e85
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000082 inv_calls=0x0000000000000000 convert=0x00000000001b064c driver=0x0000000000381a76 map_clear=0x0000000000156850
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+MODE 00000002
+BENCH mode=00000002 op=keygen cycles=0x00000000004714e0
+PASS: keygen reference bytes
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000002 op=verify cycles=0x000000000049c677
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000082 inv_calls=0x0000000000000078 convert=0x000000000033e862 driver=0x00000000006f2c1e map_clear=0x00000000003c6310
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+ALL TESTS PASSED
+Boot 1 passed after 207408130 clocks.
+Ibex ML-DSA-44 prototype clock_hz=25000000
+DEMO ONLY: public fixed seed/randomness
+MODE 00000000
+BENCH mode=00000000 op=keygen cycles=0x000000000049fc24
+PASS: keygen reference bytes
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000000 op=verify cycles=0x00000000004eb6c7
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000000 inv_calls=0x0000000000000000 convert=0x0000000000000000 driver=0x0000000000000000 map_clear=0x0000000000000000
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+BENCH mode=00000001 op=ntt_software cycles=0x00000000000136bc
+BENCH mode=00000001 op=ntt_offload_total cycles=0x000000000000cf98
+BENCH mode=00000001 op=intt_software cycles=0x0000000000015088
+BENCH mode=00000001 op=intt_offload_total cycles=0x000000000000ff98
+PASS: independent forward/inverse software comparison
+MODE 00000001
+BENCH mode=00000001 op=keygen cycles=0x0000000000485ca8
+PASS: keygen reference bytes
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000001 op=verify cycles=0x00000000004b0e85
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000082 inv_calls=0x0000000000000000 convert=0x00000000001b064c driver=0x0000000000381a76 map_clear=0x0000000000156850
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+MODE 00000002
+BENCH mode=00000002 op=keygen cycles=0x00000000004714e0
+PASS: keygen reference bytes
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000002 op=verify cycles=0x000000000049c677
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000082 inv_calls=0x0000000000000078 convert=0x000000000033e862 driver=0x00000000006f2c1e map_clear=0x00000000003c6310
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+ALL TESTS PASSED
+Boot 2 passed after 207408130 clocks.
+PASS: two successful Ibex boots, including reset with retained RAM.

@@ -1,0 +1,16 @@
+{
+  "part": "xc7a100tcsg324-1",
+  "board": "Arty A7-100T",
+  "clock_hz": 25000000,
+  "uart_baud": 115200,
+  "ram_base": 0,
+  "ram_bytes": 262144,
+  "reset_entry": 128,
+  "stack_bytes": 131072,
+  "gpio_base": 2147483648,
+  "uart_base": 2147487744,
+  "ntt_base": 2147491840,
+  "ntt_window_bytes": 4096,
+  "isa": "rv32imc_zicsr",
+  "abi": "ilp32"
+}

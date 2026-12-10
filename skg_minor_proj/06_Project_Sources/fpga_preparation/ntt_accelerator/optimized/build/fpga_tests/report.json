@@ -1,0 +1,30 @@
+{
+  "scope": "Pin-level UART and simplified MMCM/reset simulation",
+  "checks": [
+    {
+      "name": "tb_ntt_uart_bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "tb_ntt_uart_phy",
+      "status": "PASS"
+    },
+    {
+      "name": "tb_ntt_fpga_clock_reset",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "source_sha256": {
+    "rtl/ntt_pkg.sv": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+    "rtl/ntt_modmul.sv": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+    "rtl/ntt_twiddle_rom.sv": "1908000771bcaf750743d1630fae408f790e19919ba0bc73c77be968532aa869",
+    "optimized/rtl/ntt_accelerator.sv": "7139146560938ed431fb206a575845a4fe03a7fbbdf99c6ebca7806f48f31a77",
+    "rtl/ntt_mmio.sv": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+    "fpga/rtl/ntt_fpga_clock_reset.sv": "ce5c23f56b2899f11f4b9ec02cb5e95861fbd9274f1f4c112fe8e993fe6f0f67",
+    "fpga/rtl/ntt_fpga_top.sv": "1564f566177de574b435040142993b165ece3b45aa1bf8e61a9ca22d528b447a",
+    "fpga/rtl/ntt_uart_bridge.sv": "4913448b233d972681f3ac7f5a2ede262f1e47d029d9a3bf7f4aeb0d5a4e89c8",
+    "fpga/rtl/ntt_uart_rx.sv": "59326d05ce033f760929789a660714dc6feada05016cf3b118dd2564ce543976",
+    "fpga/rtl/ntt_uart_tx.sv": "e0e7ce0ca2f05164b6f4b8fd72be6f2cd2c5d0f40c9edbdcd5269c8aca6ead7f"
+  }
+}

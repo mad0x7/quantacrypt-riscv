@@ -1,0 +1,935 @@
+{
+  "date": "2026-11-16",
+  "timezone": "Asia/Kolkata UTC+05:30",
+  "scope": "Arty A7-100T Ibex and standalone NTT",
+  "screenshots": [
+    {
+      "id": "E01",
+      "capture_time_ist": "16:02:30",
+      "caption": "Ibex original firmware UART PASS"
+    },
+    {
+      "id": "E02",
+      "capture_time_ist": "16:07:12",
+      "caption": "Malformed serial command"
+    },
+    {
+      "id": "E03",
+      "capture_time_ist": "16:08:01",
+      "caption": "Correct serial command still terminates"
+    },
+    {
+      "id": "E04",
+      "capture_time_ist": "17:02:52",
+      "caption": "Custom C hardware execution"
+    },
+    {
+      "id": "E05",
+      "capture_time_ist": "17:35:43",
+      "caption": "Standalone NTT project and synthesis"
+    },
+    {
+      "id": "E06",
+      "capture_time_ist": "17:45:21",
+      "caption": "Initial NTT LUT overutilization"
+    },
+    {
+      "id": "E07",
+      "capture_time_ist": "17:46:14",
+      "caption": "NTT DRC failure and placer not run"
+    },
+    {
+      "id": "E08",
+      "capture_time_ist": "18:21:17",
+      "caption": "Intermediate NTT display marked out of date"
+    },
+    {
+      "id": "E09",
+      "capture_time_ist": "18:24:17",
+      "caption": "Final NTT implementation timing"
+    },
+    {
+      "id": "E10",
+      "capture_time_ist": "18:32:49",
+      "caption": "NTT UART identity and six self-test passes"
+    },
+    {
+      "id": "E11",
+      "capture_time_ist": "18:36:09",
+      "caption": "Custom ramp forward and inverse passes"
+    },
+    {
+      "id": "E12",
+      "capture_time_ist": "19:49:22",
+      "caption": "Proposed BRAM controller and XDC changes"
+    },
+    {
+      "id": "E13",
+      "capture_time_ist": "19:52:17",
+      "caption": "Proposed verification steps and discussion of timing"
+    }
+  ],
+  "preserved_files": [
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 16-02-30.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E01_16-02-30.png",
+      "role": "Ibex original firmware UART PASS",
+      "bytes": 121623,
+      "sha256": "f0e0c330f0d24bbc27fcbe134675fba7a921926c321a6ea9c8404b2b45e126f7"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 16-07-12.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E02_16-07-12.png",
+      "role": "Malformed serial command",
+      "bytes": 30909,
+      "sha256": "1b4ff5c9f98b7197eaa2394a9c49512cc9b70d464917ca98ea5be2a62e299b5a"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 16-08-01.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E03_16-08-01.png",
+      "role": "Correct serial command still terminates",
+      "bytes": 32814,
+      "sha256": "b5af603905d846095b51d0e2b70efe3be6b81583d062efb3abc97848943bf75a"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 17-02-52.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E04_17-02-52.png",
+      "role": "Custom C hardware execution",
+      "bytes": 93267,
+      "sha256": "4ac652b8c5808ec96866b9ac5f3153e7f475842c52a89525cd883347a572bbad"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 17-35-43.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E05_17-35-43.png",
+      "role": "Standalone NTT project and synthesis",
+      "bytes": 502094,
+      "sha256": "af74fe304918959192b45a6f85973e37ab2a0de86a2a4482bb469143a9e190d7"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 17-45-21.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E06_17-45-21.png",
+      "role": "Initial NTT LUT overutilization",
+      "bytes": 406008,
+      "sha256": "189ce2c978f94d72347840f178807a53a34d10c5094cb3a9e75856a10bdc1fcb"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 17-46-14.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E07_17-46-14.png",
+      "role": "NTT DRC failure and placer not run",
+      "bytes": 476969,
+      "sha256": "63cd2fa35f633045b79b27c52e2b564544c82630cac11b5f671c3da640f2c0d1"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 18-21-17.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E08_18-21-17.png",
+      "role": "Intermediate NTT display marked out of date",
+      "bytes": 414999,
+      "sha256": "f42a17f057376d02caca17e0ee3598fed0050cc59a6c10ac6bf44292426147b6"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 18-24-17.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E09_18-24-17.png",
+      "role": "Final NTT implementation timing",
+      "bytes": 437106,
+      "sha256": "da06d65d6832138ccb4e2605d3717e9a6af4449d97932b20c7cffc4b09677fc8"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 18-32-49.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E10_18-32-49.png",
+      "role": "NTT UART identity and six self-test passes",
+      "bytes": 395919,
+      "sha256": "c86e004b64bb17a83afafd95df80eab034e8bd34bca6930d90dd3be5740316d3"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 18-36-09.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E11_18-36-09.png",
+      "role": "Custom ramp forward and inverse passes",
+      "bytes": 451100,
+      "sha256": "b70268713c730541f30f2a1b76260df636789dc56135c4c067d74e3432272ff4"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 19-49-22.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E12_19-49-22.png",
+      "role": "Proposed BRAM controller and XDC changes",
+      "bytes": 205588,
+      "sha256": "bcbb6c5b83cd12e990332aa9083aee7e7b1281fb0b54a99c9629a56c09a9b62e"
+    },
+    {
+      "source": "/home/shaunak08/Pictures/Screenshots/Screenshot From 2026-11-16 19-52-17.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/screenshots/E13_19-52-17.png",
+      "role": "Proposed verification steps and discussion of timing",
+      "bytes": 203846,
+      "sha256": "d9008a72e02e08d15a66345e3523aa114e0c79dcb8acda1009ec9c83c0c3445b"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/impl_1/ntt_fpga_top_timing_summary_routed.rpt",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/impl_1/ntt_fpga_top_timing_summary_routed.rpt",
+      "role": "Final Desktop NTT implementation or hardware result",
+      "bytes": 280503,
+      "sha256": "214d3e6fcd3c1e07bd1e430704c3c92882c5ba4d301f4eff67d73fbe4f0e940b"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/impl_1/ntt_fpga_top_utilization_placed.rpt",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/impl_1/ntt_fpga_top_utilization_placed.rpt",
+      "role": "Final Desktop NTT implementation or hardware result",
+      "bytes": 11088,
+      "sha256": "76953da69c04f4f1407fab5d6256bbae9bbd3061289df3e0d9fb031419ed8f5d"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/impl_1/ntt_fpga_top_drc_routed.rpt",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/impl_1/ntt_fpga_top_drc_routed.rpt",
+      "role": "Final Desktop NTT implementation or hardware result",
+      "bytes": 8865,
+      "sha256": "1c953511b919bbe9c504677742f3a2319ae08b7855ac3baa077482538df0c281"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/impl_1/ntt_fpga_top_methodology_drc_routed.rpt",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/impl_1/ntt_fpga_top_methodology_drc_routed.rpt",
+      "role": "Final Desktop NTT implementation or hardware result",
+      "bytes": 2812,
+      "sha256": "c4c023f39001236ebeb52905318abee25e64a37530766fae7ea4423ea24196f7"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/impl_1/ntt_fpga_top_route_status.rpt",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/impl_1/ntt_fpga_top_route_status.rpt",
+      "role": "Final Desktop NTT implementation or hardware result",
+      "bytes": 588,
+      "sha256": "18bd6775239cb9b07147e83d948b198977e9ce4fb1547983cc2957d40a9cbc36"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/impl_1/hardware_test_report.json",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/impl_1/hardware_test_report.json",
+      "role": "Final Desktop NTT implementation or hardware result",
+      "bytes": 1883,
+      "sha256": "f046c4167d02c198691fe1c23258114b4b192375c3d10770d6be7307d3956267"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/impl_1/runme.log",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/impl_1/runme.log",
+      "role": "Final Desktop NTT implementation or hardware result",
+      "bytes": 55678,
+      "sha256": "b0b7967b504858007d48dd0eea8f4111397133918936124a25d891ad5438f996"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/impl_1/ntt_fpga_top.bit",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/impl_1/ntt_fpga_top.bit",
+      "role": "Final Desktop NTT implementation or hardware result",
+      "bytes": 3825992,
+      "sha256": "bde9b155b104b4118d5d539a94ad214580c245bd37bd3d5b9a3ec44c5ae94210"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/synth_1/runme.log",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/synth_1/runme.log",
+      "role": "Final NTT synthesis",
+      "bytes": 37216,
+      "sha256": "03b5ffa62cad6889b28b65c7a9462ec12c606cf1cf22bf977a2625a814a7a613"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.runs/synth_1/ntt_fpga_top_utilization_synth.rpt",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/synth_1/ntt_fpga_top_utilization_synth.rpt",
+      "role": "Final NTT synthesis",
+      "bytes": 8711,
+      "sha256": "f245a3b228d299f8b345a5726f7de075839177ad6c0b3865439a06f8812651b6"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/build/fpga/link_check_report.json",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/hardware/link_check_report.json",
+      "role": "Physical FPGA UART evidence",
+      "bytes": 442,
+      "sha256": "3c5d348066de98ec86bf2104b832acaa0b04b6e49bd4bf9973a5d9187dc89cfd"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/build/fpga/ramp_forward_report.json",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/hardware/ramp_forward_report.json",
+      "role": "Physical FPGA UART evidence",
+      "bytes": 665,
+      "sha256": "c78c8f13249ac82bb3137fc31788ce54224e80412ab1451fcdbf812d7e1ba91c"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/build/fpga/ramp_inverse_report.json",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/hardware/ramp_inverse_report.json",
+      "role": "Physical FPGA UART evidence",
+      "bytes": 664,
+      "sha256": "66601296930a10efa03adee93cb7bfb29ae89c0e26a1832daaca8c7f255c7e3a"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/build/fpga/ramp_ntt.json",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/hardware/ramp_ntt.json",
+      "role": "Physical FPGA UART evidence",
+      "bytes": 8449,
+      "sha256": "284a41ed2c1e2fd060da9764670ff0b0765f79b89bdd8cf55009bf712f2f8e48"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/build/fpga/ramp_recovered.json",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/hardware/ramp_recovered.json",
+      "role": "Physical FPGA UART evidence",
+      "bytes": 6262,
+      "sha256": "77d94ff69d251b99db017c26b98f8c8832245de4144b1972cddefa6a33460fa2"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_accelerator.sv",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/source/rtl/ntt_accelerator.sv",
+      "role": "Desktop RTL used by Vivado",
+      "bytes": 7828,
+      "sha256": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_mmio.sv",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/source/rtl/ntt_mmio.sv",
+      "role": "Desktop RTL used by Vivado",
+      "bytes": 5088,
+      "sha256": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_modmul.sv",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/source/rtl/ntt_modmul.sv",
+      "role": "Desktop RTL used by Vivado",
+      "bytes": 1226,
+      "sha256": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_pkg.sv",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/source/rtl/ntt_pkg.sv",
+      "role": "Desktop RTL used by Vivado",
+      "bytes": 1890,
+      "sha256": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/rtl/ntt_twiddle_rom.sv",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/source/rtl/ntt_twiddle_rom.sv",
+      "role": "Desktop RTL used by Vivado",
+      "bytes": 9427,
+      "sha256": "1908000771bcaf750743d1630fae408f790e19919ba0bc73c77be968532aa869"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/constraints/arty_a7_100t.xdc",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/source/fpga/constraints/arty_a7_100t.xdc",
+      "role": "Desktop build source or host reference",
+      "bytes": 2696,
+      "sha256": "972cd7f7cd8559ea8af4c468576668adecd3529b56bbcb1766590c38034ef828"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/host/ntt_fpga.py",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/source/fpga/host/ntt_fpga.py",
+      "role": "Desktop build source or host reference",
+      "bytes": 13772,
+      "sha256": "f4a8e49eff7490a7a86cf073ac52a7f286e0b3730daac0c919a7cd61cc09d525"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/tools/reference_model.py",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/source/tools/reference_model.py",
+      "role": "Desktop build source or host reference",
+      "bytes": 3798,
+      "sha256": "b903fa24d0b7443dde654e4b92dbe8253bc4b21ecf9f458eb122accf122dfe6b"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/examples/ramp.json",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/source/fpga/examples/ramp.json",
+      "role": "Desktop build source or host reference",
+      "bytes": 1943,
+      "sha256": "20e56ca0119997dcec17324c5b6ce2c0b90f7ed38eb9d8e92ce36d64ddb59a99"
+    },
+    {
+      "source": "/home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/ntt_standalone/ntt_standalone.xpr",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_desktop/source/ntt_standalone/ntt_standalone.xpr",
+      "role": "Desktop build source or host reference",
+      "bytes": 14861,
+      "sha256": "35e28715989c6078704ffa1e42acf371f57f1f579ded75697dd74008cfe19d9b"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/fusesoc/local_secureboot_minimal_soc_0.1/synth-vivado/local_secureboot_minimal_soc_0.1.runs/impl_1/arty_top_timing_summary_routed.rpt",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/impl_1/arty_top_timing_summary_routed.rpt",
+      "role": "Current Ibex custom C implementation",
+      "bytes": 342090,
+      "sha256": "0929cdc845aa727b433155f2a90f894eb70d4c4d7cd2444171ae4c872480fd51"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/fusesoc/local_secureboot_minimal_soc_0.1/synth-vivado/local_secureboot_minimal_soc_0.1.runs/impl_1/arty_top_utilization_placed.rpt",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/impl_1/arty_top_utilization_placed.rpt",
+      "role": "Current Ibex custom C implementation",
+      "bytes": 11437,
+      "sha256": "c0dec4d6a42366add71738af92b9c66b9f84746290dbc99ec62260cb67b7f795"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/fusesoc/local_secureboot_minimal_soc_0.1/synth-vivado/local_secureboot_minimal_soc_0.1.runs/impl_1/arty_top_drc_routed.rpt",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/impl_1/arty_top_drc_routed.rpt",
+      "role": "Current Ibex custom C implementation",
+      "bytes": 3980,
+      "sha256": "3e9ab671060b65ac56f3af79d4438d60653da69b8d852ae42e93d93a977d96db"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/fusesoc/local_secureboot_minimal_soc_0.1/synth-vivado/local_secureboot_minimal_soc_0.1.runs/impl_1/arty_top_methodology_drc_routed.rpt",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/impl_1/arty_top_methodology_drc_routed.rpt",
+      "role": "Current Ibex custom C implementation",
+      "bytes": 11796,
+      "sha256": "3257bd3dd4da2e0330ca9dee36bcfaa280f0fa38e5621d044ce9c40d80b22421"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/fusesoc/local_secureboot_minimal_soc_0.1/synth-vivado/local_secureboot_minimal_soc_0.1.runs/impl_1/runme.log",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/impl_1/runme.log",
+      "role": "Current Ibex custom C implementation",
+      "bytes": 50697,
+      "sha256": "03c535fab90c53fc49c8f9cff1689e8bc3287cf15f1d0bdc6002d82a14686efc"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/fusesoc/local_secureboot_minimal_soc_0.1/synth-vivado/local_secureboot_minimal_soc_0.1.runs/impl_1/arty_top.bit",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/impl_1/arty_top.bit",
+      "role": "Current Ibex custom C implementation",
+      "bytes": 3825988,
+      "sha256": "e737b20b278fb7c2ebf92a13fd5348d467e5f97b74c0384acd8ccb77496a0d6c"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/fusesoc/local_secureboot_minimal_soc_0.1/synth-vivado/local_secureboot_minimal_soc_0.1.runs/synth_1/runme.log",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/synth_1/runme.log",
+      "role": "Current Ibex synthesis and memory read",
+      "bytes": 138241,
+      "sha256": "b9982a7c35920b5335cc3c760e9e6b8b1ec10d1c49e1ddb1c5c6aba2af030981"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/quantacrypt-riscv/ibex setup/sw/main.c",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/source/main.c",
+      "role": "Custom C source",
+      "bytes": 1167,
+      "sha256": "633d368263f4ba656a1655727e38e44b2e2907420bceaaed82008c601c687d4c"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/firmware_build/synth/firmware/program.elf",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/firmware/program.elf",
+      "role": "Current compiler output",
+      "bytes": 10304,
+      "sha256": "c6c674b327ab2780196b201ad3e865e20806ed150c9247fcd901bd9f77143b10"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/firmware_build/synth/firmware/program.bin",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/firmware/program.bin",
+      "role": "Current compiler output",
+      "bytes": 659,
+      "sha256": "28269e46c7877b9d33f7ae31c518babe67af1fccd97f208bccd38787272823c4"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/firmware_build/synth/firmware/program.mem",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/firmware/program.mem",
+      "role": "Current compiler output",
+      "bytes": 147456,
+      "sha256": "38f6a00fd59298a4ac8fb684f1e4c9153e6ffa7fe8185257964f0c1aa2856796"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/firmware_build/synth/firmware/program.map",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/firmware/program.map",
+      "role": "Current compiler output",
+      "bytes": 4526,
+      "sha256": "76609cbef40e8fbf427cc3cfa31fc86f20d82424ea2f5e48ea67d232fc4fbe2a"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/firmware/program.mem",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_custom_c/gui_firmware/program.mem",
+      "role": "Memory image consumed by Vivado",
+      "bytes": 147456,
+      "sha256": "38f6a00fd59298a4ac8fb684f1e4c9153e6ffa7fe8185257964f0c1aa2856796"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/ibex_arty_a7_100t_uart.bit",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ibex_original/ibex_arty_a7_100t_uart.bit",
+      "role": "Original firmware bitstream built on 15 November",
+      "bytes": 3825988,
+      "sha256": "0b37344b5122c2bd333830415c4660bfda030a50c08e84c11111875fedc6ab75"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/verification_report.json",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_workspace_verification/build/verification_report.json",
+      "role": "Separate workspace verification copy",
+      "bytes": 7710,
+      "sha256": "aabaf3fcbc309286770aed511b79f9a979bf352462366584a61b941901697669"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/fpga/fpga_verification_report.json",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_workspace_verification/build/fpga/fpga_verification_report.json",
+      "role": "Separate workspace verification copy",
+      "bytes": 7555,
+      "sha256": "236622f7357dbff761c74f858c207a9e09d1c6b8c104b68d409cf7ca49fc66b1"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/logs/simulate_tb_modmul.log",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_workspace_verification/build/logs/simulate_tb_modmul.log",
+      "role": "Separate workspace verification copy",
+      "bytes": 130,
+      "sha256": "15083e553dc57090a8f1d890f9c46083c1d997288999e3525e2a92133c445326"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/logs/simulate_tb_ntt_accelerator.log",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_workspace_verification/build/logs/simulate_tb_ntt_accelerator.log",
+      "role": "Separate workspace verification copy",
+      "bytes": 1700,
+      "sha256": "7017e16a152adaa96c5d9c5c85ed2dbebcb999de0ffb5fbf7c52508e7416bf79"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/logs/simulate_tb_mmio.log",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_workspace_verification/build/logs/simulate_tb_mmio.log",
+      "role": "Separate workspace verification copy",
+      "bytes": 130,
+      "sha256": "cece53571ef88d45cf70b17bd84d52974d87da041683f15d2803d1240d39f181"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/fpga/logs/simulate_tb_ntt_uart_bridge.log",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_workspace_verification/build/fpga/logs/simulate_tb_ntt_uart_bridge.log",
+      "role": "Separate workspace verification copy",
+      "bytes": 350,
+      "sha256": "6261223044395f3e1b0d91a7da71d1453f789f3be94f8db72c655d49a6e94304"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/fpga/logs/simulate_tb_ntt_uart_phy.log",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_workspace_verification/build/fpga/logs/simulate_tb_ntt_uart_phy.log",
+      "role": "Separate workspace verification copy",
+      "bytes": 234,
+      "sha256": "4da055eaeb5e15b6988f55cee8033b665449cf7168b419d8f6afc8f451dcc826"
+    },
+    {
+      "source": "/home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/fpga/logs/simulate_tb_ntt_fpga_clock_reset.log",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/ntt_workspace_verification/build/fpga/logs/simulate_tb_ntt_fpga_clock_reset.log",
+      "role": "Separate workspace verification copy",
+      "bytes": 250,
+      "sha256": "93739040c6b46209ce2b782f1d7ef3548aed5a8386c77116784b7f82edfef364"
+    },
+    {
+      "source": "/tmp/codex-clipboard-5003262c-c6cb-498a-9c13-ed49af18f8cb.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/clipboard/ntt_failure.png",
+      "role": "Earlier clipboard view corresponding to E07",
+      "bytes": 476969,
+      "sha256": "63cd2fa35f633045b79b27c52e2b564544c82630cac11b5f671c3da640f2c0d1"
+    },
+    {
+      "source": "/tmp/codex-clipboard-a4237ae4-7655-443d-a65a-fc71ea58f475.png",
+      "archive": "/home/shaunak08/minor_project_fpga/output/evidence/2026-11-16/clipboard/ntt_self_test.png",
+      "role": "Earlier clipboard view corresponding to E10",
+      "bytes": 395919,
+      "sha256": "c86e004b64bb17a83afafd95df80eab034e8bd34bca6930d90dd3be5740316d3"
+    }
+  ],
+  "crops": {
+    "ibex_original": {
+      "original": "E01_16-02-30.png",
+      "box_pixels": [
+        90,
+        1270,
+        740,
+        1365
+      ]
+    },
+    "ibex_custom": {
+      "original": "E04_17-02-52.png",
+      "box_pixels": [
+        90,
+        120,
+        620,
+        215
+      ]
+    },
+    "ntt_project": {
+      "original": "E05_17-35-43.png",
+      "box_pixels": [
+        1107,
+        340,
+        2130,
+        665
+      ]
+    },
+    "ntt_overutil": {
+      "original": "E06_17-45-21.png",
+      "box_pixels": [
+        717,
+        1127,
+        1401,
+        1320
+      ]
+    },
+    "ntt_placer": {
+      "original": "E07_17-46-14.png",
+      "box_pixels": [
+        484,
+        1332,
+        1270,
+        1368
+      ]
+    },
+    "ntt_stale": {
+      "original": "E08_18-21-17.png",
+      "box_pixels": [
+        420,
+        236,
+        1248,
+        285
+      ]
+    },
+    "ntt_timing": {
+      "original": "E09_18-24-17.png",
+      "box_pixels": [
+        791,
+        1120,
+        2000,
+        1311
+      ]
+    },
+    "ntt_self_test": {
+      "original": "E10_18-32-49.png",
+      "box_pixels": [
+        91,
+        1192,
+        1400,
+        1338
+      ]
+    },
+    "ntt_ramp": {
+      "original": "E11_18-36-09.png",
+      "box_pixels": [
+        92,
+        1122,
+        1400,
+        1363
+      ]
+    },
+    "ntt_future_memory": {
+      "original": "E12_19-49-22.png",
+      "box_pixels": [
+        20,
+        65,
+        1028,
+        438
+      ]
+    },
+    "ntt_future_checks": {
+      "original": "E13_19-52-17.png",
+      "box_pixels": [
+        21,
+        275,
+        1028,
+        645
+      ]
+    }
+  },
+  "desktop_zip_comparison": {
+    "original_files": 77,
+    "all_unchanged": true,
+    "files": [
+      {
+        "path": "build/fpga/fpga_verification_report.json",
+        "unchanged": true
+      },
+      {
+        "path": "build/fpga/fpga_verification_tb_ntt_fpga_clock_reset.json",
+        "unchanged": true
+      },
+      {
+        "path": "build/fpga/logs/host_unit_tests.log",
+        "unchanged": true
+      },
+      {
+        "path": "build/fpga/logs/simulate_tb_ntt_fpga_clock_reset.log",
+        "unchanged": true
+      },
+      {
+        "path": "build/fpga/logs/simulate_tb_ntt_uart_bridge.log",
+        "unchanged": true
+      },
+      {
+        "path": "build/fpga/logs/simulate_tb_ntt_uart_phy.log",
+        "unchanged": true
+      },
+      {
+        "path": "build/fpga/preparation_report.json",
+        "unchanged": true
+      },
+      {
+        "path": "build/logs/reference.log",
+        "unchanged": true
+      },
+      {
+        "path": "build/logs/simulate_tb_mmio.log",
+        "unchanged": true
+      },
+      {
+        "path": "build/logs/simulate_tb_modmul.log",
+        "unchanged": true
+      },
+      {
+        "path": "build/logs/simulate_tb_ntt_accelerator.log",
+        "unchanged": true
+      },
+      {
+        "path": "build/reference_report.json",
+        "unchanged": true
+      },
+      {
+        "path": "build/verification_report.json",
+        "unchanged": true
+      },
+      {
+        "path": "docs/FPGA_LEARNING_GUIDE.md",
+        "unchanged": true
+      },
+      {
+        "path": "docs/FPGA_QUICKSTART.md",
+        "unchanged": true
+      },
+      {
+        "path": "docs/FPGA_READINESS.md",
+        "unchanged": true
+      },
+      {
+        "path": "docs/FPGA_UART_PROTOCOL.md",
+        "unchanged": true
+      },
+      {
+        "path": "docs/MMIO.md",
+        "unchanged": true
+      },
+      {
+        "path": "docs/SECURITY.md",
+        "unchanged": true
+      },
+      {
+        "path": "docs/VERIFICATION.md",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/BUILD_NOTES.md",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/constraints/arty_a7_100t.xdc",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/constraints/SOURCES.md",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/examples/ramp.json",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/host/ntt_fpga.py",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/host/requirements.txt",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/host/tests/test_host.py",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/rtl/ntt_fpga_clock_reset.sv",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/rtl/ntt_fpga_top.sv",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/rtl/ntt_uart_bridge.sv",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/rtl/ntt_uart_rx.sv",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/rtl/ntt_uart_tx.sv",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/RTL_NOTES.md",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/scripts/build.ps1",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/scripts/build.tcl",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/scripts/common.ps1",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/scripts/common.tcl",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/scripts/preflight.ps1",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/scripts/preflight.tcl",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/scripts/program.ps1",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/scripts/program.tcl",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/scripts/simulate.ps1",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/scripts/simulate.tcl",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/tb/tb_ntt_fpga_clock_reset.sv",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/tb/tb_ntt_uart_bridge.sv",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/tb/tb_ntt_uart_phy.sv",
+        "unchanged": true
+      },
+      {
+        "path": "fpga/tb/xilinx_clock_sim_models.sv",
+        "unchanged": true
+      },
+      {
+        "path": "README.md",
+        "unchanged": true
+      },
+      {
+        "path": "rtl/files.f",
+        "unchanged": true
+      },
+      {
+        "path": "rtl/ntt_accelerator.sv",
+        "unchanged": true
+      },
+      {
+        "path": "rtl/ntt_mmio.sv",
+        "unchanged": true
+      },
+      {
+        "path": "rtl/ntt_modmul.sv",
+        "unchanged": true
+      },
+      {
+        "path": "rtl/ntt_pkg.sv",
+        "unchanged": true
+      },
+      {
+        "path": "rtl/ntt_twiddle_rom.sv",
+        "unchanged": true
+      },
+      {
+        "path": "sw/ntt_accelerator.h",
+        "unchanged": true
+      },
+      {
+        "path": "tb/tb_mmio.sv",
+        "unchanged": true
+      },
+      {
+        "path": "tb/tb_modmul.sv",
+        "unchanged": true
+      },
+      {
+        "path": "tb/tb_ntt_accelerator.sv",
+        "unchanged": true
+      },
+      {
+        "path": "tests/reference_dilithium/config.h",
+        "unchanged": true
+      },
+      {
+        "path": "tests/reference_dilithium/LICENSE",
+        "unchanged": true
+      },
+      {
+        "path": "tests/reference_dilithium/ntt.c",
+        "unchanged": true
+      },
+      {
+        "path": "tests/reference_dilithium/ntt.h",
+        "unchanged": true
+      },
+      {
+        "path": "tests/reference_dilithium/params.h",
+        "unchanged": true
+      },
+      {
+        "path": "tests/reference_dilithium/reduce.c",
+        "unchanged": true
+      },
+      {
+        "path": "tests/reference_dilithium/reduce.h",
+        "unchanged": true
+      },
+      {
+        "path": "tests/reference_dilithium/UPSTREAM.json",
+        "unchanged": true
+      },
+      {
+        "path": "tests/test_reference.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/explain_accelerator.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/generate_vectors.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/package_fpga.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/reference_model.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/run_fpga_tests.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/run_tests.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/setup_iverilog.sh",
+        "unchanged": true
+      },
+      {
+        "path": "verify.ps1",
+        "unchanged": true
+      },
+      {
+        "path": "verify_fpga.ps1",
+        "unchanged": true
+      },
+      {
+        "path": "MANIFEST.sha256",
+        "unchanged": true
+      }
+    ]
+  },
+  "firmware_checks": {
+    "binary_bytes": 659,
+    "memory_words": 16384,
+    "matching_padding": true,
+    "memory_sha256": "38f6a00fd59298a4ac8fb684f1e4c9153e6ffa7fe8185257964f0c1aa2856796"
+  },
+  "ramp_recovery": {
+    "coefficients": 256,
+    "share0": "0 through 255",
+    "share1": "all zero",
+    "status": "PASS"
+  }
+}

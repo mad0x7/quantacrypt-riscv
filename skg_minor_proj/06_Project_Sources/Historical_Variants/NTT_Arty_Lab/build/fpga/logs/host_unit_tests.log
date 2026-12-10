@@ -1,0 +1,13 @@
+test_corruption_and_short_write_lock_transport (test_host.HostTests.test_corruption_and_short_write_lock_transport) ... ok
+test_fragmented_reply_and_complete_transaction_order (test_host.HostTests.test_fragmented_reply_and_complete_transaction_order) ... ok
+test_mmio_and_packet_rejections_are_not_retried (test_host.HostTests.test_mmio_and_packet_rejections_are_not_retried) ... ok
+test_nonfinite_timeout_rejected (test_host.HostTests.test_nonfinite_timeout_rejected) ... ok
+test_packet_wire_examples (test_host.HostTests.test_packet_wire_examples) ... ok
+test_response_validation (test_host.HostTests.test_response_validation) ... ok
+test_timeout_no_retry_and_transport_locks (test_host.HostTests.test_timeout_no_retry_and_transport_locks) ... ok
+test_validation_before_serial_side_effects (test_host.HostTests.test_validation_before_serial_side_effects) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.102s
+
+OK

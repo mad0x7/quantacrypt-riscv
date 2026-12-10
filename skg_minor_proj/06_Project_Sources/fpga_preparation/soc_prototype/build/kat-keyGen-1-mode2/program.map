@@ -1,0 +1,846 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+                              /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o (__lshrdi3)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+                              /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o (__ashldi3)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .text.mldsa44_sign
+                0x00000000       0x6e /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .text.mldsa44_sign_deterministic
+                0x00000000       0x12 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .text.mldsa44_verify
+                0x00000000       0x7a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .rodata.zero_randomness.0
+                0x00000000       0x20 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .rodata.empty_input
+                0x00000000        0x1 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .text.mldsa44_core_sign
+                0x00000000      0x3e2 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .text.mldsa44_core_verify
+                0x00000000      0x250 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text.pqcrystals_dilithium_fips202_ref_shake128_squeeze
+                0x00000000       0x24 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text.pqcrystals_dilithium_fips202_ref_shake128_absorb_once
+                0x00000000       0x2a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text.pqcrystals_dilithium_fips202_ref_shake128
+                0x00000000       0x58 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text.pqcrystals_dilithium_fips202_ref_sha3_256
+                0x00000000       0x8e /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text.pqcrystals_dilithium_fips202_ref_sha3_512
+                0x00000000       0x86 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .text.pqcrystals_dilithium2_ref_unpack_pk
+                0x00000000       0x54 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .text.pqcrystals_dilithium2_ref_unpack_sk
+                0x00000000       0xdc /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .text.pqcrystals_dilithium2_ref_pack_sig
+                0x00000000       0xbc /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .text.pqcrystals_dilithium2_ref_unpack_sig
+                0x00000000      0x10a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_poly_sub
+                0x00000000       0x28 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_poly_shiftl
+                0x00000000       0x12 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_poly_decompose
+                0x00000000       0x48 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_poly_make_hint
+                0x00000000       0x54 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_poly_use_hint
+                0x00000000       0x4a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_poly_chknorm
+                0x00000000       0x30 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_poly_challenge
+                0x00000000      0x12e /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_polyeta_unpack
+                0x00000000       0xbc /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_polyt1_unpack
+                0x00000000       0x58 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_polyt0_unpack
+                0x00000000      0x13a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_polyz_pack
+                0x00000000       0x7a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_polyz_unpack
+                0x00000000       0xae /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_poly_uniform_gamma1
+                0x00000000       0x40 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_polyw1_pack
+                0x00000000       0x4c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyvecl_uniform_gamma1
+                0x00000000       0x46 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyvecl_pointwise_poly_montgomery
+                0x00000000       0x42 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyvecl_chknorm
+                0x00000000       0x38 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyveck_sub
+                0x00000000       0x44 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyveck_shiftl
+                0x00000000       0x42 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyveck_ntt
+                0x00000000        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyveck_pointwise_poly_montgomery
+                0x00000000        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyveck_chknorm
+                0x00000000        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyveck_decompose
+                0x00000000       0x44 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyveck_make_hint
+                0x00000000       0x4e /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyveck_use_hint
+                0x00000000       0x44 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text.pqcrystals_dilithium2_ref_polyveck_pack_w1
+                0x00000000       0x36 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .text.pqcrystals_dilithium2_ref_freeze
+                0x00000000       0x20 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .text.pqcrystals_dilithium2_ref_decompose
+                0x00000000       0x4e /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .text.pqcrystals_dilithium2_ref_make_hint
+                0x00000000       0x2c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .text.pqcrystals_dilithium2_ref_use_hint
+                0x00000000       0x3e /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .text.board_set_mode
+                0x00000000        0xa /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .text.board_reset_ntt_stats
+                0x00000000       0x3a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .text.memset   0x00000000       0x14 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .comment       0x00000000       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .note.GNU-stack
+                0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .text          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+ .data          0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+ .bss           0x00000000        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .comment       0x00000000       0x19 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+ .comment       0x00000000       0x19 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+ram              0x00000000         0x00040000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+LOAD /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+LOAD /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a
+
+.vectors        0x00000000       0x84
+ *(.vectors)
+ .vectors       0x00000000       0x84 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+                0x00000000                _vectors
+                0x00000080                _reset
+
+.text           0x00000084     0x2ac0
+ *(.text.start)
+ .text.start    0x00000084       0xbc /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+                0x00000084                _start
+ *(.text .text.*)
+ .text.mldsa44_clear
+                0x00000140       0x12 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+                0x00000140                mldsa44_clear
+ .text.mldsa44_keypair_from_seed
+                0x00000152       0x12 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+                0x00000152                mldsa44_keypair_from_seed
+ .text.mldsa44_core_keypair_from_seed
+                0x00000164      0x176 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+                0x00000164                mldsa44_core_keypair_from_seed
+ .text.KeccakF1600_StatePermute
+                0x000002da     0x102c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text.keccak_absorb
+                0x00001306       0xe2 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text.keccak_squeeze
+                0x000013e8       0x6e /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text.keccak_absorb_once
+                0x00001456      0x128 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text.keccak_squeezeblocks
+                0x0000157e       0x9c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text.keccak_finalize.constprop.0
+                0x0000161a       0x4c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .text.pqcrystals_dilithium_fips202_ref_shake128_init
+                0x00001666       0x1a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x00001666                pqcrystals_dilithium_fips202_ref_shake128_init
+ .text.pqcrystals_dilithium_fips202_ref_shake128_absorb
+                0x00001680       0x28 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x00001680                pqcrystals_dilithium_fips202_ref_shake128_absorb
+ .text.pqcrystals_dilithium_fips202_ref_shake128_finalize
+                0x000016a8       0x28 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x000016a8                pqcrystals_dilithium_fips202_ref_shake128_finalize
+ .text.pqcrystals_dilithium_fips202_ref_shake128_squeezeblocks
+                0x000016d0        0xc /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x000016d0                pqcrystals_dilithium_fips202_ref_shake128_squeezeblocks
+ .text.pqcrystals_dilithium_fips202_ref_shake256_init
+                0x000016dc        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x000016dc                pqcrystals_dilithium_fips202_ref_shake256_init
+ .text.pqcrystals_dilithium_fips202_ref_shake256_absorb
+                0x000016e4       0x28 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x000016e4                pqcrystals_dilithium_fips202_ref_shake256_absorb
+ .text.pqcrystals_dilithium_fips202_ref_shake256_finalize
+                0x0000170c       0x28 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x0000170c                pqcrystals_dilithium_fips202_ref_shake256_finalize
+ .text.pqcrystals_dilithium_fips202_ref_shake256_squeeze
+                0x00001734       0x24 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x00001734                pqcrystals_dilithium_fips202_ref_shake256_squeeze
+ .text.pqcrystals_dilithium_fips202_ref_shake256_absorb_once
+                0x00001758       0x2a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x00001758                pqcrystals_dilithium_fips202_ref_shake256_absorb_once
+ .text.pqcrystals_dilithium_fips202_ref_shake256_squeezeblocks
+                0x00001782        0xc /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x00001782                pqcrystals_dilithium_fips202_ref_shake256_squeezeblocks
+ .text.pqcrystals_dilithium_fips202_ref_shake256
+                0x0000178e       0x58 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x0000178e                pqcrystals_dilithium_fips202_ref_shake256
+ .text.pqcrystals_dilithium2_ref_pack_pk
+                0x000017e6       0x56 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+                0x000017e6                pqcrystals_dilithium2_ref_pack_pk
+ .text.pqcrystals_dilithium2_ref_pack_sk
+                0x0000183c       0xdc /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+                0x0000183c                pqcrystals_dilithium2_ref_pack_sk
+ .text.rej_uniform
+                0x00001918       0x4e /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.rej_eta.constprop.0
+                0x00001966       0x70 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .text.pqcrystals_dilithium2_ref_poly_reduce
+                0x000019d6       0x2a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x000019d6                pqcrystals_dilithium2_ref_poly_reduce
+ .text.pqcrystals_dilithium2_ref_poly_caddq
+                0x00001a00       0x2a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x00001a00                pqcrystals_dilithium2_ref_poly_caddq
+ .text.pqcrystals_dilithium2_ref_poly_add
+                0x00001a2a       0x26 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x00001a2a                pqcrystals_dilithium2_ref_poly_add
+ .text.pqcrystals_dilithium2_ref_poly_ntt
+                0x00001a50        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x00001a50                pqcrystals_dilithium2_ref_poly_ntt
+ .text.pqcrystals_dilithium2_ref_poly_invntt_tomont
+                0x00001a58        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x00001a58                pqcrystals_dilithium2_ref_poly_invntt_tomont
+ .text.pqcrystals_dilithium2_ref_poly_pointwise_montgomery
+                0x00001a60       0x52 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x00001a60                pqcrystals_dilithium2_ref_poly_pointwise_montgomery
+ .text.pqcrystals_dilithium2_ref_poly_power2round
+                0x00001ab2       0x48 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x00001ab2                pqcrystals_dilithium2_ref_poly_power2round
+ .text.pqcrystals_dilithium2_ref_poly_uniform
+                0x00001afa       0xe6 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x00001afa                pqcrystals_dilithium2_ref_poly_uniform
+ .text.pqcrystals_dilithium2_ref_poly_uniform_eta
+                0x00001be0       0x8c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x00001be0                pqcrystals_dilithium2_ref_poly_uniform_eta
+ .text.pqcrystals_dilithium2_ref_polyeta_pack
+                0x00001c6c       0xae /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x00001c6c                pqcrystals_dilithium2_ref_polyeta_pack
+ .text.pqcrystals_dilithium2_ref_polyt1_pack
+                0x00001d1a       0x46 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x00001d1a                pqcrystals_dilithium2_ref_polyt1_pack
+ .text.pqcrystals_dilithium2_ref_polyt0_pack
+                0x00001d60       0xd8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                0x00001d60                pqcrystals_dilithium2_ref_polyt0_pack
+ .text.pqcrystals_dilithium2_ref_polyvec_matrix_expand
+                0x00001e38       0x62 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x00001e38                pqcrystals_dilithium2_ref_polyvec_matrix_expand
+ .text.pqcrystals_dilithium2_ref_polyvecl_uniform_eta
+                0x00001e9a       0x46 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x00001e9a                pqcrystals_dilithium2_ref_polyvecl_uniform_eta
+ .text.pqcrystals_dilithium2_ref_polyvecl_reduce
+                0x00001ee0       0x42 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x00001ee0                pqcrystals_dilithium2_ref_polyvecl_reduce
+ .text.pqcrystals_dilithium2_ref_polyvecl_add
+                0x00001f22       0x44 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x00001f22                pqcrystals_dilithium2_ref_polyvecl_add
+ .text.pqcrystals_dilithium2_ref_polyvecl_ntt
+                0x00001f66       0x42 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x00001f66                pqcrystals_dilithium2_ref_polyvecl_ntt
+ .text.pqcrystals_dilithium2_ref_polyvecl_invntt_tomont
+                0x00001fa8       0x42 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x00001fa8                pqcrystals_dilithium2_ref_polyvecl_invntt_tomont
+ .text.pqcrystals_dilithium2_ref_polyvecl_pointwise_acc_montgomery
+                0x00001fea       0x76 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x00001fea                pqcrystals_dilithium2_ref_polyvecl_pointwise_acc_montgomery
+ .text.pqcrystals_dilithium2_ref_polyvec_matrix_pointwise_montgomery
+                0x00002060       0x42 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x00002060                pqcrystals_dilithium2_ref_polyvec_matrix_pointwise_montgomery
+ .text.pqcrystals_dilithium2_ref_polyveck_uniform_eta
+                0x000020a2        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x000020a2                pqcrystals_dilithium2_ref_polyveck_uniform_eta
+ .text.pqcrystals_dilithium2_ref_polyveck_reduce
+                0x000020aa        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x000020aa                pqcrystals_dilithium2_ref_polyveck_reduce
+ .text.pqcrystals_dilithium2_ref_polyveck_caddq
+                0x000020b2       0x42 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x000020b2                pqcrystals_dilithium2_ref_polyveck_caddq
+ .text.pqcrystals_dilithium2_ref_polyveck_add
+                0x000020f4        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x000020f4                pqcrystals_dilithium2_ref_polyveck_add
+ .text.pqcrystals_dilithium2_ref_polyveck_invntt_tomont
+                0x000020fc        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x000020fc                pqcrystals_dilithium2_ref_polyveck_invntt_tomont
+ .text.pqcrystals_dilithium2_ref_polyveck_power2round
+                0x00002104       0x44 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                0x00002104                pqcrystals_dilithium2_ref_polyveck_power2round
+ .text.pqcrystals_dilithium2_ref_montgomery_reduce
+                0x00002148       0x1e /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+                0x00002148                pqcrystals_dilithium2_ref_montgomery_reduce
+ .text.pqcrystals_dilithium2_ref_reduce32
+                0x00002166       0x16 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+                0x00002166                pqcrystals_dilithium2_ref_reduce32
+ .text.pqcrystals_dilithium2_ref_caddq
+                0x0000217c       0x10 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+                0x0000217c                pqcrystals_dilithium2_ref_caddq
+ .text.pqcrystals_dilithium2_ref_power2round
+                0x0000218c       0x14 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+                0x0000218c                pqcrystals_dilithium2_ref_power2round
+ .text.pqcrystals_dilithium2_ref_dilithium_shake128_stream_init
+                0x000021a0       0x46 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+                0x000021a0                pqcrystals_dilithium2_ref_dilithium_shake128_stream_init
+ .text.pqcrystals_dilithium2_ref_dilithium_shake256_stream_init
+                0x000021e6       0x46 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+                0x000021e6                pqcrystals_dilithium2_ref_dilithium_shake256_stream_init
+ .text.board_sw_ntt
+                0x0000222c       0xc4 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+                0x0000222c                board_sw_ntt
+ .text.board_sw_invntt
+                0x000022f0       0xd2 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+                0x000022f0                board_sw_invntt
+ .text.pqcrystals_dilithium2_ref_ntt
+                0x000023c2       0x34 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+                0x000023c2                pqcrystals_dilithium2_ref_ntt
+ .text.pqcrystals_dilithium2_ref_invntt_tomont
+                0x000023f6       0x36 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+                0x000023f6                pqcrystals_dilithium2_ref_invntt_tomont
+ .text.ntt_accel_wait.constprop.0
+                0x0000242c       0x2c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .text.board_get_mode
+                0x00002458        0xa /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+                0x00002458                board_get_mode
+ .text.board_canonical
+                0x00002462       0x30 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+                0x00002462                board_canonical
+ .text.board_transform
+                0x00002492      0x2ae /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+                0x00002492                board_transform
+ .text.board_print_ntt_stats
+                0x00002740       0xc8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+                0x00002740                board_print_ntt_stats
+ .text.demo_puts
+                0x00002808       0x1c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                0x00002808                demo_puts
+ .text.demo_hex32
+                0x00002824       0x32 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                0x00002824                demo_hex32
+ .text.demo_hex64
+                0x00002856       0x38 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                0x00002856                demo_hex64
+ .text.demo_cycles
+                0x0000288e       0x12 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                0x0000288e                demo_cycles
+ .text.memcpy   0x000028a0       0x1c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                0x000028a0                memcpy
+ .text.board_print_stack
+                0x000028bc       0x8e /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                0x000028bc                board_print_stack
+ .text.ibex_finish
+                0x0000294a       0x2c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                0x0000294a                ibex_finish
+ .text.ibex_trap
+                0x00002976       0x5a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                0x00002976                ibex_trap
+ .text.startup.main
+                0x000029d0      0x104 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+                0x000029d0                main
+ .text          0x00002ad4       0x38 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+                0x00002ad4                __lshrdi3
+ .text          0x00002b0c       0x38 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+                0x00002b0c                __ashldi3
+
+.rodata         0x00002b48     0x1538
+ *(.srodata .srodata.* .rodata .rodata.*)
+ .rodata.pqcrystals_dilithium_fips202_ref_KeccakF_RoundConstants
+                0x00002b48       0xc0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                0x00002b48                pqcrystals_dilithium_fips202_ref_KeccakF_RoundConstants
+ .rodata.zetas  0x00002c08      0x400 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .rodata.board_transform.str1.4
+                0x00003008      0x124 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+                                 0x2a (size before relaxing)
+ .rodata.board_print_ntt_stats.str1.4
+                0x0000312c        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+                                 0x48 (size before relaxing)
+ .rodata.demo_hex64.str1.4
+                0x0000312c        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                                  0x3 (size before relaxing)
+ .rodata.board_print_stack.str1.4
+                0x0000312c        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                                 0x51 (size before relaxing)
+ .rodata.ibex_trap.str1.4
+                0x0000312c        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                                 0x1e (size before relaxing)
+ .rodata.digits.0
+                0x0000312c       0x11 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .rodata.main.str1.4
+                0x0000313d        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+                                 0x3c (size before relaxing)
+ *fill*         0x0000313d        0x3 
+ .rodata.kat_sk
+                0x00003140      0xa00 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .rodata.kat_pk
+                0x00003b40      0x520 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .rodata.kat_seed
+                0x00004060       0x20 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+
+.rela.dyn       0x00004080        0x0
+ .rela.text.board_print_stack
+                0x00004080        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .rela.text.start
+                0x00004080        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+
+.data_template  0x00004080       0x10
+                0x00004080                        . = ALIGN (0x10)
+                0x00004080                        __data_load = .
+                0x00004090                        . = (. + SIZEOF (.data))
+ *fill*         0x00004080       0x10 
+
+.data           0x00004090       0x10 load address 0x00004080
+                0x00004090                        . = ALIGN (0x10)
+                0x00004090                        __data_start = .
+                0x00004890                        __global_pointer$ = (. + 0x800)
+ *(.sdata .sdata.* .data .data.*)
+ .data.mode     0x00004090        0x4 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+                0x000040a0                        . = ALIGN (0x10)
+ *fill*         0x00004094        0xc 
+                0x000040a0                        __data_end = .
+
+.bss            0x000040a0     0x1b40 load address 0x00004090
+                0x000040a0                        . = ALIGN (0x10)
+                0x000040a0                        __bss_start = .
+ *(.sbss .sbss.* .bss .bss.* COMMON)
+ .bss.mapping_cycles
+                0x000040a0        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .bss.driver_cycles
+                0x000040a8        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .bss.conversion_cycles
+                0x000040b0        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .bss.calls     0x000040b8        0x8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .bss.out1      0x000040c0      0x400 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .bss.out0      0x000044c0      0x400 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .bss.in0       0x000048c0      0x400 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .bss.sk        0x00004cc0      0xa00 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .bss.pk        0x000056c0      0x520 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+                0x00005be0                        . = ALIGN (0x10)
+                0x00005be0                        __bss_end = .
+                0x00040000                        __stack_top = 0x40000
+                0x00020000                        __stack_bottom = 0x20000
+
+/DISCARD/
+ *(.comment .note .note.* .eh_frame .eh_frame.*)
+                0x00000001                        ASSERT ((_reset == 0x80), Ibex reset entry must be 0x80)
+                0x00000001                        ASSERT ((ADDR (.vectors) == 0x0), Ibex vector base must be zero)
+                0x00000001                        ASSERT ((__bss_end <= __stack_bottom), Firmware overlaps the reserved 128 KiB stack)
+OUTPUT(/mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/program.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x43
+ .riscv.attributes
+                0x00000000       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .riscv.attributes
+                0x0000003f       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .riscv.attributes
+                0x0000007e       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .riscv.attributes
+                0x000000bd       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .riscv.attributes
+                0x000000fc       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .riscv.attributes
+                0x0000013b       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .riscv.attributes
+                0x0000017a       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .riscv.attributes
+                0x000001b9       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .riscv.attributes
+                0x000001f8       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .riscv.attributes
+                0x00000237       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .riscv.attributes
+                0x00000276       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .riscv.attributes
+                0x000002b5       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .riscv.attributes
+                0x000002f4       0x43 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .riscv.attributes
+                0x00000337       0x3f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .riscv.attributes
+                0x00000376       0x41 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+ .riscv.attributes
+                0x000003b7       0x2a /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .riscv.attributes
+                0x000003e1       0x2a /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_info     0x00000000     0x6b7e
+ .debug_info    0x00000000      0x61d /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .debug_info    0x0000061d     0x1485 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .debug_info    0x00001aa2     0x10d1 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .debug_info    0x00002b73      0x570 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .debug_info    0x000030e3      0xf55 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .debug_info    0x00004038      0xd2b /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .debug_info    0x00004d63      0x171 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .debug_info    0x00004ed4      0x1a7 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .debug_info    0x0000507b      0x2d5 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .debug_info    0x00005350      0x1db /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .debug_info    0x0000552b      0x184 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .debug_info    0x000056af      0x88f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .debug_info    0x00005f3e      0x4f1 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .debug_info    0x0000642f      0x3dc /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .debug_info    0x0000680b       0x23 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+ .debug_info    0x0000682e      0x1a8 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_info    0x000069d6      0x1a8 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_abbrev   0x00000000     0x1bac
+ .debug_abbrev  0x00000000      0x1d0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .debug_abbrev  0x000001d0      0x1d2 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .debug_abbrev  0x000003a2      0x307 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .debug_abbrev  0x000006a9      0x143 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .debug_abbrev  0x000007ec      0x301 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .debug_abbrev  0x00000aed      0x288 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .debug_abbrev  0x00000d75       0xe9 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .debug_abbrev  0x00000e5e       0xe4 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .debug_abbrev  0x00000f42      0x111 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .debug_abbrev  0x00001053      0x121 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .debug_abbrev  0x00001174       0xe7 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .debug_abbrev  0x0000125b      0x333 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .debug_abbrev  0x0000158e      0x223 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .debug_abbrev  0x000017b1      0x1d1 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .debug_abbrev  0x00001982       0x12 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+ .debug_abbrev  0x00001994      0x10c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_abbrev  0x00001aa0      0x10c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_loclists
+                0x00000000     0x4157
+ .debug_loclists
+                0x00000000      0x4ed /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .debug_loclists
+                0x000004ed      0x2ff /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .debug_loclists
+                0x000007ec     0x18b7 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .debug_loclists
+                0x000020a3      0x504 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .debug_loclists
+                0x000025a7      0xae8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .debug_loclists
+                0x0000308f      0x6bf /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .debug_loclists
+                0x0000374e       0xcc /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .debug_loclists
+                0x0000381a      0x11a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .debug_loclists
+                0x00003934       0xa8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .debug_loclists
+                0x000039dc      0x183 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .debug_loclists
+                0x00003b5f       0x82 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .debug_loclists
+                0x00003be1      0x35b /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .debug_loclists
+                0x00003f3c       0xe2 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .debug_loclists
+                0x0000401e       0x63 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .debug_loclists
+                0x00004081       0x6b /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_loclists
+                0x000040ec       0x6b /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_aranges  0x00000000      0x580
+ .debug_aranges
+                0x00000000       0x40 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .debug_aranges
+                0x00000040       0x30 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .debug_aranges
+                0x00000070       0xc8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .debug_aranges
+                0x00000138       0x48 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .debug_aranges
+                0x00000180       0xf8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .debug_aranges
+                0x00000278       0xe8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .debug_aranges
+                0x00000360       0x38 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .debug_aranges
+                0x00000398       0x38 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .debug_aranges
+                0x000003d0       0x28 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .debug_aranges
+                0x000003f8       0x28 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .debug_aranges
+                0x00000420       0x28 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .debug_aranges
+                0x00000448       0x50 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .debug_aranges
+                0x00000498       0x60 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .debug_aranges
+                0x000004f8       0x20 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .debug_aranges
+                0x00000518       0x28 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+ .debug_aranges
+                0x00000540       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_aranges
+                0x00000560       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_rnglists
+                0x00000000      0x54d
+ .debug_rnglists
+                0x00000000       0x7c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .debug_rnglists
+                0x0000007c       0x2e /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .debug_rnglists
+                0x000000aa       0xd3 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .debug_rnglists
+                0x0000017d       0x35 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .debug_rnglists
+                0x000001b2       0xbd /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .debug_rnglists
+                0x0000026f       0xa9 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .debug_rnglists
+                0x00000318       0x31 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .debug_rnglists
+                0x00000349       0x25 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .debug_rnglists
+                0x0000036e       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .debug_rnglists
+                0x00000387       0x1b /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .debug_rnglists
+                0x000003a2       0x19 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .debug_rnglists
+                0x000003bb       0xec /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .debug_rnglists
+                0x000004a7       0x77 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .debug_rnglists
+                0x0000051e       0x14 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .debug_rnglists
+                0x00000532       0x1b /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+
+.debug_line     0x00000000     0x8e9d
+ .debug_line    0x00000000      0x464 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .debug_line    0x00000464      0x7a0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .debug_line    0x00000c04     0x2b3c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .debug_line    0x00003740      0xa50 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .debug_line    0x00004190     0x2105 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .debug_line    0x00006295      0xc75 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .debug_line    0x00006f0a      0x1b2 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .debug_line    0x000070bc      0x2c5 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .debug_line    0x00007381      0x10d /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .debug_line    0x0000748e      0x3d8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .debug_line    0x00007866      0x14a /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .debug_line    0x000079b0      0x86c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .debug_line    0x0000821c      0x618 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .debug_line    0x00008834      0x32f /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .debug_line    0x00008b63      0x12c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+ .debug_line    0x00008c8f      0x107 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_line    0x00008d96      0x107 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+
+.debug_str      0x00000000     0x16ae
+ .debug_str     0x00000000     0x16ae /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+                                0x28b (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+                                0x8d7 (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                                0x58b (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+                                0x390 (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                                0x8da (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                                0x901 (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+                                0x1f6 (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+                                0x1f4 (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+                                0x339 (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+                                0x1c0 (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+                                0x1e0 (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+                                0x38a (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                                0x26b (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+                                0x24a (size before relaxing)
+ .debug_str     0x000016ae        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+                                 0x78 (size before relaxing)
+ .debug_str     0x000016ae        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+                                0x1ce (size before relaxing)
+ .debug_str     0x000016ae        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+                                0x1ce (size before relaxing)
+
+.debug_line_str
+                0x00000000      0x85b
+ .debug_line_str
+                0x00000000      0x85b /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+                                0x148 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+                                0x1c5 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+                                0x160 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+                                0x15e (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+                                0x184 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+                                0x15e (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+                                0x14a (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+                                0x150 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+                                0x178 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+                                0x184 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+                                0x130 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+                                0x227 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+                                0x184 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+                                0x233 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/14-start.o
+                                 0x69 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+                                0x148 (size before relaxing)
+ .debug_line_str
+                0x0000085b        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)
+                                0x148 (size before relaxing)
+
+.debug_frame    0x00000000     0x11c0
+ .debug_frame   0x00000000       0x88 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/00-mldsa44.o
+ .debug_frame   0x00000088      0x108 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/01-sign_core.o
+ .debug_frame   0x00000190      0x3c0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/02-fips202.o
+ .debug_frame   0x00000550      0x134 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/03-packing.o
+ .debug_frame   0x00000684      0x338 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/04-poly.o
+ .debug_frame   0x000009bc      0x3c4 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/05-polyvec.o
+ .debug_frame   0x00000d80       0x5c /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/06-reduce.o
+ .debug_frame   0x00000ddc       0x64 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/07-rounding.o
+ .debug_frame   0x00000e40       0x50 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/08-symmetric-shake.o
+ .debug_frame   0x00000e90       0xa8 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/09-ntt_software.o
+ .debug_frame   0x00000f38       0x68 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/10-ntt_dispatch.o
+ .debug_frame   0x00000fa0       0xd0 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/11-board_ntt.o
+ .debug_frame   0x00001070       0xdc /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/12-board_platform.o
+ .debug_frame   0x0000114c       0x34 /mnt/c/Users/Dell/Desktop/minor project/soc_prototype/build/kat-keyGen-1-mode2/13-kat_main.o
+ .debug_frame   0x00001180       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_frame   0x000011a0       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_ashldi3.o)

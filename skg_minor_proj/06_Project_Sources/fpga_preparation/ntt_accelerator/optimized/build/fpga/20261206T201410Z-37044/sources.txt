@@ -1,0 +1,11 @@
+/home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/rtl/ntt_pkg.sv
+/home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/rtl/ntt_modmul.sv
+/home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/rtl/ntt_twiddle_rom.sv
+/home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/optimized/rtl/ntt_accelerator.sv
+/home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/rtl/ntt_mmio.sv
+/home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/fpga/rtl/ntt_uart_rx.sv
+/home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/fpga/rtl/ntt_uart_tx.sv
+/home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/fpga/rtl/ntt_uart_bridge.sv
+/home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/fpga/rtl/ntt_fpga_clock_reset.sv
+/home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/fpga/rtl/ntt_fpga_top.sv
+/home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/optimized/fpga/arty_a7_100t.xdc

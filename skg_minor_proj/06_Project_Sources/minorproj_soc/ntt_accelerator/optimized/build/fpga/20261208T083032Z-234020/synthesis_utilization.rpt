@@ -1,0 +1,38 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Tue Dec  8 14:01:08 2026
+| Host         : SKG-DELL running 64-bit Ubuntu 26.04.1 LTS
+| Command      : report_utilization -hierarchical -file /home/shaunak08/Desktop/minorproj_soc/ntt_accelerator/./optimized/build/fpga/20261208T083032Z-234020/synthesis_utilization.rpt
+| Design       : ntt_fpga_top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------+-----------------+------------+------------+---------+------+-----+--------+--------+------------+
+|     Instance     |      Module     | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------+-----------------+------------+------------+---------+------+-----+--------+--------+------------+
+| ntt_fpga_top     |           (top) |       1568 |       1568 |       0 |    0 | 850 |      2 |      0 |          4 |
+|   (ntt_fpga_top) |           (top) |         21 |         21 |       0 |    0 |  25 |      0 |      0 |          0 |
+|   u_bridge       | ntt_uart_bridge |       1545 |       1545 |       0 |    0 | 822 |      2 |      0 |          4 |
+|     (u_bridge)   | ntt_uart_bridge |         25 |         25 |       0 |    0 | 138 |      0 |      0 |          0 |
+|     u_mmio       |        ntt_mmio |       1410 |       1410 |       0 |    0 | 628 |      2 |      0 |          4 |
+|       (u_mmio)   |        ntt_mmio |         29 |         29 |       0 |    0 |  52 |      0 |      0 |          0 |
+|       u_core     | ntt_accelerator |       1381 |       1381 |       0 |    0 | 576 |      2 |      0 |          4 |
+|         (u_core) | ntt_accelerator |        330 |        330 |       0 |    0 | 308 |      2 |      0 |          0 |
+|         u_mul0   |      ntt_modmul |        394 |        394 |       0 |    0 | 132 |      0 |      0 |          2 |
+|         u_mul1   |    ntt_modmul_0 |        635 |        635 |       0 |    0 | 136 |      0 |      0 |          2 |
+|     u_rx         |     ntt_uart_rx |         74 |         74 |       0 |    0 |  34 |      0 |      0 |          0 |
++------------------+-----------------+------------+------------+---------+------+-----+--------+--------+------------+
+
+

@@ -1,0 +1,39 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Dec  7 01:45:23 2026
+| Host         : SKG-DELL running 64-bit Ubuntu 26.04.1 LTS
+| Command      : report_utilization -hierarchical -file /home/shaunak08/Desktop/fpga_preparation/ntt_accelerator/optimized/build/fpga/20261206T201410Z-37044/utilization.rpt
+| Design       : ntt_fpga_top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------+-----------------+------------+------------+---------+------+-----+--------+--------+------------+
+|     Instance     |      Module     | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------+-----------------+------------+------------+---------+------+-----+--------+--------+------------+
+| ntt_fpga_top     |           (top) |       1593 |       1593 |       0 |    0 | 833 |      2 |      0 |          4 |
+|   (ntt_fpga_top) |           (top) |         20 |         20 |       0 |    0 | 117 |      0 |      0 |          0 |
+|   u_bridge       | ntt_uart_bridge |       1572 |       1572 |       0 |    0 | 713 |      2 |      0 |          4 |
+|     (u_bridge)   | ntt_uart_bridge |         25 |         25 |       0 |    0 | 138 |      0 |      0 |          0 |
+|     u_mmio       |        ntt_mmio |       1448 |       1448 |       0 |    0 | 519 |      2 |      0 |          4 |
+|       (u_mmio)   |        ntt_mmio |         29 |         29 |       0 |    0 |  54 |      0 |      0 |          0 |
+|       u_core     | ntt_accelerator |       1420 |       1420 |       0 |    0 | 465 |      2 |      0 |          4 |
+|         (u_core) | ntt_accelerator |        393 |        393 |       0 |    0 | 197 |      2 |      0 |          0 |
+|         u_mul0   |      ntt_modmul |        519 |        519 |       0 |    0 | 136 |      0 |      0 |          2 |
+|         u_mul1   |    ntt_modmul_0 |        494 |        494 |       0 |    0 | 132 |      0 |      0 |          2 |
+|     u_rx         |     ntt_uart_rx |         69 |         69 |       0 |    0 |  34 |      0 |      0 |          0 |
++------------------+-----------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

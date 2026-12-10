@@ -1,0 +1,7 @@
+{
+  "kind": "keyGen",
+  "tcId": 1,
+  "tgId": 1,
+  "interface": "keygen",
+  "expected_valid": null
+}

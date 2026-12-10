@@ -1,0 +1,125 @@
+
+Discarded input sections
+
+ .llvm_addrsig  0x00000000        0x0 /tmp/main-5ec13d.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x00000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00010000                        __stack_top = (ORIGIN (RAM) + LENGTH (RAM))
+                0x0000f000                        __stack_bottom = (__stack_top - 0x1000)
+
+.vectors        0x00000000       0xca
+ *(.vectors)
+ .vectors       0x00000000       0xca /tmp/start-ba3dd9.o
+                0x00000000                _vectors
+                0x00000080                _start
+
+.text           0x000000ca      0x17a
+ *(.text .text.*)
+ .text          0x000000ca        0x0 /tmp/start-ba3dd9.o
+ .text.trap     0x000000ca        0xc /tmp/start-ba3dd9.o
+ .text          0x000000d6      0x16e /tmp/main-5ec13d.o
+                0x000000d6                main
+
+.rodata         0x00000244       0x4f
+ *(.srodata .srodata.* .rodata .rodata.*)
+ .rodata.str1.1
+                0x00000244       0x4f /tmp/main-5ec13d.o
+                                 0x52 (size before relaxing)
+
+.rela.dyn       0x00000294        0x0
+ .rela.vectors  0x00000294        0x0 /tmp/start-ba3dd9.o
+
+.data           0x00000293        0x1
+                0x00000294                        . = ALIGN (0x4)
+ *fill*         0x00000293        0x1 
+                0x00000a94                        __global_pointer$ = (. + 0x800)
+ *(.sdata .sdata.* .data .data.*)
+
+.bss            0x00000294        0x0
+                0x00000294                        . = ALIGN (0x4)
+                0x00000294                        __bss_start = .
+ *(.sbss .sbss.* .bss .bss.*)
+ *(COMMON)
+                0x00000294                        . = ALIGN (0x4)
+                0x00000294                        __bss_end = .
+                0x00000001                        ASSERT ((_start == 0x80), Reset entry must be at 0x80)
+                0x00000001                        ASSERT ((__bss_end <= __stack_bottom), Firmware overlaps reserved 4 KiB stack)
+LOAD /tmp/start-ba3dd9.o
+LOAD /tmp/main-5ec13d.o
+OUTPUT(/home/shaunak08/minor_project_fpga/arty_a7_100t_gui/firmware_build/synth/firmware/program.elf elf32-littleriscv)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/start-ba3dd9.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/main-5ec13d.o
+
+.riscv.attributes
+                0x00000000       0x3f
+ .riscv.attributes
+                0x00000000       0x3d /tmp/start-ba3dd9.o
+ .riscv.attributes
+                0x0000003d       0x3f /tmp/main-5ec13d.o
+
+.comment        0x00000000       0x74
+ .comment       0x00000000       0x74 /tmp/main-5ec13d.o
+                                 0x75 (size before relaxing)
+
+.debug_info     0x00000000      0x34c
+ .debug_info    0x00000000      0x157 /tmp/start-ba3dd9.o
+ .debug_info    0x00000157      0x1f5 /tmp/main-5ec13d.o
+
+.debug_abbrev   0x00000000      0x159
+ .debug_abbrev  0x00000000       0x1f /tmp/start-ba3dd9.o
+ .debug_abbrev  0x0000001f      0x13a /tmp/main-5ec13d.o
+
+.debug_aranges  0x00000000       0x28
+ .debug_aranges
+                0x00000000       0x28 /tmp/start-ba3dd9.o
+
+.debug_rnglists
+                0x00000000       0x69
+ .debug_rnglists
+                0x00000000       0x1a /tmp/start-ba3dd9.o
+ .debug_rnglists
+                0x0000001a       0x4f /tmp/main-5ec13d.o
+
+.debug_line     0x00000000      0x344
+ .debug_line    0x00000000      0x141 /tmp/start-ba3dd9.o
+ .debug_line    0x00000141      0x203 /tmp/main-5ec13d.o
+
+.debug_line_str
+                0x00000000      0x141
+ .debug_line_str
+                0x00000000      0x141 /tmp/start-ba3dd9.o
+                                 0x8b (size before relaxing)
+ .debug_line_str
+                0x00000141       0xfd /tmp/main-5ec13d.o
+
+.debug_loclists
+                0x00000000       0x7e
+ .debug_loclists
+                0x00000000       0x7e /tmp/main-5ec13d.o
+
+.debug_str_offsets
+                0x00000000       0x60
+ .debug_str_offsets
+                0x00000000       0x60 /tmp/main-5ec13d.o
+
+.debug_str      0x00000000      0x184
+ .debug_str     0x00000000      0x184 /tmp/main-5ec13d.o
+                                0x18f (size before relaxing)
+
+.debug_addr     0x00000000       0x48
+ .debug_addr    0x00000000       0x48 /tmp/main-5ec13d.o
+
+.debug_frame    0x00000000       0x48
+ .debug_frame   0x00000000       0x48 /tmp/main-5ec13d.o

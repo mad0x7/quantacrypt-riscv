@@ -1,0 +1,39 @@
+Verilator RTL simulation in an isolated project copy: CASES="valid rollback digest format" make sim
+
+CASE /tmp/quantacrypt-uart.bSuiYn/project/build/firmware/flash/valid.bin expected PASS
+SECURE BOOT
+Reading firmware manifest from SPI flash
+Checking firmware version: image=2, minimum=2
+Version check passed
+Reading firmware payload: 216 bytes
+Checking payload SHA-256
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a346 driver=0x0000000000049dc7 map_clear=0x0000000000030808
+HMAC AND AES OK
+HANDOFF
+CORRECT FIRMWARE Booted
+PASS after 69550901 clocks
+CASE /tmp/quantacrypt-uart.bSuiYn/project/build/firmware/flash/rollback.bin expected ROLLBACK
+SECURE BOOT
+Reading firmware manifest from SPI flash
+Checking firmware version: image=1, minimum=2
+Image version is below the minimum
+ROLLBACK detected. Firmware rejected
+PASS after 799887 clocks
+CASE /tmp/quantacrypt-uart.bSuiYn/project/build/firmware/flash/digest.bin expected DIGEST
+SECURE BOOT
+Reading firmware manifest from SPI flash
+Checking firmware version: image=2, minimum=2
+Version check passed
+Reading firmware payload: 216 bytes
+Checking payload SHA-256
+SHA-256 mismatch
+Manipulated firmware rejected
+PASS after 1227926 clocks
+CASE /tmp/quantacrypt-uart.bSuiYn/project/build/firmware/flash/format.bin expected FORMAT
+SECURE BOOT
+Reading firmware manifest from SPI flash
+REJECT FORMAT
+PASS after 568527 clocks

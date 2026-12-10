@@ -1,0 +1,101 @@
+{
+  "scope": "fpga_wrapper_rtl_subset",
+  "selected_testbench": "tb_ntt_fpga_clock_reset",
+  "status": "PASS",
+  "core_regression_included": false,
+  "started_utc": "2026-11-15T17:26:45Z",
+  "checks": [
+    {
+      "name": "iverilog_version",
+      "status": "PASS",
+      "returncode": 0,
+      "command": [
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/tools/iverilog/usr/bin/iverilog",
+        "-B",
+        "build/tools/iverilog/usr/lib/x86_64-linux-gnu/ivl",
+        "-V"
+      ],
+      "seconds": 0.343,
+      "log": "build/fpga/logs/iverilog_version.log"
+    },
+    {
+      "name": "compile_tb_ntt_fpga_clock_reset",
+      "status": "PASS",
+      "returncode": 0,
+      "command": [
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/tools/iverilog/usr/bin/iverilog",
+        "-g2012",
+        "-Wall",
+        "-Ibuild/vectors",
+        "-s",
+        "tb_ntt_fpga_clock_reset",
+        "-o",
+        "build/fpga/tb_ntt_fpga_clock_reset.vvp",
+        "-B",
+        "build/tools/iverilog/usr/lib/x86_64-linux-gnu/ivl",
+        "rtl/ntt_pkg.sv",
+        "rtl/ntt_modmul.sv",
+        "rtl/ntt_twiddle_rom.sv",
+        "rtl/ntt_accelerator.sv",
+        "rtl/ntt_mmio.sv",
+        "fpga/rtl/ntt_uart_rx.sv",
+        "fpga/rtl/ntt_uart_tx.sv",
+        "fpga/rtl/ntt_uart_bridge.sv",
+        "fpga/rtl/ntt_fpga_clock_reset.sv",
+        "fpga/rtl/ntt_fpga_top.sv",
+        "fpga/tb/xilinx_clock_sim_models.sv",
+        "fpga/tb/tb_ntt_fpga_clock_reset.sv"
+      ],
+      "seconds": 0.564,
+      "log": "build/fpga/logs/compile_tb_ntt_fpga_clock_reset.log"
+    },
+    {
+      "name": "simulate_tb_ntt_fpga_clock_reset",
+      "status": "PASS",
+      "returncode": 0,
+      "command": [
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/tools/iverilog/usr/bin/vvp",
+        "build/fpga/tb_ntt_fpga_clock_reset.vvp"
+      ],
+      "seconds": 0.279,
+      "log": "build/fpga/logs/simulate_tb_ntt_fpga_clock_reset.log"
+    }
+  ],
+  "limitation": "Simulation only. Clock primitive models are simplified. No Vivado implementation or physical-board validation.",
+  "source_sha256": {
+    "rtl/ntt_accelerator.sv": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+    "rtl/ntt_mmio.sv": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+    "rtl/ntt_modmul.sv": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+    "rtl/ntt_pkg.sv": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+    "rtl/ntt_twiddle_rom.sv": "1908000771bcaf750743d1630fae408f790e19919ba0bc73c77be968532aa869",
+    "fpga/constraints/arty_a7_100t.xdc": "972cd7f7cd8559ea8af4c468576668adecd3529b56bbcb1766590c38034ef828",
+    "fpga/host/ntt_fpga.py": "f4a8e49eff7490a7a86cf073ac52a7f286e0b3730daac0c919a7cd61cc09d525",
+    "fpga/host/tests/test_host.py": "b939bd6eb19899ecb2b2a0426a8be56dd001bd08f17a2cf2e2e6d57f270b6bed",
+    "fpga/rtl/ntt_fpga_clock_reset.sv": "ce5c23f56b2899f11f4b9ec02cb5e95861fbd9274f1f4c112fe8e993fe6f0f67",
+    "fpga/rtl/ntt_fpga_top.sv": "1564f566177de574b435040142993b165ece3b45aa1bf8e61a9ca22d528b447a",
+    "fpga/rtl/ntt_uart_bridge.sv": "4913448b233d972681f3ac7f5a2ede262f1e47d029d9a3bf7f4aeb0d5a4e89c8",
+    "fpga/rtl/ntt_uart_rx.sv": "59326d05ce033f760929789a660714dc6feada05016cf3b118dd2564ce543976",
+    "fpga/rtl/ntt_uart_tx.sv": "e0e7ce0ca2f05164b6f4b8fd72be6f2cd2c5d0f40c9edbdcd5269c8aca6ead7f",
+    "fpga/scripts/build.ps1": "59c32c15a6d1482eac0c7c8ac374ab9a5a37421e1d832c6fb6f1a48ea21b85e2",
+    "fpga/scripts/build.tcl": "44178dbbbe137a420ebd76cb26c45e9ab806448b97cebc5884876873b6a3ac91",
+    "fpga/scripts/common.ps1": "3b8ffb77168224623c62c24d24c3f9d258f023ab54fccdad316343d85cd2c968",
+    "fpga/scripts/common.tcl": "004471adbcb17c0790f234ad36d46f63303d891d6033b70e9ecc65ee79e2046f",
+    "fpga/scripts/preflight.ps1": "582d403c209c48e3411741886c2bcf7057f611afd478a7d2c5d56a194c8e041c",
+    "fpga/scripts/preflight.tcl": "594c8debca0c3881936d189ce3399a99077e609106f5c8d0d83e82186d1e16fc",
+    "fpga/scripts/program.ps1": "3748b2c9adc9b6f74ed649225f73431b2a984c1c498a217237a58811a7b7c0f0",
+    "fpga/scripts/program.tcl": "b0226a923c6000d51c1f2bb89edccc65ce176c580524f2820cf1228c7e2b5d62",
+    "fpga/scripts/simulate.ps1": "97fb011f66f27fe1270fc7e6b6b4f4b373a1c15f931719c9a8224128f1601b49",
+    "fpga/scripts/simulate.tcl": "5b176eae8b0422651a50ed2e5fb4970cc2c97f2e851cabfc15964bffabafa0cb",
+    "fpga/tb/tb_ntt_fpga_clock_reset.sv": "5382b0e1719cf08669a81fdf0b98e930ee16aac25a92fbeb2d1f4e4cf1f91b80",
+    "fpga/tb/tb_ntt_uart_bridge.sv": "0e9d81a6d177ca7e78e8d56abbaf117c0f62343ca5eb094222f9c4ba035686fd",
+    "fpga/tb/tb_ntt_uart_phy.sv": "f4aa6c1955048d6340081d73759786349deb63f6bb6d8644badfb5bbb4f3e212",
+    "fpga/tb/xilinx_clock_sim_models.sv": "78e1b4014888648c1200e84f1bafd53a73ecda16b3e55d8fbb2245d83365d0c1",
+    "tools/explain_accelerator.py": "f2a276de8523d0200b6a19f0cf6f24a5ee99fccb83a7f565ef9eee1088ba3922",
+    "tools/generate_vectors.py": "ad4cea2c1c1e27109f602502bfa857650608049822ece5c067684f9061d9e19a",
+    "tools/package_fpga.py": "bdb2631d042d33883ba50f4682c08c2dde546f79df4d385310793340f4cbacfa",
+    "tools/reference_model.py": "b903fa24d0b7443dde654e4b92dbe8253bc4b21ecf9f458eb122accf122dfe6b",
+    "tools/run_fpga_tests.py": "751bbca0c69b459087715b19049cbe158fc5324687ad751ffea937e7acc19392",
+    "tools/run_tests.py": "46dabf3e1364772cde607eb5637d61fee9792441e7e49a3462a572d3ce7e4a33"
+  },
+  "finished_utc": "2026-11-15T17:26:48Z"
+}

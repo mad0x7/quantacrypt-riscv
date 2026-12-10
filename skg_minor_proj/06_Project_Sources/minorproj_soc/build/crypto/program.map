@@ -1,0 +1,378 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/ccNBBHBi.o
+ .data          0x00000000        0x0 /tmp/ccNBBHBi.o
+ .bss           0x00000000        0x0 /tmp/ccNBBHBi.o
+ .text          0x00000000        0x0 /tmp/cci5r0Z5.o
+ .data          0x00000000        0x0 /tmp/cci5r0Z5.o
+ .bss           0x00000000        0x0 /tmp/cci5r0Z5.o
+ .text          0x00000000        0x0 /tmp/ccQ53Fkr.o
+ .data          0x00000000        0x0 /tmp/ccQ53Fkr.o
+ .bss           0x00000000        0x0 /tmp/ccQ53Fkr.o
+ .text          0x00000000        0x0 /tmp/ccyp22JM.o
+ .data          0x00000000        0x0 /tmp/ccyp22JM.o
+ .bss           0x00000000        0x0 /tmp/ccyp22JM.o
+ .text.qc_ecdsa_p256_verify
+                0x00000000       0x3a /tmp/ccyp22JM.o
+ .text          0x00000000        0x0 /tmp/cc09H8os.o
+ .data          0x00000000        0x0 /tmp/cc09H8os.o
+ .bss           0x00000000        0x0 /tmp/cc09H8os.o
+ .text.qc_hmac_sha256_update
+                0x00000000        0x8 /tmp/cc09H8os.o
+ .text.qc_hmac_sha256_final
+                0x00000000       0x4e /tmp/cc09H8os.o
+ .text          0x00000000        0x0 /tmp/ccTvAMeP.o
+ .data          0x00000000        0x0 /tmp/ccTvAMeP.o
+ .bss           0x00000000        0x0 /tmp/ccTvAMeP.o
+ .text          0x00000000        0x0 /tmp/ccohXS30.o
+ .data          0x00000000        0x0 /tmp/ccohXS30.o
+ .bss           0x00000000        0x0 /tmp/ccohXS30.o
+ .text.u256_to_bytes
+                0x00000000       0x32 /tmp/ccohXS30.o
+ .text.scalar_gen_with_pub
+                0x00000000       0x76 /tmp/ccohXS30.o
+ .text.p256_gen_keypair
+                0x00000000       0xda /tmp/ccohXS30.o
+ .text.p256_ecdh_shared_secret
+                0x00000000       0xb0 /tmp/ccohXS30.o
+ .text.p256_ecdsa_sign
+                0x00000000      0x238 /tmp/ccohXS30.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x00000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/ccNBBHBi.o
+LOAD /tmp/cci5r0Z5.o
+LOAD /tmp/ccQ53Fkr.o
+LOAD /tmp/ccyp22JM.o
+LOAD /tmp/cc09H8os.o
+LOAD /tmp/ccTvAMeP.o
+LOAD /tmp/ccohXS30.o
+LOAD /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a
+                0x00010000                        __stack_top = (ORIGIN (RAM) + LENGTH (RAM))
+                0x0000f000                        __stack_bottom = (__stack_top - 0x1000)
+
+.vectors        0x00000000       0xca
+ *(.vectors)
+ .vectors       0x00000000       0xca /tmp/ccNBBHBi.o
+                0x00000000                _vectors
+                0x00000080                _start
+
+.text           0x000000ca     0x1ff8
+ *(.text .text.*)
+ .text.trap     0x000000ca        0xc /tmp/ccNBBHBi.o
+ .text.uart_puts
+                0x000000d6       0x22 /tmp/cci5r0Z5.o
+ .text.memset   0x000000f8       0x18 /tmp/cci5r0Z5.o
+                0x000000f8                memset
+ .text.startup.main
+                0x00000110      0x4a8 /tmp/cci5r0Z5.o
+                0x00000110                main
+ .text.qc_aes128_ctr
+                0x000005b8      0x374 /tmp/ccQ53Fkr.o
+                0x000005b8                qc_aes128_ctr
+ .text.qc_ecdsa_p256_verify_digest
+                0x0000092c       0x20 /tmp/ccyp22JM.o
+                0x0000092c                qc_ecdsa_p256_verify_digest
+ .text.qc_hmac_sha256_init
+                0x0000094c       0xdc /tmp/cc09H8os.o
+                0x0000094c                qc_hmac_sha256_init
+ .text.qc_hmac_sha256
+                0x00000a28       0x84 /tmp/cc09H8os.o
+                0x00000a28                qc_hmac_sha256
+ .text.qc_hmac_sha256_verify
+                0x00000aac       0xb6 /tmp/cc09H8os.o
+                0x00000aac                qc_hmac_sha256_verify
+ .text.compress
+                0x00000b62      0x1fc /tmp/ccTvAMeP.o
+ .text.qc_sha256_init
+                0x00000d5e       0x64 /tmp/ccTvAMeP.o
+                0x00000d5e                qc_sha256_init
+ .text.qc_sha256_update
+                0x00000dc2       0xb2 /tmp/ccTvAMeP.o
+                0x00000dc2                qc_sha256_update
+ .text.qc_sha256_final
+                0x00000e74      0x104 /tmp/ccTvAMeP.o
+                0x00000e74                qc_sha256_final
+ .text.qc_sha256
+                0x00000f78       0x84 /tmp/ccTvAMeP.o
+                0x00000f78                qc_sha256
+ .text.u288_muladd
+                0x00000ffc      0x118 /tmp/ccohXS30.o
+ .text.u256_from_bytes
+                0x00001114       0x30 /tmp/ccohXS30.o
+ .text.scalar_from_bytes
+                0x00001144       0xb6 /tmp/ccohXS30.o
+ .text.m256_sub.constprop.0
+                0x000011fa       0x9c /tmp/ccohXS30.o
+ .text.m256_add
+                0x00001296       0x9a /tmp/ccohXS30.o
+ .text.m256_mul
+                0x00001330      0x10a /tmp/ccohXS30.o
+ .text.point_double
+                0x0000143a      0x1aa /tmp/ccohXS30.o
+ .text.point_add
+                0x000015e4      0x17a /tmp/ccohXS30.o
+ .text.ecdsa_m256_from_hash
+                0x0000175e       0xe4 /tmp/ccohXS30.o
+ .text.point_from_bytes
+                0x00001842      0x18c /tmp/ccohXS30.o
+ .text.m256_inv
+                0x000019ce       0xae /tmp/ccohXS30.o
+ .text.point_to_affine
+                0x00001a7c       0x88 /tmp/ccohXS30.o
+ .text.scalar_mult
+                0x00001b04      0x1ec /tmp/ccohXS30.o
+ .text.p256_ecdsa_verify
+                0x00001cf0      0x3d2 /tmp/ccohXS30.o
+                0x00001cf0                p256_ecdsa_verify
+
+.rodata         0x000020c4      0x618
+ *(.srodata .srodata.* .rodata .rodata.*)
+ .rodata.main.str1.4
+                0x000020c4       0xb9 /tmp/cci5r0Z5.o
+ *fill*         0x0000217d        0x3 
+ .rodata.invalid_signature.0
+                0x00002180       0x40 /tmp/cci5r0Z5.o
+ .rodata.signature.1
+                0x000021c0       0x40 /tmp/cci5r0Z5.o
+ .rodata.public_key.2
+                0x00002200       0x40 /tmp/cci5r0Z5.o
+ .rodata.long_key_expected.3
+                0x00002240       0x20 /tmp/cci5r0Z5.o
+ .rodata.long_key_message.4
+                0x00002260       0x37 /tmp/cci5r0Z5.o
+ *fill*         0x00002297        0x1 
+ .rodata.expected.5
+                0x00002298       0x20 /tmp/cci5r0Z5.o
+ .rodata.message.6
+                0x000022b8        0x9 /tmp/cci5r0Z5.o
+ *fill*         0x000022c1        0x3 
+ .rodata.boundary_digest.7
+                0x000022c4       0x20 /tmp/cci5r0Z5.o
+ .rodata.boundary_message.8
+                0x000022e4       0x39 /tmp/cci5r0Z5.o
+ *fill*         0x0000231d        0x3 
+ .rodata.short_digest.9
+                0x00002320       0x20 /tmp/cci5r0Z5.o
+ .rodata.short_message.10
+                0x00002340        0x4 /tmp/cci5r0Z5.o
+ .rodata.last_counter.11
+                0x00002344       0x10 /tmp/cci5r0Z5.o
+ .rodata.ciphertext.12
+                0x00002354       0x40 /tmp/cci5r0Z5.o
+ .rodata.plaintext.13
+                0x00002394       0x40 /tmp/cci5r0Z5.o
+ .rodata.counter.14
+                0x000023d4       0x10 /tmp/cci5r0Z5.o
+ .rodata.key.15
+                0x000023e4       0x10 /tmp/cci5r0Z5.o
+ .rodata.sbox   0x000023f4      0x100 /tmp/ccQ53Fkr.o
+ .rodata.round_constants
+                0x000024f4      0x100 /tmp/ccTvAMeP.o
+ .rodata.p256_gy
+                0x000025f4       0x20 /tmp/ccohXS30.o
+ .rodata.p256_gx
+                0x00002614       0x20 /tmp/ccohXS30.o
+ .rodata.p256_b
+                0x00002634       0x20 /tmp/ccohXS30.o
+ .rodata.p256_n
+                0x00002654       0x44 /tmp/ccohXS30.o
+ .rodata.p256_p
+                0x00002698       0x44 /tmp/ccohXS30.o
+
+.rela.dyn       0x000026dc        0x0
+ .rela.vectors  0x000026dc        0x0 /tmp/ccNBBHBi.o
+
+.data           0x000026dc        0x0
+                0x000026dc                        . = ALIGN (0x4)
+                0x00002edc                        __global_pointer$ = (. + 0x800)
+ *(.sdata .sdata.* .data .data.*)
+
+.bss            0x000026dc        0x0
+                0x000026dc                        . = ALIGN (0x4)
+                0x000026dc                        __bss_start = .
+ *(.sbss .sbss.* .bss .bss.*)
+ *(COMMON)
+                0x000026dc                        . = ALIGN (0x4)
+                0x000026dc                        __bss_end = .
+                0x00000001                        ASSERT ((_start == 0x80), Reset entry must be at 0x80)
+                0x00000001                        ASSERT ((__bss_end <= __stack_bottom), Firmware overlaps reserved 4 KiB stack)
+OUTPUT(/home/shaunak08/Desktop/minorproj_soc/build/crypto/program.elf elf32-littleriscv)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccNBBHBi.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cci5r0Z5.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccQ53Fkr.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccyp22JM.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cc09H8os.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccTvAMeP.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccohXS30.o
+
+.riscv.attributes
+                0x00000000       0x43
+ .riscv.attributes
+                0x00000000       0x41 /tmp/ccNBBHBi.o
+ .riscv.attributes
+                0x00000041       0x3f /tmp/cci5r0Z5.o
+ .riscv.attributes
+                0x00000080       0x3f /tmp/ccQ53Fkr.o
+ .riscv.attributes
+                0x000000bf       0x3f /tmp/ccyp22JM.o
+ .riscv.attributes
+                0x000000fe       0x3f /tmp/cc09H8os.o
+ .riscv.attributes
+                0x0000013d       0x3f /tmp/ccTvAMeP.o
+ .riscv.attributes
+                0x0000017c       0x3f /tmp/ccohXS30.o
+
+.comment        0x00000000       0x18
+ .comment       0x00000000       0x18 /tmp/cci5r0Z5.o
+                                 0x19 (size before relaxing)
+ .comment       0x00000018        0x0 /tmp/ccQ53Fkr.o
+                                 0x19 (size before relaxing)
+ .comment       0x00000018        0x0 /tmp/ccyp22JM.o
+                                 0x19 (size before relaxing)
+ .comment       0x00000018        0x0 /tmp/cc09H8os.o
+                                 0x19 (size before relaxing)
+ .comment       0x00000018        0x0 /tmp/ccTvAMeP.o
+                                 0x19 (size before relaxing)
+ .comment       0x00000018        0x0 /tmp/ccohXS30.o
+                                 0x19 (size before relaxing)
+
+.debug_line     0x00000000     0x5ccc
+ .debug_line    0x00000000       0xbe /tmp/ccNBBHBi.o
+ .debug_line    0x000000be      0x9ea /tmp/cci5r0Z5.o
+ .debug_line    0x00000aa8      0x9ff /tmp/ccQ53Fkr.o
+ .debug_line    0x000014a7       0xfa /tmp/ccyp22JM.o
+ .debug_line    0x000015a1      0x60c /tmp/cc09H8os.o
+ .debug_line    0x00001bad      0xde4 /tmp/ccTvAMeP.o
+ .debug_line    0x00002991     0x333b /tmp/ccohXS30.o
+
+.debug_line_str
+                0x00000000      0x4c0
+ .debug_line_str
+                0x00000000      0x4c0 /tmp/ccNBBHBi.o
+                                 0x62 (size before relaxing)
+ .debug_line_str
+                0x000004c0        0x0 /tmp/cci5r0Z5.o
+                                0x17d (size before relaxing)
+ .debug_line_str
+                0x000004c0        0x0 /tmp/ccQ53Fkr.o
+                                0x196 (size before relaxing)
+ .debug_line_str
+                0x000004c0        0x0 /tmp/ccyp22JM.o
+                                0x1ee (size before relaxing)
+ .debug_line_str
+                0x000004c0        0x0 /tmp/cc09H8os.o
+                                0x1b2 (size before relaxing)
+ .debug_line_str
+                0x000004c0        0x0 /tmp/ccTvAMeP.o
+                                0x18e (size before relaxing)
+ .debug_line_str
+                0x000004c0        0x0 /tmp/ccohXS30.o
+                                0x146 (size before relaxing)
+
+.debug_info     0x00000000     0x6e1b
+ .debug_info    0x00000000       0x23 /tmp/ccNBBHBi.o
+ .debug_info    0x00000023      0xca6 /tmp/cci5r0Z5.o
+ .debug_info    0x00000cc9      0x73c /tmp/ccQ53Fkr.o
+ .debug_info    0x00001405      0x26a /tmp/ccyp22JM.o
+ .debug_info    0x0000166f      0x8cc /tmp/cc09H8os.o
+ .debug_info    0x00001f3b      0x7a1 /tmp/ccTvAMeP.o
+ .debug_info    0x000026dc     0x473f /tmp/ccohXS30.o
+
+.debug_abbrev   0x00000000      0xe01
+ .debug_abbrev  0x00000000       0x12 /tmp/ccNBBHBi.o
+ .debug_abbrev  0x00000012      0x241 /tmp/cci5r0Z5.o
+ .debug_abbrev  0x00000253      0x1fd /tmp/ccQ53Fkr.o
+ .debug_abbrev  0x00000450      0x133 /tmp/ccyp22JM.o
+ .debug_abbrev  0x00000583      0x264 /tmp/cc09H8os.o
+ .debug_abbrev  0x000007e7      0x26e /tmp/ccTvAMeP.o
+ .debug_abbrev  0x00000a55      0x3ac /tmp/ccohXS30.o
+
+.debug_aranges  0x00000000      0x1d0
+ .debug_aranges
+                0x00000000       0x28 /tmp/ccNBBHBi.o
+ .debug_aranges
+                0x00000028       0x30 /tmp/cci5r0Z5.o
+ .debug_aranges
+                0x00000058       0x20 /tmp/ccQ53Fkr.o
+ .debug_aranges
+                0x00000078       0x28 /tmp/ccyp22JM.o
+ .debug_aranges
+                0x000000a0       0x40 /tmp/cc09H8os.o
+ .debug_aranges
+                0x000000e0       0x40 /tmp/ccTvAMeP.o
+ .debug_aranges
+                0x00000120       0xb0 /tmp/ccohXS30.o
+
+.debug_str      0x00000000      0x8bf
+ .debug_str     0x00000000      0x8bf /tmp/ccNBBHBi.o
+                                 0x71 (size before relaxing)
+ .debug_str     0x000008bf        0x0 /tmp/cci5r0Z5.o
+                                0x3b7 (size before relaxing)
+ .debug_str     0x000008bf        0x0 /tmp/ccQ53Fkr.o
+                                0x28d (size before relaxing)
+ .debug_str     0x000008bf        0x0 /tmp/ccyp22JM.o
+                                0x1ee (size before relaxing)
+ .debug_str     0x000008bf        0x0 /tmp/cc09H8os.o
+                                0x2d7 (size before relaxing)
+ .debug_str     0x000008bf        0x0 /tmp/ccTvAMeP.o
+                                0x2c3 (size before relaxing)
+ .debug_str     0x000008bf        0x0 /tmp/ccohXS30.o
+                                0x49b (size before relaxing)
+
+.debug_rnglists
+                0x00000000      0x985
+ .debug_rnglists
+                0x00000000       0x1a /tmp/ccNBBHBi.o
+ .debug_rnglists
+                0x0000001a       0x8a /tmp/cci5r0Z5.o
+ .debug_rnglists
+                0x000000a4      0x146 /tmp/ccQ53Fkr.o
+ .debug_rnglists
+                0x000001ea       0x19 /tmp/ccyp22JM.o
+ .debug_rnglists
+                0x00000203       0x58 /tmp/cc09H8os.o
+ .debug_rnglists
+                0x0000025b      0x125 /tmp/ccTvAMeP.o
+ .debug_rnglists
+                0x00000380      0x605 /tmp/ccohXS30.o
+
+.debug_loclists
+                0x00000000     0x3836
+ .debug_loclists
+                0x00000000      0x2fc /tmp/cci5r0Z5.o
+ .debug_loclists
+                0x000002fc      0x372 /tmp/ccQ53Fkr.o
+ .debug_loclists
+                0x0000066e       0xef /tmp/ccyp22JM.o
+ .debug_loclists
+                0x0000075d      0x448 /tmp/cc09H8os.o
+ .debug_loclists
+                0x00000ba5      0x424 /tmp/ccTvAMeP.o
+ .debug_loclists
+                0x00000fc9     0x286d /tmp/ccohXS30.o
+
+.debug_frame    0x00000000      0x704
+ .debug_frame   0x00000000       0x6c /tmp/cci5r0Z5.o
+ .debug_frame   0x0000006c       0x78 /tmp/ccQ53Fkr.o
+ .debug_frame   0x000000e4       0x50 /tmp/ccyp22JM.o
+ .debug_frame   0x00000134       0xd8 /tmp/cc09H8os.o
+ .debug_frame   0x0000020c       0xfc /tmp/ccTvAMeP.o
+ .debug_frame   0x00000308      0x3fc /tmp/ccohXS30.o

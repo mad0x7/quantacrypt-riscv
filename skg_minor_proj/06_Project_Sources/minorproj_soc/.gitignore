@@ -1,0 +1,15 @@
+build/
+.venv/
+__pycache__/
+*.pyc
+.Xil/
+*.jou
+*.log
+!results/*.log
+*.bit
+*.mcs
+*.fst
+*.vcd
+*.dcp
+*.xpr
+*.pem

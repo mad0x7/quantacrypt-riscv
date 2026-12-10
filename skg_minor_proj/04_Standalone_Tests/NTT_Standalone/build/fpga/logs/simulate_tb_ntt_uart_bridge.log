@@ -1,0 +1,5 @@
+INFO tb_ntt_uart_bridge: starting pin-level serial regression
+INFO tb_ntt_uart_bridge: checking transform mode=0
+INFO tb_ntt_uart_bridge: checking transform mode=1
+PASS tb_ntt_uart_bridge: 2091 serial responses, 2080 MMIO edges, forward/inverse lanes, corruption/timeouts/reset
+fpga/tb/tb_ntt_uart_bridge.sv:225: $finish called at 215339980000 (1ps)

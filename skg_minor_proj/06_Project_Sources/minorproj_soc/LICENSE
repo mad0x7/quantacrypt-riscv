@@ -1,0 +1,18 @@
+License notices
+===============
+
+The sources in this distribution do not all have the same license. Consult
+individual source notices and the following upstream license files:
+
+- Ibex: ibex_setup/third_party/ibex/LICENSE; its vendor tree retains each
+  dependency's original notices and licenses.
+- ML-DSA-44: mldsa44_ibex/mldsa44_ibex/LICENSE. The Dilithium-derived sources
+  retain their separate notice in mldsa44_ibex/mldsa44_ibex/vendor/dilithium/LICENSE.
+- p256-m: encryption_algorithms/vendor/p256-m/LICENSE and accompanying
+  Apache-2.0 and GPL-2.0-or-later license texts.
+- NTT reference and board support: existing file headers and the license in
+  ntt_accelerator/tests/reference_dilithium/LICENSE remain in place.
+
+No repository-wide license was supplied for the original team material or
+teammate crypto files. This notice does not grant or change their terms.
+Obtain the team's approval before external redistribution.

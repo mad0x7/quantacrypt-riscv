@@ -1,0 +1,161 @@
+{
+  "num_cases": 24,
+  "n": 256,
+  "q": 8380417,
+  "root": 1753,
+  "representation": "canonical unsigned standard domain; bit-reversed odd roots",
+  "expected_oracle": "independent O(N^2) Horner evaluation / inverse interpolation",
+  "randomness": "deterministic TEST-ONLY Python Random seeds",
+  "cases": [
+    {
+      "index": 0,
+      "name": "zero",
+      "mode": "forward",
+      "coefficient_offset": 0
+    },
+    {
+      "index": 1,
+      "name": "zero",
+      "mode": "inverse",
+      "coefficient_offset": 256
+    },
+    {
+      "index": 2,
+      "name": "ones",
+      "mode": "forward",
+      "coefficient_offset": 512
+    },
+    {
+      "index": 3,
+      "name": "ones",
+      "mode": "inverse",
+      "coefficient_offset": 768
+    },
+    {
+      "index": 4,
+      "name": "q_minus_one",
+      "mode": "forward",
+      "coefficient_offset": 1024
+    },
+    {
+      "index": 5,
+      "name": "q_minus_one",
+      "mode": "inverse",
+      "coefficient_offset": 1280
+    },
+    {
+      "index": 6,
+      "name": "impulse_0",
+      "mode": "forward",
+      "coefficient_offset": 1536
+    },
+    {
+      "index": 7,
+      "name": "impulse_0",
+      "mode": "inverse",
+      "coefficient_offset": 1792
+    },
+    {
+      "index": 8,
+      "name": "impulse_1",
+      "mode": "forward",
+      "coefficient_offset": 2048
+    },
+    {
+      "index": 9,
+      "name": "impulse_1",
+      "mode": "inverse",
+      "coefficient_offset": 2304
+    },
+    {
+      "index": 10,
+      "name": "impulse_255",
+      "mode": "forward",
+      "coefficient_offset": 2560
+    },
+    {
+      "index": 11,
+      "name": "impulse_255",
+      "mode": "inverse",
+      "coefficient_offset": 2816
+    },
+    {
+      "index": 12,
+      "name": "ramp",
+      "mode": "forward",
+      "coefficient_offset": 3072
+    },
+    {
+      "index": 13,
+      "name": "ramp",
+      "mode": "inverse",
+      "coefficient_offset": 3328
+    },
+    {
+      "index": 14,
+      "name": "alternating_extremes",
+      "mode": "forward",
+      "coefficient_offset": 3584
+    },
+    {
+      "index": 15,
+      "name": "alternating_extremes",
+      "mode": "inverse",
+      "coefficient_offset": 3840
+    },
+    {
+      "index": 16,
+      "name": "eta2_signed",
+      "mode": "forward",
+      "coefficient_offset": 4096
+    },
+    {
+      "index": 17,
+      "name": "eta2_signed",
+      "mode": "inverse",
+      "coefficient_offset": 4352
+    },
+    {
+      "index": 18,
+      "name": "uniform_seed_44001",
+      "mode": "forward",
+      "coefficient_offset": 4608
+    },
+    {
+      "index": 19,
+      "name": "uniform_seed_44001",
+      "mode": "inverse",
+      "coefficient_offset": 4864
+    },
+    {
+      "index": 20,
+      "name": "uniform_seed_44002",
+      "mode": "forward",
+      "coefficient_offset": 5120
+    },
+    {
+      "index": 21,
+      "name": "uniform_seed_44002",
+      "mode": "inverse",
+      "coefficient_offset": 5376
+    },
+    {
+      "index": 22,
+      "name": "uniform_seed_44003",
+      "mode": "forward",
+      "coefficient_offset": 5632
+    },
+    {
+      "index": 23,
+      "name": "uniform_seed_44003",
+      "mode": "inverse",
+      "coefficient_offset": 5888
+    }
+  ],
+  "sha256": {
+    "input.memh": "5018c873df5223af58b2120139fd74293a3d67cebdf39fdde14b1753001339ba",
+    "expected.memh": "3cadc4b7a2d50ef7ccad24c5996a4b13da8a62f5f1201805c7444de9218e72f6",
+    "modes.memh": "f7c63a21c765d0a80b7a485a5030e9bcf0e19ff003f5f26fbe62f8cc78171561",
+    "vector_count.svh": "064b762b2d4f6261d6b61fac5f42fbe582e0a07826fa53274414df287f6cad18"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "started_utc": "2026-11-16T11:45:42Z",
+  "scope": "rtl_regression",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "generate_vectors",
+      "status": "PASS",
+      "seconds": 0.134,
+      "command": [
+        "/usr/bin/python3",
+        "tools/generate_vectors.py"
+      ],
+      "log": "build/logs/generate_vectors.log"
+    },
+    {
+      "name": "reference",
+      "status": "PASS",
+      "seconds": 0.335,
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "log": "build/logs/reference.log"
+    },
+    {
+      "name": "iverilog_version",
+      "status": "PASS",
+      "seconds": 0.009,
+      "command": [
+        "/usr/bin/iverilog",
+        "-V"
+      ],
+      "log": "build/logs/iverilog_version.log"
+    },
+    {
+      "name": "vvp_version",
+      "status": "PASS",
+      "seconds": 0.003,
+      "command": [
+        "/usr/bin/vvp",
+        "-V"
+      ],
+      "log": "build/logs/vvp_version.log"
+    },
+    {
+      "name": "compile_tb_modmul",
+      "status": "PASS",
+      "seconds": 0.009,
+      "command": [
+        "/usr/bin/iverilog",
+        "-g2012",
+        "-Wall",
+        "-Ibuild/vectors",
+        "-s",
+        "tb_modmul",
+        "-o",
+        "build/tb_modmul.vvp",
+        "rtl/ntt_pkg.sv",
+        "rtl/ntt_modmul.sv",
+        "rtl/ntt_twiddle_rom.sv",
+        "rtl/ntt_accelerator.sv",
+        "rtl/ntt_mmio.sv",
+        "tb/tb_modmul.sv"
+      ],
+      "log": "build/logs/compile_tb_modmul.log"
+    },
+    {
+      "name": "simulate_tb_modmul",
+      "status": "PASS",
+      "seconds": 0.269,
+      "command": [
+        "/usr/bin/vvp",
+        "build/tb_modmul.vvp"
+      ],
+      "log": "build/logs/simulate_tb_modmul.log"
+    },
+    {
+      "name": "compile_tb_ntt_accelerator",
+      "status": "PASS",
+      "seconds": 0.014,
+      "command": [
+        "/usr/bin/iverilog",
+        "-g2012",
+        "-Wall",
+        "-Ibuild/vectors",
+        "-s",
+        "tb_ntt_accelerator",
+        "-o",
+        "build/tb_ntt_accelerator.vvp",
+        "rtl/ntt_pkg.sv",
+        "rtl/ntt_modmul.sv",
+        "rtl/ntt_twiddle_rom.sv",
+        "rtl/ntt_accelerator.sv",
+        "rtl/ntt_mmio.sv",
+        "tb/tb_ntt_accelerator.sv"
+      ],
+      "log": "build/logs/compile_tb_ntt_accelerator.log"
+    },
+    {
+      "name": "simulate_tb_ntt_accelerator",
+      "status": "PASS",
+      "seconds": 2.136,
+      "command": [
+        "/usr/bin/vvp",
+        "build/tb_ntt_accelerator.vvp"
+      ],
+      "log": "build/logs/simulate_tb_ntt_accelerator.log"
+    },
+    {
+      "name": "compile_tb_mmio",
+      "status": "PASS",
+      "seconds": 0.015,
+      "command": [
+        "/usr/bin/iverilog",
+        "-g2012",
+        "-Wall",
+        "-Ibuild/vectors",
+        "-s",
+        "tb_mmio",
+        "-o",
+        "build/tb_mmio.vvp",
+        "rtl/ntt_pkg.sv",
+        "rtl/ntt_modmul.sv",
+        "rtl/ntt_twiddle_rom.sv",
+        "rtl/ntt_accelerator.sv",
+        "rtl/ntt_mmio.sv",
+        "tb/tb_mmio.sv"
+      ],
+      "log": "build/logs/compile_tb_mmio.log"
+    },
+    {
+      "name": "simulate_tb_mmio",
+      "status": "PASS",
+      "seconds": 0.217,
+      "command": [
+        "/usr/bin/vvp",
+        "build/tb_mmio.vvp"
+      ],
+      "log": "build/logs/simulate_tb_mmio.log"
+    },
+    {
+      "name": "verilator_lint",
+      "status": "PASS",
+      "seconds": 0.056,
+      "command": [
+        "/usr/bin/verilator",
+        "--lint-only",
+        "--top-module",
+        "ntt_mmio",
+        "-Wall",
+        "rtl/ntt_pkg.sv",
+        "rtl/ntt_modmul.sv",
+        "rtl/ntt_twiddle_rom.sv",
+        "rtl/ntt_accelerator.sv",
+        "rtl/ntt_mmio.sv"
+      ],
+      "log": "build/logs/verilator_lint.log"
+    },
+    {
+      "name": "driver_compile",
+      "status": "PASS",
+      "seconds": 0.009,
+      "command": [
+        "/usr/bin/gcc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-fsyntax-only",
+        "-Isw",
+        "/home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/driver_compile.c"
+      ],
+      "log": "build/logs/driver_compile.log"
+    }
+  ],
+  "source_sha256": {
+    "fpga/host/ntt_fpga.py": "f4a8e49eff7490a7a86cf073ac52a7f286e0b3730daac0c919a7cd61cc09d525",
+    "fpga/host/tests/test_host.py": "b939bd6eb19899ecb2b2a0426a8be56dd001bd08f17a2cf2e2e6d57f270b6bed",
+    "fpga/rtl/ntt_fpga_clock_reset.sv": "ce5c23f56b2899f11f4b9ec02cb5e95861fbd9274f1f4c112fe8e993fe6f0f67",
+    "fpga/rtl/ntt_fpga_top.sv": "1564f566177de574b435040142993b165ece3b45aa1bf8e61a9ca22d528b447a",
+    "fpga/rtl/ntt_uart_bridge.sv": "4913448b233d972681f3ac7f5a2ede262f1e47d029d9a3bf7f4aeb0d5a4e89c8",
+    "fpga/rtl/ntt_uart_rx.sv": "59326d05ce033f760929789a660714dc6feada05016cf3b118dd2564ce543976",
+    "fpga/rtl/ntt_uart_tx.sv": "e0e7ce0ca2f05164b6f4b8fd72be6f2cd2c5d0f40c9edbdcd5269c8aca6ead7f",
+    "fpga/tb/tb_ntt_fpga_clock_reset.sv": "5382b0e1719cf08669a81fdf0b98e930ee16aac25a92fbeb2d1f4e4cf1f91b80",
+    "fpga/tb/tb_ntt_uart_bridge.sv": "0e9d81a6d177ca7e78e8d56abbaf117c0f62343ca5eb094222f9c4ba035686fd",
+    "fpga/tb/tb_ntt_uart_phy.sv": "f4aa6c1955048d6340081d73759786349deb63f6bb6d8644badfb5bbb4f3e212",
+    "fpga/tb/xilinx_clock_sim_models.sv": "78e1b4014888648c1200e84f1bafd53a73ecda16b3e55d8fbb2245d83365d0c1",
+    "rtl/ntt_accelerator.sv": "263f229b5eb3e6ae84a1879c78ff2d512a00d0756df6572a12ea8e2e6145b36b",
+    "rtl/ntt_mmio.sv": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+    "rtl/ntt_modmul.sv": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+    "rtl/ntt_pkg.sv": "2c6bd43b0ae5b4628b43f03c0b95ce40e287ca7f349243c70880a7e22b2f0578",
+    "rtl/ntt_twiddle_rom.sv": "1908000771bcaf750743d1630fae408f790e19919ba0bc73c77be968532aa869",
+    "sw/ntt_accelerator.h": "8a8a9516b59548f629c5d1a046377675fb8fe952d2307af7a5ca000481dc5719",
+    "tb/tb_mmio.sv": "2dca525e7e8602c3a83e715d5729afe2655afff450fdf3e8968722f4e807a9f1",
+    "tb/tb_modmul.sv": "fe6c8103cb34206a4c4c58bc9e74b8b19e8331c80f5b21a4171f7e8657f6d28f",
+    "tb/tb_ntt_accelerator.sv": "f5ba9953ffb9c46d340293d12cfb744565709e0a537d84ab71feb9a34455e1cb",
+    "tests/reference_dilithium/config.h": "92e97e7c390b3cb95be2d11c8e98fd7cb93879fc730d19373d6d69c0419556a4",
+    "tests/reference_dilithium/ntt.c": "18e62693c22d4bc37260b557103aecd7fffa74be301569e7241d8403504e3061",
+    "tests/reference_dilithium/ntt.h": "e0ec661ec23b124f6cf1f7ad7165d1286386f9f4ae6d23ca48ccac8469d94ab2",
+    "tests/reference_dilithium/params.h": "7f502697a69bbf5674d529db5fb8a937f4287576e08f7b0580c5646d5fe3e726",
+    "tests/reference_dilithium/reduce.c": "cfc6d557ca9b99eadbd848788a8d5ddc7f087dfa28464a06d2883b3a9918cdbf",
+    "tests/reference_dilithium/reduce.h": "37462804fe2d42956e8d0fc0027db55d721c3338ab99cdd967fbad67d0950fa3",
+    "tests/test_reference.py": "a167d8a13d4a2871955563b33af72bd406e7d15d36e19d71adb1a7ff14eee79b",
+    "tools/explain_accelerator.py": "f2a276de8523d0200b6a19f0cf6f24a5ee99fccb83a7f565ef9eee1088ba3922",
+    "tools/generate_vectors.py": "2c0d17b7f254a469d70f728aa7182cff7e39e5cf7514c61efc469b6324fbc42c",
+    "tools/package_fpga.py": "c10c89f1fdd399db5dd21cea81b2b37fcfd9eb035b78af0c6cc191d0b65982db",
+    "tools/reference_model.py": "b903fa24d0b7443dde654e4b92dbe8253bc4b21ecf9f458eb122accf122dfe6b",
+    "tools/run_fpga_tests.py": "774ed33b186996cb241f1ef85a4d87ba79e9a9e42fc35f8a4296d268da534739",
+    "tools/run_tests.py": "c8412933499b9893653c8138eb78d68fc4abcbe769683fe16628df96fad2718e"
+  },
+  "limitation": "Functional RTL/control-trace verification, not synthesis, timing closure, physical leakage assessment, or full ML-DSA validation.",
+  "finished_utc": "2026-11-16T11:45:45Z"
+}

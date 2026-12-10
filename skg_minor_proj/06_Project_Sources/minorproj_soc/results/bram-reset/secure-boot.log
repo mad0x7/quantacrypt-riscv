@@ -1,0 +1,83 @@
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/valid.bin expected PASS
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a3e6 driver=0x0000000000049dc7 map_clear=0x0000000000030808
+HMAC AND AES OK
+HANDOFF
+PAYLOAD PASS
+PASS after 68879844 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/storage.bin expected STORAGE
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a3e6 driver=0x0000000000049dc7 map_clear=0x0000000000030808
+REJECT STORAGE
+PASS after 68807728 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/valid.bin expected PASS
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a3e6 driver=0x0000000000049dc7 map_clear=0x0000000000030808
+HMAC AND AES OK
+HANDOFF
+PAYLOAD PASS
+PASS after 68879844 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/digest.bin expected DIGEST
+SECURE BOOT
+REJECT DIGEST
+PASS after 767134 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/format.bin expected FORMAT
+SECURE BOOT
+REJECT FORMAT
+PASS after 471832 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/length.bin expected FORMAT
+SECURE BOOT
+REJECT FORMAT
+PASS after 471822 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/ecdsa.bin expected ECDSA
+SECURE BOOT
+SHA256 OK
+REJECT ECDSA
+PASS after 61909839 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/mldsa.bin expected MLDSA
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+REJECT MLDSA
+PASS after 68351381 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/rollback.bin expected ROLLBACK
+SECURE BOOT
+REJECT ROLLBACK
+PASS after 476196 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/policy.bin expected POLICY
+SECURE BOOT
+REJECT POLICY
+PASS after 471830 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/counter.bin expected STORAGE
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a3e6 driver=0x0000000000049dc7 map_clear=0x0000000000030808
+REJECT STORAGE
+PASS after 68807728 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/tag.bin expected STORAGE
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a3e6 driver=0x0000000000049dc7 map_clear=0x0000000000030808
+REJECT STORAGE
+PASS after 68807728 clocks
+CASE /tmp/qc-bram-reset.K2nFNR/build/firmware/flash/record-length.bin expected STORAGE
+SECURE BOOT
+SHA256 OK
+ECDSA OK
+MLDSA OK
+NTT_STATS fwd_calls=0x0000000000000009 inv_calls=0x0000000000000004 convert=0x000000000001a3e6 driver=0x0000000000049dc7 map_clear=0x0000000000030808
+REJECT STORAGE
+PASS after 68703953 clocks

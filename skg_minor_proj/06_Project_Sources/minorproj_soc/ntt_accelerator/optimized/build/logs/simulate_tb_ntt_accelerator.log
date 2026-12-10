@@ -1,0 +1,36 @@
+PASS core case=0 mode=0 masked=1 cycles=8195
+PASS core case=1 mode=1 masked=1 cycles=10243
+PASS core case=2 mode=0 masked=1 cycles=8195
+PASS core case=3 mode=1 masked=1 cycles=10243
+PASS core case=4 mode=0 masked=1 cycles=8195
+PASS core case=5 mode=1 masked=1 cycles=10243
+PASS core case=6 mode=0 masked=1 cycles=8195
+PASS core case=7 mode=1 masked=1 cycles=10243
+PASS core case=8 mode=0 masked=1 cycles=8195
+PASS core case=9 mode=1 masked=1 cycles=10243
+PASS core case=10 mode=0 masked=1 cycles=8195
+PASS core case=11 mode=1 masked=1 cycles=10243
+PASS core case=12 mode=0 masked=1 cycles=8195
+PASS core case=13 mode=1 masked=1 cycles=10243
+PASS core case=14 mode=0 masked=1 cycles=8195
+PASS core case=15 mode=1 masked=1 cycles=10243
+PASS core case=16 mode=0 masked=1 cycles=8195
+PASS core case=17 mode=1 masked=1 cycles=10243
+PASS core case=18 mode=0 masked=1 cycles=8195
+PASS core case=19 mode=1 masked=1 cycles=10243
+PASS core case=20 mode=0 masked=1 cycles=8195
+PASS core case=21 mode=1 masked=1 cycles=10243
+PASS core case=22 mode=0 masked=1 cycles=8195
+PASS core case=23 mode=1 masked=1 cycles=10243
+PASS core case=100 mode=0 masked=1 cycles=8195
+PASS core case=101 mode=0 masked=1 cycles=8195
+PASS core case=102 mode=0 masked=0 cycles=8195
+PASS core case=200 mode=0 masked=1 cycles=8195
+PASS core case=201 mode=0 masked=1 cycles=8195
+PASS core case=202 mode=1 masked=1 cycles=10243
+PASS core case=210 mode=0 masked=1 cycles=8195
+PASS core case=211 mode=1 masked=1 cycles=10243
+PASS reset during dual-port NTT writeback: stable BRAM controls and complete scrub
+PASS core case=300 mode=0 masked=1 cycles=8195
+PASS tb_ntt_accelerator: 33 complete transforms; sharewise/vector correctness, fixed traces, protocol and zeroization
+optimized/tb/tb_ntt_accelerator.sv:550: $finish called at 3654656000 (1ps)

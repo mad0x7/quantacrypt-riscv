@@ -1,0 +1,35 @@
+CRYPTO BENCH START
+MODE: ALL
+CLOCK_HZ: 50000000
+TEST AES-128-CTR
+  MEASURE AES encrypt 64 B: 42789 cycles (855.78 us)
+  VALUE Ciphertext block 1: 874d6191b620e3261bef6864990db6ce
+  CHECK NIST ciphertext (all 4 blocks): PASS
+  MEASURE AES decrypt 64 B: 42788 cycles (855.76 us)
+  CHECK NIST plaintext (all 4 blocks): PASS
+  CHECK In-place 63 B; last byte untouched: PASS
+  CHECK Counter wrap rejected; output unchanged: PASS
+RESULT AES-128-CTR: PASS
+TEST SHA-256
+  MEASURE SHA-256 hash 3 B: 21478 cycles (429.56 us)
+  VALUE Digest of abc: ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+  CHECK Known abc digest: PASS
+  MEASURE SHA-256 stream 56 B (13 + 43): 42115 cycles (842.30 us)
+  CHECK Known digest at 56-byte padding boundary: PASS
+RESULT SHA-256: PASS
+TEST HMAC-SHA-256
+  MEASURE HMAC tag 8 B (20 B key): 84601 cycles (1692.02 us)
+  VALUE RFC 4231 case 1 tag: b0344c61d8db38535ca8afceaf0bf12b881dc200c9833da726e9376c2e32cff7
+  CHECK RFC 4231 case 1 tag: PASS
+  CHECK Known tag accepted: PASS
+  CHECK Modified tag rejected: PASS
+  MEASURE HMAC tag 54 B (131 B key): 144718 cycles (2894.36 us)
+  CHECK RFC 4231 case 6 long-key tag: PASS
+RESULT HMAC-SHA-256: PASS
+TEST ECDSA P-256
+  MEASURE ECDSA verify 1 signature (precomputed 32 B digest): 61323629 cycles (1226472.58 us)
+  CHECK RFC 6979 signature accepted: PASS
+  CHECK Zero signature rejected: PASS
+  CHECK Modified digest rejected: PASS
+RESULT ECDSA P-256: PASS
+CRYPTO BENCH PASSED

@@ -1,0 +1,25 @@
+CAPI=2:
+name: local:quantacrypt:crypto_selftest:0.1
+description: Standalone crypto known-answer tests on the minimal Ibex SoC
+filesets:
+  sim:
+    depend: [local:secureboot:minimal_soc:0.1]
+    files:
+      - sim_main.cpp
+    file_type: cppSource
+parameters:
+  MEM_FILE:
+    datatype: str
+    paramtype: vlogparam
+    default: program.mem
+targets:
+  sim:
+    default_tool: verilator
+    filesets: [sim]
+    toplevel: ibex_minimal_soc
+    parameters: [MEM_FILE]
+    tools:
+      verilator:
+        mode: cc
+        verilator_options: ["-Wno-fatal", "--unroll-count", "72"]
+        make_options: ["-j2"]

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "scope": "Final delivery identity, log integrity, syntax and documentation audit",
+  "checks": [
+    "compare-final: two passing boots, matching image and hardware identity",
+    "ntt: two passing boots, matching image and hardware identity",
+    "kat-keyGen-1-mode2: two passing boots, matching image and hardware identity",
+    "bus-error-load: two passing boots, matching image and hardware identity",
+    "bus-error-store: two passing boots, matching image and hardware identity",
+    "All delivered Python tools parse",
+    "All new documentation links resolve",
+    "Native, optimized core/MMIO, bridge and standalone wrapper reports pass"
+  ],
+  "limitation": "Does not substitute for a Vivado or physical FPGA test."
+}

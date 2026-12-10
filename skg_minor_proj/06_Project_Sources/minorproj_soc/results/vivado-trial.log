@@ -1,0 +1,996 @@
+python3 tools/build_rtl.py vivado
+Running: /home/shaunak08/riscv-project/ibex/.venv311/bin/fusesoc --cores-root=/tmp/minorproj_soc run --target=synth --build-root=/tmp/minorproj_soc/build/vivado --setup --no-export local:quantacrypt:secure_soc:1.0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:flop:0 selected lowrisc:prim_generic:flop:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:and2:0 selected lowrisc:prim_xilinx:and2:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:buf:0 selected lowrisc:prim_xilinx:buf:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:clock_gating:0 selected lowrisc:prim_xilinx:clock_gating:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:clock_mux2:0 selected lowrisc:prim_generic:clock_mux2:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:ram_1p:0 selected lowrisc:prim_generic:ram_1p:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:flop_2sync:0 selected lowrisc:prim_generic:flop_2sync:0
+INFO: Preparing lowrisc:dv:dv_fcov_macros:0
+INFO: Preparing lowrisc:ibex:ibex_pkg:0.1
+INFO: Preparing lowrisc:prim:assert:0.1
+INFO: Preparing lowrisc:prim:cipher_pkg:0.1
+INFO: Preparing lowrisc:prim_generic:flop:0
+INFO: Preparing lowrisc:prim_generic:ram_1p_pkg:0
+INFO: Preparing lowrisc:prim:secded:0.1
+INFO: Preparing lowrisc:prim:util_get_scramble_params:0
+INFO: Preparing lowrisc:prim:util_memload:0
+INFO: Preparing lowrisc:prim_xilinx:and2:0
+INFO: Preparing lowrisc:prim_xilinx:buf:0
+INFO: Preparing lowrisc:prim_xilinx:clock_gating:0
+INFO: Preparing lowrisc:tool:check_tool_requirements:0.1
+INFO: Preparing lowrisc:ibex:ibex_icache:0.1
+INFO: Preparing lowrisc:prim:cdc_rand_delay:0
+INFO: Preparing lowrisc:prim:cipher:0
+INFO: Preparing lowrisc:prim:count:0
+INFO: Preparing lowrisc:prim_generic:clock_mux2:0
+INFO: Preparing lowrisc:prim_generic:ram_1p:0
+INFO: Preparing lowrisc:prim:lfsr:0.1
+INFO: Preparing lowrisc:prim:mubi_pkg:0.1
+INFO: Preparing lowrisc:prim:util:0.1
+INFO: Preparing pulp-platform:common_cells:common_cells:0.1
+INFO: Preparing lowrisc:prim_generic:flop_2sync:0
+INFO: Preparing lowrisc:prim:mubi:0.1
+INFO: Preparing lowrisc:prim:onehot:0
+INFO: Preparing lowrisc:prim:ram_1p_adv:0.1
+INFO: Preparing lowrisc:ibex:ibex_core:0.1
+INFO: Preparing lowrisc:prim:fifo:0
+INFO: Preparing lowrisc:prim:ram_1p_scr:0.1
+INFO: Preparing lowrisc:ibex:ibex_top:0.1
+INFO: Preparing local:quantacrypt:secure_soc:1.0
+WARNING: This backend is deprecated and will eventually be removed. Please migrate to the flow API instead.  See https://edalize.readthedocs.io/en/latest/ref/migrations.html#migrating-from-the-tool-api-to-the-flow-api for more details.
+INFO: Setting up project
+Vivado source inventory: 132 RTL, 2 XDC, 2 include dirs
+cd build/vivado && vivado -mode batch -source ../../vivado/create_project.tcl
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 20-oct-2027.
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Mon Dec  7 11:42:59 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source ../../vivado/create_project.tcl
+# set script_dir [file dirname [file normalize [info script]]]
+# source sources.tcl
+## set boot_mem {local_quantacrypt_secure_soc_1.0/synth-vivado/boot.mem}
+## set rtl [list {../../ibex_setup/third_party/ibex/rtl/ibex_pkg.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_cipher_pkg.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_generic/rtl/prim_flop.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_generic/rtl/prim_ram_1p_pkg.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_pkg.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_22_16_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_22_16_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_28_22_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_28_22_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_39_32_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_39_32_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_64_57_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_64_57_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_72_64_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_72_64_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_hamming_22_16_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_hamming_22_16_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_hamming_39_32_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_hamming_39_32_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_hamming_72_64_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_hamming_72_64_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_hamming_76_68_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_hamming_76_68_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_22_16_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_22_16_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_28_22_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_28_22_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_39_32_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_39_32_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_64_57_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_64_57_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_72_64_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_72_64_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_hamming_22_16_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_hamming_22_16_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_hamming_39_32_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_hamming_39_32_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_hamming_72_64_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_hamming_72_64_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_hamming_76_68_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_secded_inv_hamming_76_68_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_xilinx/rtl/prim_and2.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_xilinx/rtl/prim_buf.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_xilinx/rtl/prim_clock_gating.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_icache.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_cdc_rand_delay.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_subst_perm.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_present.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_prince.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_count_pkg.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_count.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_generic/rtl/prim_clock_mux2.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_generic/rtl/prim_ram_1p.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_lfsr.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi_pkg.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_util_pkg.sv} {../../ibex_setup/third_party/ibex/vendor/pulp_common_cells/rtl/stream_fork.sv} {../../ibex_setup/third_party/ibex/vendor/pulp_common_cells/rtl/stream_join_dynamic.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_generic/rtl/prim_flop_2sync.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi4_sender.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi4_sync.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi4_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi8_sender.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi8_sync.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi8_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi12_sender.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi12_sync.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi12_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi16_sender.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi16_sync.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi16_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi20_sender.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi20_sync.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi20_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi24_sender.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi24_sync.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi24_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi28_sender.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi28_sync.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi28_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi32_sender.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi32_sync.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_mubi32_dec.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_onehot_enc.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_onehot_mux.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_ram_1p_adv.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_cheriot_ex.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_alu.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_branch_predict.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_controller.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_cs_registers.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_csr.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_counter.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_decoder.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_ex_block.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_fetch_fifo.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_id_stage.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_if_stage.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_multdiv_fast.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_multdiv_slow.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_prefetch_buffer.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_pmp.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_wb_stage.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_dummy_instr.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_core.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_fifo_async_sram_adapter.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_fifo_async_simple.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_fifo_async.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_fifo_sync.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_fifo_sync_cnt.sv} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl/prim_ram_1p_scr.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_register_file_ff.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_register_file_fpga.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_register_file_latch.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_trvk.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_lockstep.sv} {../../ibex_setup/third_party/ibex/rtl/ibex_top.sv} {../../ntt_accelerator/rtl/ntt_pkg.sv} {../../ntt_accelerator/rtl/ntt_modmul.sv} {../../ntt_accelerator/rtl/ntt_twiddle_rom.sv} {../../ntt_accelerator/optimized/rtl/ntt_accelerator.sv} {../../ntt_accelerator/rtl/ntt_mmio.sv} {../../ibex_setup/rtl/uart_tx.sv} {../../soc_prototype/rtl/ibex_ntt_bridge.sv} {../../soc_prototype/rtl/boot_guard.sv} {../../soc_prototype/rtl/spi_flash_read.sv} {../../soc_prototype/rtl/ibex_ntt_soc.sv} {../../soc_prototype/rtl/arty_clock_reset.sv} {../../vivado/secure_arty_top.sv}]
+## set xdc [list {../../soc_prototype/constraints/arty_a7_100.xdc} {../../vivado/flash.xdc}]
+## set includes [list {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/dv/sv/dv_utils} {../../ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim/rtl}]
+# create_project -force minorproj_soc project -part xc7a100tcsg324-1
+# set_property target_language Verilog [current_project]
+# foreach source_file $rtl { add_files -norecurse [file normalize $source_file] }
+CRITICAL WARNING: [Vivado 12-3645] Please note that adding or importing multiple files, one at a time, can be performance intensive.  Both add_files and import_files commands accept multiple files as input, and passing a collection of multiple files to a single add_files or import_files commands can offer significant performance improvement.
+# foreach constraint $xdc { add_files -fileset constrs_1 -norecurse [file normalize $constraint] }
+# set reset_xdc [file join $script_dir reset_impl.xdc]
+# add_files -fileset constrs_1 -norecurse $reset_xdc
+# set_property USED_IN_SYNTHESIS false [get_files $reset_xdc]
+# set_property PROCESSING_ORDER LATE [get_files $reset_xdc]
+# add_files -norecurse [file normalize $boot_mem]
+# set_property FILE_TYPE {Memory Initialization Files} [get_files [file normalize $boot_mem]]
+# set_property include_dirs [lmap path $includes {file normalize $path}] [current_fileset]
+# set_property verilog_define {SYNTHESIS FPGA_XILINX} [current_fileset]
+# set_property top secure_arty_top [current_fileset]
+# update_compile_order -fileset sources_1
+# puts "GUI_PROJECT: [file normalize project/minorproj_soc.xpr]"
+GUI_PROJECT: /tmp/minorproj_soc/build/vivado/project/minorproj_soc.xpr
+INFO: [Common 17-206] Exiting Vivado at Mon Dec  7 11:43:04 2026...
+cd build/vivado && vivado -mode batch -source ../../vivado/build.tcl
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 20-oct-2027.
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Mon Dec  7 11:43:05 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source ../../vivado/build.tcl
+# file mkdir reports
+# set status [open reports/status.txt w]
+# puts $status RUNNING
+# close $status
+# set bitstream [file normalize reports/secure_arty_top.bit]
+# if {[file exists $bitstream]} {file rename $bitstream "$bitstream.[clock clicks].previous"}
+# open_project project/minorproj_soc.xpr
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/tmp/minorproj_soc/build/vivado/project/minorproj_soc.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
+# launch_runs synth_1 -jobs 4
+[Mon Dec  7 11:43:09 2026] Launched synth_1...
+Run output will be captured here: /tmp/minorproj_soc/build/vivado/project/minorproj_soc.runs/synth_1/runme.log
+# wait_on_run synth_1
+[Mon Dec  7 11:43:09 2026] Waiting for synth_1 to finish...
+
+*** Running vivado
+    with args -log secure_arty_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source secure_arty_top.tcl
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 20-oct-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Mon Dec  7 11:43:11 2026
+# Process ID         : 208175
+# Current directory  : /tmp/minorproj_soc/build/vivado/project/minorproj_soc.runs/synth_1
+# Command line       : vivado -log secure_arty_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source secure_arty_top.tcl
+# Log file           : /tmp/minorproj_soc/build/vivado/project/minorproj_soc.runs/synth_1/secure_arty_top.vds
+# Journal file       : /tmp/minorproj_soc/build/vivado/project/minorproj_soc.runs/synth_1/vivado.jou
+# Running On         : SKG-DELL
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : Intel(R) Core(TM) Ultra 7 155H
+# CPU Frequency      : 1900.000 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 22
+# Host memory        : 15645 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 19940 MB
+# Available Virtual  : 11115 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Mon Dec  7 11:43:11 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source secure_arty_top.tcl -notrace
+Command: synth_design -top secure_arty_top -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 208283
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2383.598 ; gain = 515.758 ; free physical = 182 ; free virtual = 9455
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-11067] parameter 'ADDR_W' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:368]
+WARNING: [Synth 8-11067] parameter 'BUS_SIZE' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:369]
+WARNING: [Synth 8-11067] parameter 'BUS_BYTES' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:370]
+WARNING: [Synth 8-11067] parameter 'BUS_W' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:371]
+WARNING: [Synth 8-11067] parameter 'IC_SIZE_BYTES' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:372]
+WARNING: [Synth 8-11067] parameter 'IC_NUM_WAYS' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:373]
+WARNING: [Synth 8-11067] parameter 'IC_LINE_SIZE' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:374]
+WARNING: [Synth 8-11067] parameter 'IC_LINE_BYTES' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:375]
+WARNING: [Synth 8-11067] parameter 'IC_LINE_W' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:376]
+WARNING: [Synth 8-11067] parameter 'IC_NUM_LINES' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:377]
+WARNING: [Synth 8-11067] parameter 'IC_LINE_BEATS' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:378]
+WARNING: [Synth 8-11067] parameter 'IC_LINE_BEATS_W' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:379]
+WARNING: [Synth 8-11067] parameter 'IC_INDEX_W' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:380]
+WARNING: [Synth 8-11067] parameter 'IC_INDEX_HI' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:381]
+WARNING: [Synth 8-11067] parameter 'IC_TAG_SIZE' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:382]
+WARNING: [Synth 8-11067] parameter 'IC_OUTPUT_BEATS' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:383]
+WARNING: [Synth 8-11067] parameter 'IC_DATA_ECC_SIZE' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:384]
+WARNING: [Synth 8-11067] parameter 'IC_TAG_ECC_SIZE' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:385]
+WARNING: [Synth 8-11067] parameter 'SCRAMBLE_KEY_W' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:387]
+WARNING: [Synth 8-11067] parameter 'SCRAMBLE_NONCE_W' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:388]
+WARNING: [Synth 8-11067] parameter 'PMP_MAX_REGIONS' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:391]
+WARNING: [Synth 8-11067] parameter 'PMP_CFG_W' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:392]
+WARNING: [Synth 8-11067] parameter 'PMP_ADDR_MSB' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:395]
+WARNING: [Synth 8-11067] parameter 'PMP_ADDR_LSB' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:398]
+WARNING: [Synth 8-11067] parameter 'PMP_I' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:401]
+WARNING: [Synth 8-11067] parameter 'PMP_I2' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:402]
+WARNING: [Synth 8-11067] parameter 'PMP_D' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:403]
+WARNING: [Synth 8-11067] parameter 'CSR_OFF_PMP_CFG' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:669]
+WARNING: [Synth 8-11067] parameter 'CSR_OFF_PMP_ADDR' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:670]
+WARNING: [Synth 8-11067] parameter 'CSR_MSTATUS_MIE_BIT' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:673]
+WARNING: [Synth 8-11067] parameter 'CSR_MSTATUS_MPIE_BIT' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:674]
+WARNING: [Synth 8-11067] parameter 'CSR_MSTATUS_MPP_BIT_LOW' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:675]
+WARNING: [Synth 8-11067] parameter 'CSR_MSTATUS_MPP_BIT_HIGH' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:676]
+WARNING: [Synth 8-11067] parameter 'CSR_MSTATUS_MPRV_BIT' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:677]
+WARNING: [Synth 8-11067] parameter 'CSR_MSTATUS_TW_BIT' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:678]
+WARNING: [Synth 8-11067] parameter 'CSR_MISA_MXL' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:681]
+WARNING: [Synth 8-11067] parameter 'CSR_MSIX_BIT' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:684]
+WARNING: [Synth 8-11067] parameter 'CSR_MTIX_BIT' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:685]
+WARNING: [Synth 8-11067] parameter 'CSR_MEIX_BIT' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:686]
+WARNING: [Synth 8-11067] parameter 'CSR_MFIX_BIT_LOW' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:687]
+WARNING: [Synth 8-11067] parameter 'CSR_MFIX_BIT_HIGH' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:688]
+WARNING: [Synth 8-11067] parameter 'CSR_MSECCFG_MML_BIT' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:691]
+WARNING: [Synth 8-11067] parameter 'CSR_MSECCFG_MMWP_BIT' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:692]
+WARNING: [Synth 8-11067] parameter 'CSR_MSECCFG_RLB_BIT' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:693]
+WARNING: [Synth 8-11067] parameter 'LfsrWidth' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:710]
+WARNING: [Synth 8-11067] parameter 'RndCnstLfsrSeedDefault' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:713]
+WARNING: [Synth 8-11067] parameter 'RndCnstLfsrPermDefault' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:714]
+WARNING: [Synth 8-11067] parameter 'RndCnstIbexKeyDefault' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:717]
+WARNING: [Synth 8-11067] parameter 'RndCnstIbexNonceDefault' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:719]
+WARNING: [Synth 8-11067] parameter 'IbexMuBiWidth' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:724]
+WARNING: [Synth 8-11067] parameter 'IbexMuBiOn' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:731]
+WARNING: [Synth 8-11067] parameter 'IbexMuBiOff' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:732]
+WARNING: [Synth 8-11067] parameter 'PmpCfgRst' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:741]
+WARNING: [Synth 8-11067] parameter 'PmpAddrRst' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:763]
+WARNING: [Synth 8-11067] parameter 'PmpMseccfgRst' declared inside package 'ibex_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_pkg.sv:782]
+WARNING: [Synth 8-11067] parameter 'ADDR_W' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:20]
+WARNING: [Synth 8-11067] parameter 'CBOUND_W' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:21]
+WARNING: [Synth 8-11067] parameter 'CEXP_W' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:22]
+WARNING: [Synth 8-11067] parameter 'EXP_W' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:23]
+WARNING: [Synth 8-11067] parameter 'OTYPE_W' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:24]
+WARNING: [Synth 8-11067] parameter 'CPERMS_W' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:25]
+WARNING: [Synth 8-11067] parameter 'PERMS_W' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:26]
+WARNING: [Synth 8-11067] parameter 'REGCAP_W' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:28]
+WARNING: [Synth 8-11067] parameter 'OTYPE_UNSEALED' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:55]
+WARNING: [Synth 8-11067] parameter 'OTYPE_SENTRY_II_FWD' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:56]
+WARNING: [Synth 8-11067] parameter 'OTYPE_SENTRY_ID_FWD' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:57]
+WARNING: [Synth 8-11067] parameter 'OTYPE_SENTRY_IE_FWD' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:58]
+WARNING: [Synth 8-11067] parameter 'OTYPE_SENTRY_ID_BKWD' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:59]
+WARNING: [Synth 8-11067] parameter 'OTYPE_SENTRY_IE_BKWD' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:60]
+WARNING: [Synth 8-11067] parameter 'MAXCEXP' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:63]
+WARNING: [Synth 8-11067] parameter 'MAXEXP' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:64]
+WARNING: [Synth 8-11067] parameter 'NULL_CAP' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:144]
+WARNING: [Synth 8-11067] parameter 'NULL_DECODED_CAP' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:145]
+WARNING: [Synth 8-11067] parameter 'CPERMS_TX' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:148]
+WARNING: [Synth 8-11067] parameter 'CPERMS_TM' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:149]
+WARNING: [Synth 8-11067] parameter 'CPERMS_TS' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:150]
+WARNING: [Synth 8-11067] parameter 'ROOT_DECODED_CAP_TX' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:154]
+WARNING: [Synth 8-11067] parameter 'ROOT_CAP_TX' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:167]
+WARNING: [Synth 8-11067] parameter 'ROOT_CAP_TM' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:170]
+WARNING: [Synth 8-11067] parameter 'ROOT_CAP_TS' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:182]
+WARNING: [Synth 8-11067] parameter 'PERM_MRW_IMSK' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:195]
+WARNING: [Synth 8-11067] parameter 'PERM_MRO_IMSK' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:196]
+WARNING: [Synth 8-11067] parameter 'PERM_MWO_IMSK' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:197]
+WARNING: [Synth 8-11067] parameter 'PERM_MDO_IMSK' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:198]
+WARNING: [Synth 8-11067] parameter 'PERM_EXE_IMSK' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:199]
+WARNING: [Synth 8-11067] parameter 'PERM_SEA_IMSK' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:200]
+WARNING: [Synth 8-11067] parameter 'CHERIOT_SCR_MEPCC' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:914]
+WARNING: [Synth 8-11067] parameter 'CHERIOT_SCR_MSCRATCHC' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:915]
+WARNING: [Synth 8-11067] parameter 'CHERIOT_SCR_MTDC' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:916]
+WARNING: [Synth 8-11067] parameter 'CHERIOT_SCR_MTCC' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:917]
+WARNING: [Synth 8-11067] parameter 'CHERIOT_SCR_DSCRATCHC1' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:918]
+WARNING: [Synth 8-11067] parameter 'CHERIOT_SCR_DSCRATCHC0' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:919]
+WARNING: [Synth 8-11067] parameter 'CHERIOT_SCR_DEPCC' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:920]
+WARNING: [Synth 8-11067] parameter 'W_PVIO' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:923]
+WARNING: [Synth 8-11067] parameter 'PVIO_TAG' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:925]
+WARNING: [Synth 8-11067] parameter 'PVIO_SEAL' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:926]
+WARNING: [Synth 8-11067] parameter 'PVIO_EX' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:927]
+WARNING: [Synth 8-11067] parameter 'PVIO_LD' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:928]
+WARNING: [Synth 8-11067] parameter 'PVIO_SD' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:929]
+WARNING: [Synth 8-11067] parameter 'PVIO_SC' declared inside package 'ibex_cheriot_pkg' shall be treated as localparam [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cheriot_pkg.sv:930]
+INFO: [Common 17-14] Message 'Synth 8-11067' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-6157] synthesizing module 'secure_arty_top' [/tmp/minorproj_soc/vivado/secure_arty_top.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'arty_clock_reset' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_BASE' [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:95844]
+	Parameter CLKFBOUT_MULT_F bound to: 8.000000e+00 - type: double 
+	Parameter CLKIN1_PERIOD bound to: 1.000000e+01 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 3.200000e+01 - type: double 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_BASE' (0#1) [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:95844]
+WARNING: [Synth 8-7071] port 'CLKFBOUTB' of module 'MMCME2_BASE' is unconnected for instance 'u_mmcm' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+WARNING: [Synth 8-7071] port 'CLKOUT0B' of module 'MMCME2_BASE' is unconnected for instance 'u_mmcm' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+WARNING: [Synth 8-7071] port 'CLKOUT1' of module 'MMCME2_BASE' is unconnected for instance 'u_mmcm' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+WARNING: [Synth 8-7071] port 'CLKOUT1B' of module 'MMCME2_BASE' is unconnected for instance 'u_mmcm' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+WARNING: [Synth 8-7071] port 'CLKOUT2' of module 'MMCME2_BASE' is unconnected for instance 'u_mmcm' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+WARNING: [Synth 8-7071] port 'CLKOUT2B' of module 'MMCME2_BASE' is unconnected for instance 'u_mmcm' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+WARNING: [Synth 8-7071] port 'CLKOUT3' of module 'MMCME2_BASE' is unconnected for instance 'u_mmcm' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+WARNING: [Synth 8-7071] port 'CLKOUT3B' of module 'MMCME2_BASE' is unconnected for instance 'u_mmcm' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+WARNING: [Synth 8-7071] port 'CLKOUT4' of module 'MMCME2_BASE' is unconnected for instance 'u_mmcm' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+WARNING: [Synth 8-7071] port 'CLKOUT5' of module 'MMCME2_BASE' is unconnected for instance 'u_mmcm' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+WARNING: [Synth 8-7071] port 'CLKOUT6' of module 'MMCME2_BASE' is unconnected for instance 'u_mmcm' [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+WARNING: [Synth 8-7023] instance 'u_mmcm' of module 'MMCME2_BASE' has 18 connections declared, but only 7 given [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'arty_clock_reset' (0#1) [/tmp/minorproj_soc/soc_prototype/rtl/arty_clock_reset.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'STARTUPE2' [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:170919]
+INFO: [Synth 8-6155] done synthesizing module 'STARTUPE2' (0#1) [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:170919]
+INFO: [Synth 8-6157] synthesizing module 'ibex_ntt_soc' [/tmp/minorproj_soc/soc_prototype/rtl/ibex_ntt_soc.sv:1]
+	Parameter MEM_FILE bound to: boot.mem - type: string 
+	Parameter SECURE_BOOT bound to: 1'b1 
+INFO: [Synth 8-3876] $readmem data file 'boot.mem' is read successfully [/tmp/minorproj_soc/soc_prototype/rtl/ibex_ntt_soc.sv:156]
+INFO: [Synth 8-6157] synthesizing module 'boot_guard' [/tmp/minorproj_soc/soc_prototype/rtl/boot_guard.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'boot_guard' (0#1) [/tmp/minorproj_soc/soc_prototype/rtl/boot_guard.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'spi_flash_read' [/tmp/minorproj_soc/soc_prototype/rtl/spi_flash_read.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'spi_flash_read' (0#1) [/tmp/minorproj_soc/soc_prototype/rtl/spi_flash_read.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'ibex_top' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_top.sv:15]
+	Parameter BaseIsa bound to: 0 - type: integer 
+	Parameter RV32M bound to: 2 - type: integer 
+	Parameter RV32B bound to: 0 - type: integer 
+	Parameter RegFile bound to: 1 - type: integer 
+	Parameter ICache bound to: 1'b0 
+	Parameter SecureIbex bound to: 1'b0 
+INFO: [Synth 8-6157] synthesizing module 'ibex_register_file_fpga' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_register_file_fpga.sv:39]
+	Parameter BaseIsa bound to: 0 - type: integer 
+	Parameter RV32E bound to: 1'b0 
+	Parameter DataWidth bound to: 32'b00000000000000000000000000100000 
+	Parameter DummyInstructions bound to: 1'b0 
+	Parameter WordZeroVal bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_register_file_fpga' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_register_file_fpga.sv:39]
+INFO: [Synth 8-6157] synthesizing module 'prim_clock_gating' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_xilinx/rtl/prim_clock_gating.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'BUFGCE' [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2688]
+	Parameter SIM_DEVICE bound to: 7SERIES - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'BUFGCE' (0#1) [/home/shaunak08/Vivado/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2688]
+INFO: [Synth 8-6155] done synthesizing module 'prim_clock_gating' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_xilinx/rtl/prim_clock_gating.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'prim_buf' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_xilinx/rtl/prim_buf.sv:6]
+	Parameter Width bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'prim_buf' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/vendor/lowrisc_ip/ip/prim_xilinx/rtl/prim_buf.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'ibex_core' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_core.sv:17]
+	Parameter BaseIsa bound to: 0 - type: integer 
+	Parameter PMPEnable bound to: 1'b0 
+	Parameter PMPGranularity bound to: 32'b00000000000000000000000000000000 
+	Parameter PMPNumRegions bound to: 32'b00000000000000000000000000000100 
+	Parameter PMPRstCfg bound to: 96'b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
+	Parameter PMPRstAddr bound to: 544'b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
+	Parameter PMPRstMsecCfg bound to: 3'b000 
+	Parameter MHPMCounterNum bound to: 32'b00000000000000000000000000000000 
+	Parameter MHPMCounterWidth bound to: 32'b00000000000000000000000000101000 
+	Parameter RV32E bound to: 1'b0 
+	Parameter RV32M bound to: 2 - type: integer 
+	Parameter RV32B bound to: 0 - type: integer 
+	Parameter RV32ZC bound to: 3 - type: integer 
+	Parameter BranchTargetALU bound to: 1'b0 
+	Parameter WritebackStage bound to: 1'b0 
+	Parameter ICache bound to: 1'b0 
+	Parameter ICacheECC bound to: 1'b0 
+	Parameter ICacheTweakInfection bound to: 1'b0 
+	Parameter BusSizeECC bound to: 32'b00000000000000000000000000100000 
+	Parameter TagSizeECC bound to: 32'b00000000000000000000000000010110 
+	Parameter LineSizeECC bound to: 32'b00000000000000000000000001000000 
+	Parameter BranchPredictor bound to: 1'b0 
+	Parameter DbgTriggerEn bound to: 1'b0 
+	Parameter DbgHwBreakNum bound to: 32'b00000000000000000000000000000001 
+	Parameter ResetAll bound to: 1'b0 
+	Parameter RndCnstLfsrSeed bound to: -1403831308 - type: integer 
+	Parameter RndCnstLfsrPerm bound to: 160'b0001111000110101111011001011101001000110011111111101000110110001001011101001010110000001010100101100000001001111101001000011100001111000101010001101101011101101 
+	Parameter SecureIbex bound to: 1'b0 
+	Parameter DummyInstructions bound to: 1'b0 
+	Parameter RegFileECC bound to: 1'b0 
+	Parameter RegFileDataWidth bound to: 32'b00000000000000000000000000100000 
+	Parameter RegFileCapEccWidth bound to: 32'b00000000000000000000000000100011 
+	Parameter MemECC bound to: 1'b0 
+	Parameter MemDataWidth bound to: 32'b00000000000000000000000000100000 
+	Parameter DmBaseAddr bound to: 437321728 - type: integer 
+	Parameter DmAddrMask bound to: 4095 - type: integer 
+	Parameter DmHaltAddr bound to: 437323776 - type: integer 
+	Parameter DmExceptionAddr bound to: 437323784 - type: integer 
+	Parameter CsrMvendorId bound to: 0 - type: integer 
+	Parameter CsrMimpId bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ibex_if_stage' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_if_stage.sv:17]
+	Parameter BaseIsa bound to: 0 - type: integer 
+	Parameter DmHaltAddr bound to: 437323776 - type: integer 
+	Parameter DmExceptionAddr bound to: 437323784 - type: integer 
+	Parameter DummyInstructions bound to: 1'b0 
+	Parameter ICache bound to: 1'b0 
+	Parameter RV32ZC bound to: 3 - type: integer 
+	Parameter ICacheECC bound to: 1'b0 
+	Parameter ICacheTweakInfection bound to: 1'b0 
+	Parameter BusSizeECC bound to: 32'b00000000000000000000000000100000 
+	Parameter TagSizeECC bound to: 32'b00000000000000000000000000010110 
+	Parameter LineSizeECC bound to: 32'b00000000000000000000000001000000 
+	Parameter PCIncrCheck bound to: 1'b0 
+	Parameter ResetAll bound to: 1'b0 
+	Parameter RndCnstLfsrSeed bound to: -1403831308 - type: integer 
+	Parameter RndCnstLfsrPerm bound to: 160'b0001111000110101111011001011101001000110011111111101000110110001001011101001010110000001010100101100000001001111101001000011100001111000101010001101101011101101 
+	Parameter BranchPredictor bound to: 1'b0 
+	Parameter MemECC bound to: 1'b0 
+	Parameter MemDataWidth bound to: 32'b00000000000000000000000000100000 
+INFO: [Synth 8-6157] synthesizing module 'ibex_prefetch_buffer' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_prefetch_buffer.sv:12]
+	Parameter ResetAll bound to: 1'b0 
+INFO: [Synth 8-6157] synthesizing module 'ibex_fetch_fifo' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_fetch_fifo.sv:15]
+	Parameter NUM_REQS bound to: 32'b00000000000000000000000000000010 
+	Parameter ResetAll bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_fetch_fifo' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_fetch_fifo.sv:15]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_prefetch_buffer' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_prefetch_buffer.sv:12]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_if_stage.sv:221]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_if_stage.sv:221]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_if_stage.sv:242]
+INFO: [Synth 8-6157] synthesizing module 'ibex_compressed_decoder' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:17]
+	Parameter RV32ZC bound to: 3 - type: integer 
+	Parameter ResetAll bound to: 1'b0 
+	Parameter BaseIsa bound to: 0 - type: integer 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:225]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:225]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:228]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:228]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:268]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:276]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:276]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:301]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:301]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:355]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:355]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:405]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:405]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:430]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:430]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:475]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:553]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:553]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:622]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:627]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:69]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:45]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:693]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:748]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:781]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:786]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:820]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_compressed_decoder' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_compressed_decoder.sv:17]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_if_stage' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_if_stage.sv:17]
+INFO: [Synth 8-6157] synthesizing module 'ibex_id_stage' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_id_stage.sv:21]
+	Parameter RV32E bound to: 1'b0 
+	Parameter RV32M bound to: 2 - type: integer 
+	Parameter RV32B bound to: 0 - type: integer 
+	Parameter DataIndTiming bound to: 1'b0 
+	Parameter BranchTargetALU bound to: 1'b0 
+	Parameter WritebackStage bound to: 1'b0 
+	Parameter BranchPredictor bound to: 1'b0 
+	Parameter MemECC bound to: 1'b0 
+	Parameter BaseIsa bound to: 0 - type: integer 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_id_stage.sv:416]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_id_stage.sv:358]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_id_stage.sv:358]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_id_stage.sv:465]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_id_stage.sv:465]
+INFO: [Synth 8-6157] synthesizing module 'ibex_decoder' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:12]
+	Parameter RV32E bound to: 1'b0 
+	Parameter RV32M bound to: 2 - type: integer 
+	Parameter RV32B bound to: 0 - type: integer 
+	Parameter BranchTargetALU bound to: 1'b0 
+	Parameter BaseIsa bound to: 0 - type: integer 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:270]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:338]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:378]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:396]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:396]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:455]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:455]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:464]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:479]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:496]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:538]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:642]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:670]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:706]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:881]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:933]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:1015]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:1015]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:1094]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:1204]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_decoder' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_decoder.sv:12]
+INFO: [Synth 8-6157] synthesizing module 'ibex_controller' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_controller.sv:14]
+	Parameter BaseIsa bound to: 0 - type: integer 
+	Parameter WritebackStage bound to: 1'b0 
+	Parameter BranchPredictor bound to: 1'b0 
+	Parameter MemECC bound to: 1'b0 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_controller.sv:581]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_controller.sv:848]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_controller' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_controller.sv:14]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_id_stage.sv:884]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_id_stage.sv:884]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_id_stage.sv:886]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_id_stage' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_id_stage.sv:21]
+INFO: [Synth 8-6157] synthesizing module 'ibex_ex_block' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_ex_block.sv:11]
+	Parameter RV32M bound to: 2 - type: integer 
+	Parameter RV32B bound to: 0 - type: integer 
+	Parameter BranchTargetALU bound to: 1'b0 
+INFO: [Synth 8-6157] synthesizing module 'ibex_multdiv_fast' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_multdiv_fast.sv:17]
+	Parameter RV32M bound to: 2 - type: integer 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_multdiv_fast.sv:293]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_multdiv_fast.sv:293]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_multdiv_fast.sv:425]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_multdiv_fast' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_multdiv_fast.sv:17]
+INFO: [Synth 8-6157] synthesizing module 'ibex_alu' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:9]
+	Parameter RV32B bound to: 0 - type: integer 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:54]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:79]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:91]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:114]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:154]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:240]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:297]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:316]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:826]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_alu' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_ex_block' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_ex_block.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'ibex_load_store_unit' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:18]
+	Parameter BaseIsa bound to: 0 - type: integer 
+	Parameter MemECC bound to: 1'b0 
+	Parameter MemDataWidth bound to: 32'b00000000000000000000000000100000 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:142]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:142]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:145]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:145]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:153]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:153]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:165]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:165]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:179]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:179]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:201]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:201]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:270]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:270]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:285]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:285]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:324]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:324]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:363]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:363]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:431]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:614]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_load_store_unit' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:18]
+INFO: [Synth 8-6157] synthesizing module 'ibex_wb_stage' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_wb_stage.sv:18]
+	Parameter ResetAll bound to: 1'b0 
+	Parameter WritebackStage bound to: 1'b0 
+	Parameter DummyInstructions bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_wb_stage' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_wb_stage.sv:18]
+INFO: [Synth 8-6157] synthesizing module 'ibex_cs_registers' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cs_registers.sv:13]
+	Parameter BaseIsa bound to: 0 - type: integer 
+	Parameter DbgTriggerEn bound to: 1'b0 
+	Parameter DbgHwBreakNum bound to: 32'b00000000000000000000000000000001 
+	Parameter DataIndTiming bound to: 1'b0 
+	Parameter DummyInstructions bound to: 1'b0 
+	Parameter ShadowCSR bound to: 1'b0 
+	Parameter ICache bound to: 1'b0 
+	Parameter MHPMCounterNum bound to: 32'b00000000000000000000000000000000 
+	Parameter MHPMCounterWidth bound to: 32'b00000000000000000000000000101000 
+	Parameter PMPEnable bound to: 1'b0 
+	Parameter PMPGranularity bound to: 32'b00000000000000000000000000000000 
+	Parameter PMPNumRegions bound to: 32'b00000000000000000000000000000100 
+	Parameter PMPRstCfg bound to: 96'b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
+	Parameter PMPRstAddr bound to: 544'b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 
+	Parameter PMPRstMsecCfg bound to: 3'b000 
+	Parameter RV32E bound to: 1'b0 
+	Parameter RV32M bound to: 2 - type: integer 
+	Parameter RV32B bound to: 0 - type: integer 
+	Parameter CsrMvendorId bound to: 0 - type: integer 
+	Parameter CsrMimpId bound to: 0 - type: integer 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cs_registers.sv:418]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cs_registers.sv:770]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cs_registers.sv:889]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cs_registers.sv:892]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cs_registers.sv:1000]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cs_registers.sv:1000]
+INFO: [Synth 8-6157] synthesizing module 'ibex_csr' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+	Parameter Width bound to: 32'b00000000000000000000000000000110 
+	Parameter ShadowCopy bound to: 1'b0 
+	Parameter ResetValue bound to: 6'b010000 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_csr' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'ibex_csr__parameterized0' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+	Parameter Width bound to: 32'b00000000000000000000000000100000 
+	Parameter ShadowCopy bound to: 1'b0 
+	Parameter ResetValue bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_csr__parameterized0' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'ibex_csr__parameterized1' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+	Parameter Width bound to: 32'b00000000000000000000000000010010 
+	Parameter ShadowCopy bound to: 1'b0 
+	Parameter ResetValue bound to: 18'b000000000000000000 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_csr__parameterized1' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'ibex_csr__parameterized2' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+	Parameter Width bound to: 32'b00000000000000000000000000000111 
+	Parameter ShadowCopy bound to: 1'b0 
+	Parameter ResetValue bound to: 7'b0000000 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_csr__parameterized2' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'ibex_csr__parameterized3' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+	Parameter Width bound to: 32'b00000000000000000000000000100000 
+	Parameter ShadowCopy bound to: 1'b0 
+	Parameter ResetValue bound to: 32'b00000000000000000000000000000001 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_csr__parameterized3' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'ibex_csr__parameterized4' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+	Parameter Width bound to: 32'b00000000000000000000000000100000 
+	Parameter ShadowCopy bound to: 1'b0 
+	Parameter ResetValue bound to: 32'b01000000000000000000000000000011 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_csr__parameterized4' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'ibex_csr__parameterized5' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+	Parameter Width bound to: 32'b00000000000000000000000000000011 
+	Parameter ShadowCopy bound to: 1'b0 
+	Parameter ResetValue bound to: 3'b100 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_csr__parameterized5' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'ibex_counter' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_counter.sv:5]
+	Parameter CounterWidth bound to: 32'sb00000000000000000000000001000000 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_counter' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_counter.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'ibex_counter__parameterized0' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_counter.sv:5]
+	Parameter CounterWidth bound to: 32'sb00000000000000000000000001000000 
+	Parameter ProvideValUpd bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_counter__parameterized0' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_counter.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'ibex_csr__parameterized6' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+	Parameter Width bound to: 32'b00000000000000000000000000000011 
+	Parameter ShadowCopy bound to: 1'b0 
+	Parameter ResetValue bound to: 3'b000 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_csr__parameterized6' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'ibex_csr__parameterized7' [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+	Parameter Width bound to: 32'b00000000000000000000000000001000 
+	Parameter ShadowCopy bound to: 1'b0 
+	Parameter ResetValue bound to: 8'b00000000 
+INFO: [Synth 8-6155] done synthesizing module 'ibex_csr__parameterized7' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_csr.sv:11]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_cs_registers' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cs_registers.sv:13]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_core' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_core.sv:17]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_top' (0#1) [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_top.sv:15]
+INFO: [Synth 8-6157] synthesizing module 'ibex_ntt_bridge' [/tmp/minorproj_soc/soc_prototype/rtl/ibex_ntt_bridge.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ntt_mmio' [/tmp/minorproj_soc/ntt_accelerator/rtl/ntt_mmio.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'ntt_accelerator' [/tmp/minorproj_soc/ntt_accelerator/optimized/rtl/ntt_accelerator.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'ntt_twiddle_rom' [/tmp/minorproj_soc/ntt_accelerator/rtl/ntt_twiddle_rom.sv:4]
+INFO: [Synth 8-226] default block is never used [/tmp/minorproj_soc/ntt_accelerator/rtl/ntt_twiddle_rom.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'ntt_twiddle_rom' (0#1) [/tmp/minorproj_soc/ntt_accelerator/rtl/ntt_twiddle_rom.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'ntt_modmul' [/tmp/minorproj_soc/ntt_accelerator/rtl/ntt_modmul.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'ntt_modmul' (0#1) [/tmp/minorproj_soc/ntt_accelerator/rtl/ntt_modmul.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'ntt_accelerator' (0#1) [/tmp/minorproj_soc/ntt_accelerator/optimized/rtl/ntt_accelerator.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'ntt_mmio' (0#1) [/tmp/minorproj_soc/ntt_accelerator/rtl/ntt_mmio.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_ntt_bridge' (0#1) [/tmp/minorproj_soc/soc_prototype/rtl/ibex_ntt_bridge.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'uart_tx' [/tmp/minorproj_soc/ibex_setup/rtl/uart_tx.sv:2]
+	Parameter ClockHz bound to: 32'b00000001011111010111100001000000 
+	Parameter Baud bound to: 32'b00000000000000011100001000000000 
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx' (0#1) [/tmp/minorproj_soc/ibex_setup/rtl/uart_tx.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'ibex_ntt_soc' (0#1) [/tmp/minorproj_soc/soc_prototype/rtl/ibex_ntt_soc.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'secure_arty_top' (0#1) [/tmp/minorproj_soc/vivado/secure_arty_top.sv:1]
+WARNING: [Synth 8-3936] Found unconnected internal register 'shift_result_ext_reg' and it is trimmed from '64' to '32' bits. [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_alu.sv:269]
+WARNING: [Synth 8-6014] Unused sequential element resp_lc_clrperm_q_reg[CTAG] was removed.  [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:643]
+WARNING: [Synth 8-6014] Unused sequential element resp_lc_clrperm_q_reg[SD_LM] was removed.  [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:643]
+WARNING: [Synth 8-6014] Unused sequential element resp_lc_clrperm_q_reg[GL_LG] was removed.  [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:643]
+WARNING: [Synth 8-6014] Unused sequential element cap_lsw_data_q_reg was removed.  [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:647]
+WARNING: [Synth 8-6014] Unused sequential element cap_lsw_tag_q_reg was removed.  [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_load_store_unit.sv:648]
+WARNING: [Synth 8-3936] Found unconnected internal register 'mhpmcounter_incr_reg' and it is trimmed from '32' to '3' bits. [/tmp/minorproj_soc/ibex_setup/third_party/ibex/rtl/ibex_cs_registers.sv:1576]
+WARNING: [Synth 8-3917] design secure_arty_top has port flash_wp_n driven by constant 1
+WARNING: [Synth 8-3917] design secure_arty_top has port flash_hold_n driven by constant 1
+WARNING: [Synth 8-7129] Port boot_addr_i[7] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port boot_addr_i[6] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port boot_addr_i[5] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port boot_addr_i[4] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port boot_addr_i[3] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port boot_addr_i[2] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port boot_addr_i[1] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port boot_addr_i[0] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_access_i in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_addr_i[4] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_addr_i[3] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_addr_i[2] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_addr_i[1] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_addr_i[0] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[31] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[30] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[29] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[28] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[27] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[26] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[25] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[24] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[23] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[22] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[21] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[20] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[19] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[18] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[17] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[16] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[15] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[14] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[13] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[12] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[11] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[10] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[9] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[8] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[7] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[6] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[5] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[4] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[3] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[2] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[1] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wdata_i[0] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cap_cor][1] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cap_cor][0] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[valid] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[rsvd] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cperms][5] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cperms][4] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cperms][3] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cperms][2] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cperms][1] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cperms][0] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[otype][2] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[otype][1] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[otype][0] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cexp][3] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cexp][2] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cexp][1] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[cexp][0] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[top][8] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[top][7] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[top][6] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[top][5] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[top][4] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[top][3] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[top][2] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[top][1] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[top][0] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[base][8] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[base][7] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[base][6] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[base][5] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[base][4] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[base][3] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[base][2] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[base][1] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_wcap_i[base][0] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_op_i[4] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_op_i[3] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_op_i[2] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_op_i[1] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_op_i[0] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cheriot_csr_op_en_i in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_set_i in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[31] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[30] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[29] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[28] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[27] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[26] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[25] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[24] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[23] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[22] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[21] in module ibex_cs_registers is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_mshwm_new_i[20] in module ibex_cs_registers is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2574.535 ; gain = 706.695 ; free physical = 204 ; free virtual = 9228
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2577.504 ; gain = 709.664 ; free physical = 193 ; free virtual = 9227
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2577.504 ; gain = 709.664 ; free physical = 193 ; free virtual = 9227
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2580.473 ; gain = 0.000 ; free physical = 177 ; free virtual = 9227
+INFO: [Netlist 29-17] Analyzing 3 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/tmp/minorproj_soc/soc_prototype/constraints/arty_a7_100.xdc]
+Finished Parsing XDC File [/tmp/minorproj_soc/soc_prototype/constraints/arty_a7_100.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/tmp/minorproj_soc/soc_prototype/constraints/arty_a7_100.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/secure_arty_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/secure_arty_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/tmp/minorproj_soc/vivado/flash.xdc]
+Finished Parsing XDC File [/tmp/minorproj_soc/vivado/flash.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/tmp/minorproj_soc/vivado/flash.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/secure_arty_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/secure_arty_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Timing 38-2] Deriving generated clocks
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2689.938 ; gain = 0.000 ; free physical = 224 ; free virtual = 9204
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2 instances were transformed.
+  BUFGCE => BUFGCTRL: 1 instance 
+  MMCME2_BASE => MMCME2_ADV: 1 instance 
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2689.973 ; gain = 0.000 ; free physical = 221 ; free virtual = 9203
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2689.973 ; gain = 822.133 ; free physical = 380 ; free virtual = 9186
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2697.941 ; gain = 830.102 ; free physical = 378 ; free virtual = 9186
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2697.941 ; gain = 830.102 ; free physical = 376 ; free virtual = 9186
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'gen_mult_fast.mult_state_q_reg' in module 'ibex_multdiv_fast'
+INFO: [Synth 8-802] inferred FSM for state register 'md_state_q_reg' in module 'ibex_multdiv_fast'
+INFO: [Synth 8-802] inferred FSM for state register 'ls_fsm_cs_reg' in module 'ibex_load_store_unit'
+INFO: [Synth 8-802] inferred FSM for state register 'cap_rx_fsm_q_reg' in module 'ibex_load_store_unit'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 MD_IDLE |                              000 |                              000
+                MD_ABS_A |                              001 |                              001
+                MD_ABS_B |                              010 |                              010
+                 MD_COMP |                              011 |                              011
+                 MD_LAST |                              100 |                              100
+          MD_CHANGE_SIGN |                              101 |                              101
+               MD_FINISH |                              110 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'md_state_q_reg' using encoding 'sequential' in module 'ibex_multdiv_fast'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    ALBL |                               00 |                               00
+                    ALBH |                               01 |                               01
+                    AHBL |                               10 |                               10
+                    AHBH |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_mult_fast.mult_state_q_reg' using encoding 'sequential' in module 'ibex_multdiv_fast'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+                CRX_IDLE |                                1 |                              000
+                CRX_IDLE |                                1 |                              000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'cap_rx_fsm_q_reg' using encoding 'sequential' in module 'ibex_load_store_unit'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                             0000
+            WAIT_GNT_MIS |                              001 |                             0001
+         WAIT_RVALID_MIS |                              010 |                             0010
+WAIT_RVALID_MIS_GNTS_DONE |                              011 |                             0100
+                WAIT_GNT |                              100 |                             0011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ls_fsm_cs_reg' using encoding 'sequential' in module 'ibex_load_store_unit'
+WARNING: [Synth 8-6841] Block RAM (mem_reg) originally specified as a Byte Wide Write Enable RAM cannot take advantage of ByteWide feature and is implemented with single write enable per RAM due to following reason.
+(address width (16) is more than optimal threshold of 12. Implementing using BWWE will require more logic and timing would be suboptimal. Please use attribute ram_decomp = power if BWWE is desired.)
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2697.941 ; gain = 830.102 ; free physical = 362 ; free virtual = 9183
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   64 Bit       Adders := 2     
+	   4 Input   36 Bit       Adders := 2     
+	   2 Input   34 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 2     
+	   4 Input   27 Bit       Adders := 2     
+	   4 Input   24 Bit       Adders := 2     
+	   2 Input   24 Bit       Adders := 8     
+	   3 Input   24 Bit       Adders := 4     
+	   4 Input   23 Bit       Adders := 2     
+	   2 Input   23 Bit       Adders := 5     
+	   3 Input    9 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 5     
+	   2 Input    6 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 9     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   2 Input     33 Bit         XORs := 1     
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 4     
++---Registers : 
+	               64 Bit    Registers := 2     
+	               46 Bit    Registers := 2     
+	               36 Bit    Registers := 2     
+	               34 Bit    Registers := 2     
+	               32 Bit    Registers := 30    
+	               31 Bit    Registers := 1     
+	               27 Bit    Registers := 2     
+	               24 Bit    Registers := 1     
+	               23 Bit    Registers := 13    
+	               18 Bit    Registers := 2     
+	               16 Bit    Registers := 1     
+	               14 Bit    Registers := 2     
+	               10 Bit    Registers := 1     
+	                9 Bit    Registers := 3     
+	                8 Bit    Registers := 5     
+	                7 Bit    Registers := 2     
+	                6 Bit    Registers := 2     
+	                5 Bit    Registers := 3     
+	                4 Bit    Registers := 8     
+	                3 Bit    Registers := 7     
+	                2 Bit    Registers := 7     
+	                1 Bit    Registers := 72    
++---RAMs : 
+	            2048K Bit	(65536 X 32 bit)          RAMs := 1     
+	               5K Bit	(256 X 23 bit)          RAMs := 2     
++---ROMs : 
+	                    ROMs := 2     
++---Muxes : 
+	   3 Input   64 Bit        Muxes := 2     
+	   2 Input   64 Bit        Muxes := 5     
+	   2 Input   46 Bit        Muxes := 4     
+	   2 Input   36 Bit        Muxes := 4     
+	   2 Input   34 Bit        Muxes := 9     
+	   7 Input   34 Bit        Muxes := 1     
+	   4 Input   34 Bit        Muxes := 2     
+	   2 Input   33 Bit        Muxes := 2     
+	   7 Input   33 Bit        Muxes := 2     
+	   3 Input   33 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 69    
+	   4 Input   32 Bit        Muxes := 16    
+	   3 Input   32 Bit        Muxes := 6     
+	  11 Input   32 Bit        Muxes := 1     
+	   7 Input   32 Bit        Muxes := 2     
+	   2 Input   27 Bit        Muxes := 4     
+	   2 Input   23 Bit        Muxes := 42    
+	  14 Input   23 Bit        Muxes := 6     
+	   8 Input   23 Bit        Muxes := 4     
+	   4 Input   16 Bit        Muxes := 2     
+	   2 Input   12 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 1     
+	   2 Input    9 Bit        Muxes := 12    
+	  14 Input    9 Bit        Muxes := 3     
+	   2 Input    8 Bit        Muxes := 13    
+	  14 Input    8 Bit        Muxes := 3     
+	   8 Input    8 Bit        Muxes := 1     
+	   5 Input    7 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 6     
+	   8 Input    6 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 11    
+	   4 Input    5 Bit        Muxes := 7     
+	   6 Input    5 Bit        Muxes := 2     
+	  11 Input    5 Bit        Muxes := 1     
+	   7 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 29    
+	   7 Input    4 Bit        Muxes := 1     
+	   5 Input    4 Bit        Muxes := 3     
+	   4 Input    4 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 31    
+	   3 Input    3 Bit        Muxes := 3     
+	  11 Input    3 Bit        Muxes := 1     
+	   4 Input    3 Bit        Muxes := 3     
+	   5 Input    3 Bit        Muxes := 2     
+	   7 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 36    
+	   4 Input    2 Bit        Muxes := 11    
+	   6 Input    2 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 3     
+	   8 Input    2 Bit        Muxes := 1     
+	  11 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 191   
+	   4 Input    1 Bit        Muxes := 43    
+	   6 Input    1 Bit        Muxes := 11    
+	   8 Input    1 Bit        Muxes := 9     
+	   3 Input    1 Bit        Muxes := 9     
+	   5 Input    1 Bit        Muxes := 17    
+	  11 Input    1 Bit        Muxes := 18    
+	   7 Input    1 Bit        Muxes := 6     
+	  14 Input    1 Bit        Muxes := 9     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP mac_res_signed, operation Mode is: C+A*B.
+DSP Report: operator mac_res_signed is absorbed into DSP mac_res_signed.
+DSP Report: operator mac_res_signed0 is absorbed into DSP mac_res_signed.
+DSP Report: Generating DSP product_q1, operation Mode is: A*B.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: Generating DSP product_q1, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: Generating DSP product_q1, operation Mode is: A*B.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: Generating DSP product_q1, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+DSP Report: operator product_q1 is absorbed into DSP product_q1.
+WARNING: [Synth 8-3917] design secure_arty_top has port flash_wp_n driven by constant 1
+WARNING: [Synth 8-3917] design secure_arty_top has port flash_hold_n driven by constant 1
+INFO: [Synth 8-3971] The signal "u_soc/u_ntt_bridge/u_mmio/u_core/mem0_reg" was recognized as a true dual port RAM template.
+INFO: [Synth 8-3971] The signal "u_soc/u_ntt_bridge/u_mmio/u_core/mem1_reg" was recognized as a true dual port RAM template.
+WARNING: [Synth 8-6841] Block RAM (mem_reg) originally specified as a Byte Wide Write Enable RAM cannot take advantage of ByteWide feature and is implemented with single write enable per RAM due to following reason.
+(address width (16) is more than optimal threshold of 12. Implementing using BWWE will require more logic and timing would be suboptimal. Please use attribute ram_decomp = power if BWWE is desired.)
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+[Mon Dec  7 11:43:44 2026] Interrupt received
+wait_on_runs: Time (s): cpu = 00:00:00.82 ; elapsed = 00:00:35 . Memory (MB): peak = 1715.816 ; gain = 0.000 ; free physical = 549 ; free virtual = 9207
+INFO: [Common 17-344] 'wait_on_runs' was cancelled
+INFO: [Common 17-344] 'source' was cancelled
+INFO: [Common 17-206] Exiting Vivado at Mon Dec  7 11:43:44 2026...
+make: *** [Makefile:57: bitstream] Interrupt

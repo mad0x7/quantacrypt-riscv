@@ -1,0 +1,87 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/cc18WOjt.o
+ .data          0x00000000        0x0 /tmp/cc18WOjt.o
+ .bss           0x00000000        0x0 /tmp/cc18WOjt.o
+ .comment       0x00000000       0x19 /tmp/cc18WOjt.o
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cc18WOjt.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+image            0x20000000         0x00010000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/cc18WOjt.o
+LOAD /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a
+
+.text           0x20000000       0x88
+ *(.text.entry)
+ .text.entry    0x20000000       0x88 /tmp/cc18WOjt.o
+                0x20000000                payload_entry
+ *(.text .text.*)
+
+.rodata         0x20000088       0x4d
+ *(.srodata .srodata.* .rodata .rodata.*)
+ .rodata.entry.str1.4
+                0x20000088       0x2b /tmp/cc18WOjt.o
+ *fill*         0x200000b3        0x1 
+ .rodata.expected.0
+                0x200000b4       0x21 /tmp/cc18WOjt.o
+
+.data
+ *(.data .data.* .sdata .sdata.*)
+
+.bss
+ *(.bss .bss.* .sbss .sbss.* COMMON)
+
+/DISCARD/
+ *(.comment .note .note.* .eh_frame .eh_frame.*)
+                0x00000001                        ASSERT ((payload_entry == 0x20000000), Unexpected handoff address)
+                0x00000001                        ASSERT (((SIZEOF (.data) == 0x0) && (SIZEOF (.bss) == 0x0)), Demo payload must not contain writable globals)
+OUTPUT(/home/shaunak08/Desktop/minorproj_soc/build/firmware/payload.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x4f
+ .riscv.attributes
+                0x00000000       0x4f /tmp/cc18WOjt.o
+
+.debug_info     0x00000000      0x192
+ .debug_info    0x00000000      0x192 /tmp/cc18WOjt.o
+
+.debug_abbrev   0x00000000      0x11e
+ .debug_abbrev  0x00000000      0x11e /tmp/cc18WOjt.o
+
+.debug_loclists
+                0x00000000       0x32
+ .debug_loclists
+                0x00000000       0x32 /tmp/cc18WOjt.o
+
+.debug_aranges  0x00000000       0x20
+ .debug_aranges
+                0x00000000       0x20 /tmp/cc18WOjt.o
+
+.debug_rnglists
+                0x00000000       0x20
+ .debug_rnglists
+                0x00000000       0x20 /tmp/cc18WOjt.o
+
+.debug_line     0x00000000      0x23c
+ .debug_line    0x00000000      0x23c /tmp/cc18WOjt.o
+
+.debug_str      0x00000000      0x18d
+ .debug_str     0x00000000      0x18d /tmp/cc18WOjt.o
+                                0x1c6 (size before relaxing)
+
+.debug_line_str
+                0x00000000      0x111
+ .debug_line_str
+                0x00000000      0x111 /tmp/cc18WOjt.o
+                                0x145 (size before relaxing)
+
+.debug_frame    0x00000000       0x20
+ .debug_frame   0x00000000       0x20 /tmp/cc18WOjt.o

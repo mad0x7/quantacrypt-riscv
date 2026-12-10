@@ -1,0 +1,943 @@
+Let’s build this from the equations upward, with your accelerator project in mind.
+
+The connection we want to understand is:
+\[
+\text{ML-DSA signature}
+\;\longrightarrow\;
+\text{matrix operations on polynomials}
+\;\longrightarrow\;
+\text{polynomial multiplication}
+\;\longrightarrow\;
+\text{NTT butterflies}.
+\]
+We will first understand why ML-DSA’s signature verifies, then derive the transform that makes its arithmetic practical. I’ll distinguish the actual algorithm from small numerical examples used for teaching.
+ML-DSA-44 is a digital-signature scheme. It provides three operations:
+\[
+(pk,sk)\leftarrow \operatorname{KeyGen}()
+\]
+\[
+\sigma\leftarrow \operatorname{Sign}(sk,M)
+\]
+\[
+\operatorname{Verify}(pk,M,\sigma)\in\{\text{accept},\text{reject}\}.
+\]
+Here \(M\) is a message, \(sk\) is the private key, \(pk\) is the public key, and \(\sigma\) is the signature.
+
+For your secure-boot application, \(M\) represents the firmware and any metadata covered by the signature. The firmware publisher signs it; the FPGA system verifies it using a trusted public key before executing it.
+
+ML-DSA is based on CRYSTALS-Dilithium and is standardized in FIPS 204. The “44” specifies a \(4\times4\) matrix of polynomials. Its claimed security strength is NIST Category 2. FIPS 204, Sections 3–4
+
+We need to understand what those polynomials are before discussing signatures.
+
+All the main polynomial arithmetic takes place in
+\[
+\boxed{R_q=\mathbb Z_q[x]/(x^{256}+1)}
+\qquad\text{where}\qquad
+q=8\,380\,417.
+\]
+That expression specifies two reduction rules.
+
+First, coefficients are integers modulo \(q\):
+\[
+q+3\equiv3\pmod q,
+\qquad
+-2\equiv q-2\pmod q.
+\]
+Thus, \(-2\) and \(8\,380\,415\) represent the same field element. We often use the negative representation when discussing small secrets.
+
+Second, polynomials are reduced modulo \(x^{256}+1\). Therefore:
+\[
+\boxed{x^{256}\equiv-1}.
+\]
+An element of \(R_q\) can always be represented using exactly 256 coefficients:
+\[
+a(x)=a_0+a_1x+\cdots+a_{255}x^{255}.
+\]
+In hardware, this polynomial is simply an array of coefficients.
+
+Addition is straightforward:
+\[
+(a+b)_i=(a_i+b_i)\bmod q.
+\]
+Multiplication requires more work because coefficients interact with one another. When an exponent reaches 256, it wraps around with a sign change:
+\[
+x^{260}=x^{256}x^4\equiv-x^4.
+\]
+Consequently, the product coefficient at position \(k\) is
+\[
+\boxed{
+(ab)_k=
+\sum_{i+j=k}a_i b_j
+-
+\sum_{i+j=k+256}a_i b_j
+\pmod q
+}
+\]
+for \(0\le k<256\). This is called negacyclic convolution.
+
+For a smaller example, work modulo \(x^4+1\):
+\[
+(1+x^3)(1+x)
+=1+x+x^3+x^4
+\equiv x+x^3.
+\]
+The constant terms cancel because \(x^4=-1\).
+
+Keep that sign change in mind. It determines which NTT ML-DSA needs.
+ML-DSA builds its public key around the equation
+\[
+\boxed{\mathbf t=\mathbf A\mathbf s_1+\mathbf s_2}.
+\]
+Bold symbols represent matrices or vectors whose entries are polynomials.
+
+For ML-DSA-44:
+\[
+\mathbf A\in R_q^{4\times4},
+\qquad
+\mathbf s_1,\mathbf s_2,\mathbf t\in R_q^4.
+\]
+For example, the first output polynomial is
+\[
+t_0(x)=
+A_{0,0}(x)s_{1,0}(x)
++A_{0,1}(x)s_{1,1}(x)
++A_{0,2}(x)s_{1,2}(x)
++A_{0,3}(x)s_{1,3}(x)
++s_{2,0}(x).
+\]
+Each multiplication here is a complete polynomial multiplication in \(R_q\).
+
+Therefore, one \(4\times4\) matrix-vector product involves 16 polynomial multiplications.
+
+The secret coefficients are small:
+\[
+s_{1,j,i},s_{2,j,i}\in\{-2,-1,0,1,2\}.
+\]
+The public matrix has broadly distributed modular coefficients. Multiplying it by a small secret and adding another small secret produces the public relation.
+
+The term \(\mathbf s_2\) acts as an unknown error vector. Even though \(\mathbf A\) is public, recovering the small secrets from the noisy relation is computationally difficult for the chosen parameters.
+
+This connects to Module Learning With Errors. The signature’s security also involves a short-solution problem, specifically the SelfTargetMSIS variant identified in FIPS 204. “Module” refers to working with vectors over the polynomial ring. This is the cryptographic hardness underneath the scheme; the NTT is an efficient way of carrying out its arithmetic. FIPS 204, Section 3.2
+
+Key generation constructs that relation and compresses its public result.
+1. Generate and expand a random seed.
+   A 32-byte seed is expanded using SHAKE256 into values including:
+   - \(\rho\): a public seed used to reconstruct the matrix.
+   - \(\rho'\): a private seed used to sample the small secrets.
+   - \(K\): a private seed used during signing.
+   SHAKE is an extendable-output function: it deterministically generates the requested number of output bytes from its input.
+2. Generate the matrix and secret vectors.
+   The matrix is derived deterministically from \(\rho\). Anyone with \(\rho\) can reconstruct it.
+   The vectors \(\mathbf s_1,\mathbf s_2\) are sampled with coefficients between \(-2\) and \(2\).
+3. Calculate the public relation.
+   \[
+   \mathbf t=\mathbf A\mathbf s_1+\mathbf s_2.
+   \]
+4. Split each coefficient of \(\mathbf t\) into high and low parts.
+   ML-DSA uses Power2Round with \(d=13\):
+   \[
+   \boxed{\mathbf t=2^{13}\mathbf t_1+\mathbf t_0\pmod q}.
+   \]
+   For each coefficient, the low part satisfies
+   \[
+   -4096<t_0\le4096.
+   \]
+   The public key contains an encoding of
+   \[
+   \boxed{pk=(\rho,\mathbf t_1)}.
+   \]
+   The expanded private key stores
+   \[
+   sk=(\rho,K,tr,\mathbf s_1,\mathbf s_2,\mathbf t_0),
+   \]
+   where \(tr\) is a 64-byte hash of the encoded public key.
+The public key saves space by storing the seed for \(\mathbf A\), and by publishing the rounded \(\mathbf t_1\).
+
+That rounding introduces a complication: the verifier has \(2^{13}\mathbf t_1\), while the exact public relation contains the additional \(\mathbf t_0\). The signature’s hint will account for this difference. FIPS 204, Algorithm 6
+
+For perspective, the public key size follows directly from this representation. Each coefficient of \(\mathbf t_1\) uses 10 bits:
+\[
+32+\frac{4\cdot256\cdot10}{8}=1312\text{ bytes}.
+\]
+The standard expanded private key is 2560 bytes, and an ML-DSA-44 signature is 2420 bytes.
+To understand signing, start with the algebra that makes verification possible.
+
+The signer chooses a fresh masking vector \(\mathbf y\), calculates a commitment
+\[
+\mathbf w=\mathbf A\mathbf y,
+\]
+and later constructs a response
+\[
+\boxed{\mathbf z=\mathbf y+c\mathbf s_1}.
+\]
+Here \(c\) is a small challenge polynomial derived from a hash.
+
+Imagine temporarily that the verifier had the complete \(\mathbf t\). It could calculate
+\[
+\begin{aligned}
+\mathbf A\mathbf z-c\mathbf t
+&=\mathbf A(\mathbf y+c\mathbf s_1)
+-c(\mathbf A\mathbf s_1+\mathbf s_2)\\
+&=\mathbf A\mathbf y
++c\mathbf A\mathbf s_1
+-c\mathbf A\mathbf s_1
+-c\mathbf s_2\\
+&=\boxed{\mathbf w-c\mathbf s_2}.
+\end{aligned}
+\]
+The large secret-dependent terms cancel.
+
+The verifier reconstructs something close to the signer’s commitment, with a controlled small difference \(c\mathbf s_2\). Rounding, rejection sampling, and hints make this relationship usable without disclosing the secrets.
+
+Now we can follow the actual signing process.
+
+The message first becomes a hash value bound to the public key and application context.
+
+For ordinary ML-DSA on a byte message, the external interface formats
+\[
+M'=
+\texttt{0x00}
+\;\|\;
+\operatorname{byte}(|ctx|)
+\;\|\;
+ctx
+\;\|\;
+M,
+\]
+where \(ctx\) is a context string of at most 255 bytes and \(\|\) means concatenation.
+
+Then:
+\[
+\mu=\operatorname{SHAKE256}(tr\|M',64\text{ bytes}).
+\]
+This binds the signing computation to both the message and the public key. The context separates uses of the signature scheme.
+
+The signing seed is derived from
+\[
+\rho''=\operatorname{SHAKE256}(K\|rnd\|\mu,64\text{ bytes}).
+\]
+In the default hedged mode, \(rnd\) contains fresh randomness. Deterministic mode uses an all-zero \(rnd\). The mask vectors are generated from this derived seed and an advancing counter, so each retry uses a new mask.
+
+A signing attempt then proceeds through the following calculations.
+1. Generate the mask and commitment.
+   Sample \(\mathbf y\in R_q^4\), with coefficients in
+   \[
+   [-\gamma_1+1,\gamma_1],
+   \qquad
+   \gamma_1=2^{17}=131072.
+   \]
+   Compute
+   \[
+   \mathbf w=\mathbf A\mathbf y.
+   \]
+2. Keep a rounded version of the commitment.
+   Define
+   \[
+   \gamma_2=\frac{q-1}{88}=95232,
+   \qquad
+   \alpha=2\gamma_2=190464.
+   \]
+   Decompose expresses a coefficient as
+   \[
+   r\equiv\alpha r_1+r_0\pmod q,
+   \]
+   with a small centered remainder \(r_0\). HighBits returns \(r_1\); LowBits returns \(r_0\).
+   The signer calculates
+   \[
+   \mathbf w_1=\operatorname{HighBits}(\mathbf w).
+   \]
+   Notice that this uses a rounding interval of 190464. The earlier public-key compression used 8192. These are distinct operations.
+   The exact decomposition also handles wraparound near \(q\). For example, \(q-1\) is represented with high part zero and low part \(-1\).
+3. Generate the challenge from the message and commitment.
+   \[
+   \widetilde c=
+   \operatorname{SHAKE256}
+   \bigl(\mu\|\operatorname{Encode}(\mathbf w_1),32\text{ bytes}\bigr).
+   \]
+   SampleInBall expands \(\widetilde c\) into a polynomial \(c\) with:
+   - exactly 39 nonzero coefficients;
+   - every nonzero coefficient equal to \(+1\) or \(-1\);
+   - the remaining 217 coefficients equal to zero.
+   Thus \(\widetilde c\) is a byte string, while \(c\) is a polynomial.
+   Deriving the challenge from the commitment and message is the Fiat–Shamir step. It replaces an interactive verifier’s challenge with a hash-derived challenge.
+4. Calculate the response.
+   \[
+   \mathbf z=\mathbf y+c\mathbf s_1.
+   \]
+   Also calculate
+   \[
+   \mathbf r=\mathbf w-c\mathbf s_2,
+   \qquad
+   \mathbf r_0=\operatorname{LowBits}(\mathbf r).
+   \]
+5. Reject unsuitable responses.
+   Define
+   \[
+   \beta=39\cdot2=78.
+   \]
+   The attempt is rejected if
+   \[
+   \|\mathbf z\|_\infty\ge\gamma_1-\beta=130994
+   \]
+   or
+   \[
+   \|\mathbf r_0\|_\infty\ge\gamma_2-\beta=95154.
+   \]
+   Here \(\|\cdot\|_\infty\) is the largest absolute centered coefficient across the entire vector.
+6. Generate the correction hint.
+   Calculate
+   \[
+   \mathbf u=\mathbf r+c\mathbf t_0.
+   \]
+   Then construct
+   \[
+   \boxed{
+   \mathbf h=\operatorname{MakeHint}(-c\mathbf t_0,\mathbf u)
+   }.
+   \]
+   Reject the attempt if
+   \[
+   \|c\mathbf t_0\|_\infty\ge\gamma_2
+   \]
+   or if the hint contains more than 80 ones.
+   When all checks pass, output the encoded signature
+   \[
+   \boxed{\sigma=(\widetilde c,\mathbf z,\mathbf h)}.
+   \]
+These are the central calculations and rejection conditions in the standardized signing algorithm. FIPS 204, Algorithm 7 and Section 7.4
+
+There are two parts here that deserve more explanation.
+
+Rejection sampling protects the secret and makes rounding reliable.
+
+Because \(c\) has 39 nonzero coefficients and each secret coefficient has magnitude at most 2, a coefficient of \(c s\) is a sum of at most 39 signed terms of magnitude at most 2:
+\[
+|(cs)_i|\le39\cdot2=78.
+\]
+That explains \(\beta\).
+
+Now consider
+\[
+\mathbf z=\mathbf y+c\mathbf s_1.
+\]
+The secret shifts the mask. If every possible result were published, the edges of the response distribution could reveal information about that shift.
+
+The signer only accepts responses inside a fixed interior region. That region is chosen so that the relevant mask values remain possible across the allowed secret-dependent shifts. This is the basic reason rejection sampling is part of the security mechanism.
+
+The check on \(\mathbf r_0\) serves a related purpose and also guarantees that adding the bounded \(c\mathbf s_2\) does not change the rounded commitment:
+\[
+\operatorname{HighBits}(\mathbf r)
+=
+\operatorname{HighBits}(\mathbf w)
+=
+\mathbf w_1
+\]
+for an accepted attempt.
+
+A retry is therefore normal. It is not a computation failure.
+
+The hint lets the verifier recover the right rounded commitment despite public-key compression.
+
+Recall:
+\[
+\mathbf t=2^{13}\mathbf t_1+\mathbf t_0.
+\]
+The verifier can compute
+\[
+\begin{aligned}
+\mathbf A\mathbf z-c\,2^{13}\mathbf t_1
+&=\mathbf A\mathbf z-c(\mathbf t-\mathbf t_0)\\
+&=\mathbf w-c\mathbf s_2+c\mathbf t_0\\
+&=\boxed{\mathbf u}.
+\end{aligned}
+\]
+But the desired rounded result is
+\[
+\operatorname{HighBits}(\mathbf r)
+=
+\operatorname{HighBits}(\mathbf u-c\mathbf t_0).
+\]
+For each coefficient, the hint records whether that correction changes the high part.
+
+The bound on \(c\mathbf t_0\) ensures that only a neighboring rounding interval may need to be selected. UseHint can infer the correction direction from the low part of \(\mathbf u\).
+
+For ML-DSA-44, high parts wrap modulo 44. If
+\[
+(u_1,u_0)=\operatorname{Decompose}(u),
+\]
+then UseHint returns:
+\[
+\begin{cases}
+u_1,&h=0,\\
+(u_1+1)\bmod44,&h=1\text{ and }u_0>0,\\
+(u_1-1)\bmod44,&h=1\text{ and }u_0\le0.
+\end{cases}
+\]
+The hint communicates a small rounding correction without transmitting the full omitted polynomial vector.
+
+Verification now follows directly from the algebra.
+
+The verifier:
+1. Decodes \(pk=(\rho,\mathbf t_1)\) and \(\sigma=(\widetilde c,\mathbf z,\mathbf h)\), rejecting invalid lengths or encodings, including invalid hints.
+2. Reconstructs the public matrix and computes the same \(\mu\).
+3. Reconstructs \(c=\operatorname{SampleInBall}(\widetilde c)\).
+4. Calculates\[
+   \mathbf u=\mathbf A\mathbf z-c\,2^{13}\mathbf t_1.
+   \]
+5. Recovers\[
+   \mathbf w'_1=\operatorname{UseHint}(\mathbf h,\mathbf u).
+   \]
+6. Recomputes\[
+   \widetilde c'=
+   \operatorname{SHAKE256}
+   \bigl(\mu\|\operatorname{Encode}(\mathbf w'_1),32\text{ bytes}\bigr).
+   \]
+7. Accepts only if the response bound holds and\[
+   \boxed{\widetilde c'=\widetilde c}.
+   \]
+For a valid signature, the reconstructed rounded commitment equals the signer’s rounded commitment, so the challenge hashes agree. FIPS 204, Algorithm 8
+
+You can now identify the important polynomial products:
+Operation	Polynomial calculations
+Key generation	\(\mathbf A\mathbf s_1\)
+Signing	\(\mathbf A\mathbf y,\;c\mathbf s_1,\;c\mathbf s_2,\;c\mathbf t_0\)
+Verification	\(\mathbf A\mathbf z,\;c\,2^{13}\mathbf t_1\)
+
+
+These are where the NTT becomes useful.
+The NTT changes how a polynomial is represented so that multiplication becomes entry-by-entry multiplication.
+
+Start with a basic polynomial fact.
+
+If
+\[
+p(x)=a(x)b(x),
+\]
+then at any point \(r\),
+\[
+p(r)=a(r)b(r).
+\]
+Suppose we represent each polynomial by its values at enough suitable points:
+\[
+a(x)\longleftrightarrow
+[a(r_0),a(r_1),\ldots,a(r_{n-1})].
+\]
+Then multiplying the representations requires only
+\[
+p(r_i)=a(r_i)b(r_i)
+\]
+at each position.
+
+The inverse transform reconstructs the coefficient representation.
+
+This is the same broad idea you recognize from the FFT. For the NTT, the points and calculations belong to a finite field, so the arithmetic is exact modulo \(q\).
+
+However, our multiplication is modulo \(x^n+1\). We must choose evaluation points that respect that rule.
+
+Suppose
+\[
+a(x)b(x)=c(x)+h(x)(x^n+1).
+\]
+At a root \(r\) of \(x^n+1\),
+\[
+a(r)b(r)=c(r)+h(r)\underbrace{(r^n+1)}_{0}=c(r).
+\]
+That is why evaluating at those roots turns negacyclic polynomial multiplication into entry-by-entry multiplication.
+
+ML-DSA chooses its modulus so all the needed roots exist.
+
+For a prime \(q\), the nonzero field elements form a multiplicative group of size \(q-1\).
+
+To obtain the roots of \(x^n+1\), we use a primitive \(2n\)-th root of unity \(\psi\):
+\[
+\psi^{2n}=1,
+\qquad
+\psi^n=-1.
+\]
+For ML-DSA:
+\[
+n=256,\qquad2n=512,
+\]
+and
+\[
+q-1=8\,380\,416=512\cdot16\,368.
+\]
+The specified root is
+\[
+\boxed{\psi=1753}.
+\]
+It satisfies
+\[
+1753^{256}\equiv-1\pmod q,
+\qquad
+1753^{512}\equiv1\pmod q.
+\]
+The 256 roots of \(x^{256}+1\) are the odd powers
+\[
+\psi,\psi^3,\psi^5,\ldots,\psi^{511}.
+\]
+Each satisfies
+\[
+(\psi^{2r+1})^{256}=-1.
+\]
+In natural evaluation order, define
+\[
+\boxed{
+\widetilde a_r
+=
+a(\psi^{2r+1})
+=
+\sum_{j=0}^{255}
+a_j\psi^{(2r+1)j}\pmod q
+}.
+\]
+The standard implementation stores these evaluations in a particular permuted order, which we will discuss shortly. FIPS 204, Sections 2.5 and 7.5
+
+Because the evaluation points are distinct, these values uniquely determine the degree-below-256 polynomial. Algebraically, this is the Chinese Remainder Theorem applied to the factorization of \(x^{256}+1\).
+
+Therefore:
+\[
+\boxed{
+a b\bmod(x^{256}+1,q)
+=
+\operatorname{INTT}
+\left(
+\operatorname{NTT}(a)
+\odot
+\operatorname{NTT}(b)
+\right)
+}
+\]
+where \(\odot\) means entry-by-entry modular multiplication.
+
+There is still a problem: directly evaluating all 256 sums would take quadratic work.
+
+The butterfly makes the transform itself fast.
+
+We can derive the actual butterfly from polynomial factorization.
+
+Write
+\[
+a(x)=L(x)+x^{n/2}H(x),
+\]
+where \(L\) contains the lower half of the coefficients and \(H\) contains the upper half.
+
+Set
+\[
+z=\psi^{n/2}.
+\]
+Since \(z^2=\psi^n=-1\),
+\[
+x^n+1=(x^{n/2}-z)(x^{n/2}+z).
+\]
+Now reduce \(a(x)\) modulo each factor.
+
+For the first factor, \(x^{n/2}=z\):
+\[
+a(x)\equiv L(x)+zH(x).
+\]
+For the second, \(x^{n/2}=-z\):
+\[
+a(x)\equiv L(x)-zH(x).
+\]
+So each corresponding coefficient pair needs:
+\[
+\boxed{
+t=zv\bmod q,\qquad
+u'=(u+t)\bmod q,\qquad
+v'=(u-t)\bmod q
+}.
+\]
+That is the forward NTT butterfly.
+
+Its operations are exactly the modules you plan to build:
+- modular multiplication and reduction;
+- modular addition;
+- modular subtraction.
+We then split the smaller factors again. Repeating the process eventually reaches linear factors \(x-r_i\), whose remainders are the evaluations \(a(r_i)\).
+
+Each level performs \(O(n)\) work, and there are \(\log_2n\) levels:
+\[
+T(n)=2T(n/2)+O(n)
+\quad\Rightarrow\quad
+\boxed{T(n)=O(n\log n)}.
+\]
+A four-coefficient example makes the factorization and memory operations visible.
+
+Use the teaching ring
+\[
+\mathbb Z_{17}[x]/(x^4+1)
+\]
+and choose \(\psi=2\), because
+\[
+2^4=16\equiv-1\pmod{17},
+\qquad
+2^8\equiv1\pmod{17}.
+\]
+The factorization is
+\[
+x^4+1=(x^2-4)(x^2+4).
+\]
+Then:
+\[
+x^2-4=(x-2)(x+2),
+\]
+and, because \(8^2=13\equiv-4\pmod{17}\),
+\[
+x^2+4=(x-8)(x+8).
+\]
+The resulting evaluation order is therefore
+\[
+2,\;-2,\;8,\;-8
+\equiv
+2,\;15,\;8,\;9.
+\]
+For
+\[
+a(x)=1+2x+3x^2+4x^3,
+\]
+the first stage combines indices \((0,2)\) and \((1,3)\), both with twiddle 4. The second stage combines \((0,1)\) with twiddle 2 and \((2,3)\) with twiddle 8.
+
+Move through the four operations below. The highlighted coefficient pairs show which memory locations each butterfly reads and updates.
+
+    
+
+
+
+
+The operation is small, but it already contains the essential architecture: coefficient storage, a twiddle source, a butterfly, and a controller selecting pairs.
+
+The inverse transform reverses the representation change.
+
+To see its mathematics, let
+\[
+\omega=\psi^2.
+\]
+Then \(\omega\) is a primitive \(n\)-th root, and our natural-order transform can be written as
+\[
+\widetilde a_r
+=
+\sum_{j=0}^{n-1}(a_j\psi^j)\omega^{rj}.
+\]
+This is an ordinary finite-field transform of the “twisted” coefficients \(a_j\psi^j\).
+
+Its inverse is
+\[
+\boxed{
+a_j=
+\psi^{-j}n^{-1}
+\sum_{r=0}^{n-1}
+\widetilde a_r\omega^{-rj}
+\pmod q
+}.
+\]
+Here \(n^{-1}\) means the modular multiplicative inverse:
+\[
+n\,n^{-1}\equiv1\pmod q.
+\]
+The cancellation that makes this work is
+\[
+\sum_{r=0}^{n-1}\omega^{r(j-k)}
+=
+\begin{cases}
+n,&j=k,\\
+0,&j\ne k.
+\end{cases}
+\]
+Thus every unwanted coefficient cancels, leaving the desired coefficient multiplied by \(n\). The normalization removes that factor.
+
+For ML-DSA:
+\[
+\boxed{256^{-1}\bmod q=8\,347\,681}.
+\]
+The fast inverse uses butterflies in the reverse stage order and applies the final normalization.
+
+We can now finish a complete toy multiplication. Keep the same \(a(x)\), and choose
+\[
+b(x)=2+x+x^3.
+\]
+Transform both, multiply corresponding evaluations modulo 17, and apply the inverse. The resulting polynomial is
+\[
+\boxed{13+2x+4x^2+12x^3}.
+\]
+Direct multiplication confirms it. Before reduction:
+\[
+a(x)b(x)
+=
+2+5x+8x^2+12x^3+6x^4+3x^5+4x^6.
+\]
+Apply \(x^4=-1\):
+\[
+(2-6)+(5-3)x+(8-4)x^2+12x^3.
+\]
+Reduce coefficients modulo 17 to obtain the same result.
+
+That is the complete reason NTT multiplication works.
+The 256-point ML-DSA transform uses exactly the same butterfly structure.
+
+It has
+\[
+\log_2 256=8\text{ stages}.
+\]
+Every stage performs
+\[
+256/2=128\text{ butterflies}.
+\]
+Therefore:
+\[
+\boxed{8\cdot128=1024\text{ butterflies per forward transform}}.
+\]
+The coefficient-pair distance runs through
+\[
+128,\;64,\;32,\;16,\;8,\;4,\;2,\;1.
+\]
+At distance 128, the pairs are
+\[
+(0,128),(1,129),\ldots,(127,255).
+\]
+At distance 64, the transform processes two groups, each with its own twiddle. The number of groups doubles at every stage.
+
+The twiddle sequence uses bit reversal:
+\[
+\operatorname{zetas}[m]
+=
+\psi^{\operatorname{BitRev}_8(m)}\bmod q.
+\]
+For example:
+\[
+1=\texttt{00000001}_2
+\quad\longrightarrow\quad
+\operatorname{BitRev}_8(1)=128.
+\]
+So the first twiddle is \(\psi^{128}\), as predicted by the factorization.
+
+A clear mathematical version of the forward algorithm is:
+def ntt(a):
+    q = 8380417
+    psi = 1753
+    a = [x % q for x in a]
+    assert len(a) == 256
+
+    m = 0
+    for distance in (128, 64, 32, 16, 8, 4, 2, 1):
+        for start in range(0, 256, 2 * distance):
+            m += 1
+            exponent = int(f"{m:08b}"[::-1], 2)
+            twiddle = pow(psi, exponent, q)
+
+            for j in range(start, start + distance):
+                u = a[j]
+                t = twiddle * a[j + distance] % q
+                a[j] = (u + t) % q
+                a[j + distance] = (u - t) % q
+
+    return a
+This is useful as a mathematical model. A hardware design would store the twiddles in ROM and implement modular reduction explicitly.
+
+The output at array position \(i\) corresponds to
+\[
+\boxed{
+\widehat a[i]
+=
+a\!\left(\psi^{2\operatorname{BitRev}_8(i)+1}\right)
+}.
+\]
+Both operands use the same ordering, so their entries can still be multiplied directly. The corresponding inverse expects this ordering. No separate reorder is needed between matching forward, pointwise, and inverse operations.
+
+These stage and ordering rules are specified in FIPS 204’s NTT algorithms. FIPS 204, Algorithms 41–43
+
+The operation-count improvement is substantial, but it is not itself a measured hardware speedup.
+
+A direct multiplication of two 256-coefficient polynomials uses
+\[
+256^2=65536
+\]
+coefficient multiplications.
+
+A straightforward transform-based multiplication nominally uses:
+Calculation	Modular multiplications
+Two forward transforms	2048
+Pointwise multiplication	256
+Inverse butterfly stages	1024
+Inverse normalization	256
+Total	3584
+
+
+This count omits additions, memory operations, and implementation-specific simplifications.
+
+For your project, the software baseline already uses an NTT. Your accelerator will improve how efficiently that transform executes through dedicated arithmetic, memory organization, and possibly parallelism.
+ML-DSA gains additional efficiency by keeping intermediate calculations in the NTT representation.
+
+Consider one output of the matrix-vector product:
+\[
+w_i=\sum_{j=0}^{3}A_{i,j}y_j.
+\]
+Linearity and the multiplication property give
+\[
+\boxed{
+\widehat w_i[r]
+=
+\sum_{j=0}^{3}
+\widehat A_{i,j}[r]\widehat y_j[r]
+\pmod q
+}.
+\]
+The implementation can therefore:
+1. Transform the four \(y_j\) polynomials.
+2. Perform the 16 pointwise polynomial products.
+3. Add the products within each output row while still in NTT form.
+4. Apply only four inverse transforms, one per output polynomial.
+It does not need an inverse transform after every individual polynomial product.
+
+There is another useful detail: the standard generates \(\widehat{\mathbf A}\) directly from \(\rho\). It samples the stored NTT representation, so generating the matrix does not require 16 additional forward transforms.
+
+This is valid because the NTT is an invertible mapping. The corresponding coefficient-domain matrix exists implicitly. FIPS 204, Section 6.1
+
+For verification, both large terms can be combined before the inverse:
+\[
+\boxed{
+\widehat u_i[r]
+=
+\sum_{j=0}^{3}
+\widehat A_{i,j}[r]\widehat z_j[r]
+-
+\widehat c[r]\widehat{(2^{13}t_{1,i})}[r]
+\pmod q
+}.
+\]
+Then:
+\[
+u_i=\operatorname{INTT}(\widehat u_i).
+\]
+This is the exact arithmetic path your secure-boot verifier needs to accelerate.
+
+Without cached transforms, that expression involves:
+- four forward transforms for \(\mathbf z\);
+- one for \(c\);
+- four for \(2^{13}\mathbf t_1\);
+- four inverse transforms for the output;
+- \(256\cdot4\cdot(4+1)=5120\) pointwise scalar multiplications.
+Caching public-key-dependent data can reduce repeated work.
+
+This also explains why an accelerator supporting forward NTT, inverse NTT, and pointwise multiply-accumulate can cover more of the verification path than a forward-only transform block.
+
+Some challenge products involve a sparse \(c\), so specialized sparse multiplication is another possible design choice. The NTT gives the standard a common arithmetic path for these products.
+There is one implementation detail you must understand before comparing RTL with the Dilithium C reference: Montgomery arithmetic.
+
+Two separate representation choices are involved:
+- Coefficient versus NTT representation: how the polynomial is represented.
+- Ordinary versus Montgomery representation: how each modular scalar is represented.
+An NTT value does not automatically imply a Montgomery-scaled value.
+
+Let
+\[
+R=2^{32}.
+\]
+Montgomery reduction computes a value congruent to
+\[
+\boxed{\operatorname{MontReduce}(T)\equiv TR^{-1}\pmod q}.
+\]
+Therefore:
+\[
+\operatorname{MontReduce}(ab)
+\equiv abR^{-1}\pmod q.
+\]
+It includes a scaling factor. You must track that factor.
+
+The reference implementation stores its butterfly twiddles scaled by \(R\):
+\[
+z_{\text{stored}}=zR\bmod q.
+\]
+Consequently,
+\[
+\operatorname{MontReduce}(z_{\text{stored}}v)
+=
+(zR)vR^{-1}
+\equiv zv\pmod q.
+\]
+The scale cancels during the butterfly multiplication.
+
+For example, the first ordinary ML-DSA twiddle is
+\[
+1753^{128}\bmod q=4\,808\,194.
+\]
+Its Montgomery-scaled version is
+\[
+4\,808\,194\cdot2^{32}\bmod q=25847,
+\]
+which is the first used entry in the C reference’s twiddle table.
+
+So a constant that initially looks unrelated to the mathematical root may simply be a different representation of it.
+
+The reference inverse function is named invntt_tomont. Mathematically, its output includes an extra factor \(R\). A typical multiplication sequence balances the factors as follows:
+\[
+\widehat a=\operatorname{NTT}(a),
+\qquad
+\widehat b=\operatorname{NTT}(b),
+\]
+\[
+\widehat p_i=
+\operatorname{MontReduce}(\widehat a_i\widehat b_i)
+\equiv\widehat a_i\widehat b_iR^{-1},
+\]
+followed by
+\[
+\operatorname{invntt\_tomont}(\widehat p)
+=
+R\operatorname{INTT}(\widehat p)
+=
+ab.
+\]
+This is why the reference uses a final inverse constant of 41978, representing \(R^2/256\bmod q\), rather than the ordinary mathematical inverse of 256. The routines also specify input bounds that must be respected. Dilithium NTT implementation, modular reduction implementation
+
+A second difference is lazy reduction. The C forward transform does not reduce after every addition and subtraction. Intermediate values can be negative or outside \([0,q-1]\), while remaining valid representatives modulo \(q\).
+
+Thus hardware and software may produce different raw integers that represent the same mathematical coefficient. Correct comparison requires agreement on ordering, scaling, and normalization.
+For your hardware design, the mathematics now translates into concrete requirements.
+
+A straightforward butterfly needs two coefficients and one twiddle, and produces two updated coefficients:
+\[
+(u,v,z)\longmapsto(u+zv,\;u-zv)\pmod q.
+\]
+For canonical coefficients:
+- Each coefficient fits in 23 unsigned bits because \(q<2^{23}\).
+- An unreduced sum needs up to 24 bits.
+- A full product needs up to 46 bits.
+- Signed or lazily reduced intermediate values require separately derived bounds.
+The controller must generate the stage distance, group boundaries, coefficient addresses, and twiddle index. Memory must support the required two reads and two writes per butterfly, possibly across several cycles.
+
+Therefore, 1024 butterflies does not automatically mean 1024 clock cycles. Multiplier latency, memory ports, pipeline dependencies, and control overhead determine the actual latency.
+
+The NTT also does not eliminate the rest of ML-DSA. SHAKE, sampling, rounding, hint processing, encoding, and bound checks remain necessary. And the NTT does not expose the private key: it is a public invertible change of representation, while the unknown error and small-secret constraints remain.
+
+For a first mathematical reference and later RTL verification, the most useful properties are:
+\[
+\operatorname{INTT}(\operatorname{NTT}(a))=a,
+\]
+and
+\[
+\operatorname{INTT}
+\bigl(\operatorname{NTT}(a)\odot\operatorname{NTT}(b)\bigr)
+=
+ab\bmod(x^{256}+1,q).
+\]
+Use these with the mathematical transform conventions. When testing the C reference routines, account for their Montgomery factors and permitted input ranges.
+
+At this point, the two equations you should be able to derive yourself are
+\[
+\boxed{
+\mathbf A\mathbf z-c\,2^{13}\mathbf t_1
+=
+\mathbf w-c\mathbf s_2+c\mathbf t_0
+}
+\]
+and
+\[
+\boxed{
+ab\bmod(x^{256}+1,q)
+=
+\operatorname{INTT}
+\bigl(\operatorname{NTT}(a)\odot\operatorname{NTT}(b)\bigr)
+}.
+\]
+The first explains what the ML-DSA verifier reconstructs. The second explains how your accelerator can make that reconstruction faster.

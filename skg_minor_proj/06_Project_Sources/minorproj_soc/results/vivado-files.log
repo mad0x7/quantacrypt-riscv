@@ -1,0 +1,44 @@
+python3 tools/build_rtl.py vivado
+Running: /home/shaunak08/riscv-project/ibex/.venv311/bin/fusesoc --cores-root=/tmp/minorproj_soc run --target=synth --build-root=/tmp/minorproj_soc/build/vivado --setup --no-export local:quantacrypt:secure_soc:1.0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:flop:0 selected lowrisc:prim_generic:flop:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:and2:0 selected lowrisc:prim_xilinx:and2:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:buf:0 selected lowrisc:prim_xilinx:buf:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:clock_gating:0 selected lowrisc:prim_xilinx:clock_gating:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:clock_mux2:0 selected lowrisc:prim_generic:clock_mux2:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:ram_1p:0 selected lowrisc:prim_generic:ram_1p:0
+WARNING: Non-deterministic selection of virtual core lowrisc:prim:flop_2sync:0 selected lowrisc:prim_generic:flop_2sync:0
+INFO: Preparing lowrisc:dv:dv_fcov_macros:0
+INFO: Preparing lowrisc:ibex:ibex_pkg:0.1
+INFO: Preparing lowrisc:prim:assert:0.1
+INFO: Preparing lowrisc:prim:cipher_pkg:0.1
+INFO: Preparing lowrisc:prim_generic:flop:0
+INFO: Preparing lowrisc:prim_generic:ram_1p_pkg:0
+INFO: Preparing lowrisc:prim:secded:0.1
+INFO: Preparing lowrisc:prim:util_get_scramble_params:0
+INFO: Preparing lowrisc:prim:util_memload:0
+INFO: Preparing lowrisc:prim_xilinx:and2:0
+INFO: Preparing lowrisc:prim_xilinx:buf:0
+INFO: Preparing lowrisc:prim_xilinx:clock_gating:0
+INFO: Preparing lowrisc:tool:check_tool_requirements:0.1
+INFO: Preparing lowrisc:ibex:ibex_icache:0.1
+INFO: Preparing lowrisc:prim:cdc_rand_delay:0
+INFO: Preparing lowrisc:prim:cipher:0
+INFO: Preparing lowrisc:prim:count:0
+INFO: Preparing lowrisc:prim_generic:clock_mux2:0
+INFO: Preparing lowrisc:prim_generic:ram_1p:0
+INFO: Preparing lowrisc:prim:lfsr:0.1
+INFO: Preparing lowrisc:prim:mubi_pkg:0.1
+INFO: Preparing lowrisc:prim:util:0.1
+INFO: Preparing pulp-platform:common_cells:common_cells:0.1
+INFO: Preparing lowrisc:prim_generic:flop_2sync:0
+INFO: Preparing lowrisc:prim:mubi:0.1
+INFO: Preparing lowrisc:prim:onehot:0
+INFO: Preparing lowrisc:prim:ram_1p_adv:0.1
+INFO: Preparing lowrisc:ibex:ibex_core:0.1
+INFO: Preparing lowrisc:prim:fifo:0
+INFO: Preparing lowrisc:prim:ram_1p_scr:0.1
+INFO: Preparing lowrisc:ibex:ibex_top:0.1
+INFO: Preparing local:quantacrypt:secure_soc:1.0
+WARNING: This backend is deprecated and will eventually be removed. Please migrate to the flow API instead.  See https://edalize.readthedocs.io/en/latest/ref/migrations.html#migrating-from-the-tool-api-to-the-flow-api for more details.
+INFO: Setting up project
+Vivado source inventory: 132 RTL, 2 XDC, 2 include dirs

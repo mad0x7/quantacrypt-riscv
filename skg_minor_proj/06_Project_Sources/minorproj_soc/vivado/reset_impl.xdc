@@ -1,0 +1,13 @@
+set_false_path -through [get_pins u_clock/u_mmcm/LOCKED] -to [get_cells -hier -filter {NAME =~ u_clock/rst_sync_reg* && ASYNC_REG == TRUE}]
+set_false_path -through [get_pins u_startup/EOS] -to [get_cells -hier -filter {NAME =~ u_clock/rst_sync_reg* && ASYNC_REG == TRUE}]
+
+set_load 5.000 [all_outputs]
+set_property LOAD 5 [get_ports flash_cs_n]
+set_property LOAD 5 [get_ports flash_hold_n]
+set_property LOAD 5 [get_ports flash_mosi]
+set_property LOAD 5 [get_ports flash_wp_n]
+set_property LOAD 5 [get_ports {led[0]}]
+set_property LOAD 5 [get_ports {led[1]}]
+set_property LOAD 5 [get_ports {led[2]}]
+set_property LOAD 5 [get_ports {led[3]}]
+set_property LOAD 5 [get_ports uart_tx]

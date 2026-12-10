@@ -1,0 +1,298 @@
+Running host_unit_tests
+test_corruption_and_short_write_lock_transport (test_host.HostTests.test_corruption_and_short_write_lock_transport) ... ok
+test_fragmented_reply_and_complete_transaction_order (test_host.HostTests.test_fragmented_reply_and_complete_transaction_order) ... ok
+test_mmio_and_packet_rejections_are_not_retried (test_host.HostTests.test_mmio_and_packet_rejections_are_not_retried) ... ok
+test_nonfinite_timeout_rejected (test_host.HostTests.test_nonfinite_timeout_rejected) ... ok
+test_packet_wire_examples (test_host.HostTests.test_packet_wire_examples) ... ok
+test_response_validation (test_host.HostTests.test_response_validation) ... ok
+test_timeout_no_retry_and_transport_locks (test_host.HostTests.test_timeout_no_retry_and_transport_locks) ... ok
+test_validation_before_serial_side_effects (test_host.HostTests.test_validation_before_serial_side_effects) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.015s
+
+OK
+
+Running iverilog_version
+Icarus Verilog version 12.0 (stable) ()
+
+Copyright (c) 2000-2021 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+Icarus Verilog Preprocessor version 12.0 (stable) ()
+
+Copyright (c) 1999-2021 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+Icarus Verilog Parser/Elaborator version 12.0 (stable) ()
+
+Copyright (c) 1998-2021 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+ FLAGS DLL vvp.tgt
+vvp.tgt: Icarus Verilog VVP Code Generator 12.0 (stable) ()
+
+Copyright (c) 2001-2021 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+
+Running core_regression
+Running generate_vectors
+Generated 24 independently checked NTT/INTT cases and twiddle ROM.
+Running reference
+test_compiled_pinned_c_forward_and_inverse (test_reference.PinnedCReferenceTests.test_compiled_pinned_c_forward_and_inverse) ... ok
+test_arithmetic_sharing_linearity (test_reference.ReferenceTests.test_arithmetic_sharing_linearity) ... ok
+test_bad_length_rejected (test_reference.ReferenceTests.test_bad_length_rejected) ... ok
+test_checked_in_rom (test_reference.ReferenceTests.test_checked_in_rom) ... ok
+test_field_and_roots (test_reference.ReferenceTests.test_field_and_roots) ... ok
+test_forward_against_independent_evaluation (test_reference.ReferenceTests.test_forward_against_independent_evaluation) ... ok
+test_generated_vector_integrity (test_reference.ReferenceTests.test_generated_vector_integrity) ... ok
+test_inverse_against_independent_interpolation (test_reference.ReferenceTests.test_inverse_against_independent_interpolation) ... ok
+test_negacyclic_multiplication (test_reference.ReferenceTests.test_negacyclic_multiplication) ... ok
+test_pinned_dilithium_twiddles (test_reference.ReferenceTests.test_pinned_dilithium_twiddles) ... ok
+test_round_trips (test_reference.ReferenceTests.test_round_trips) ... ok
+test_three_fold_reducer (test_reference.ReferenceTests.test_three_fold_reducer) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.288s
+
+OK
+Running iverilog_version
+Icarus Verilog version 12.0 (stable) ()
+
+Copyright (c) 2000-2021 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+Icarus Verilog Preprocessor version 12.0 (stable) ()
+
+Copyright (c) 1999-2021 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+Icarus Verilog Parser/Elaborator version 12.0 (stable) ()
+
+Copyright (c) 1998-2021 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+ FLAGS DLL vvp.tgt
+vvp.tgt: Icarus Verilog VVP Code Generator 12.0 (stable) ()
+
+Copyright (c) 2001-2021 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+Running vvp_version
+Icarus Verilog runtime version 12.0 (stable) ()
+
+Copyright (c) 2001-2021 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+Running compile_tb_modmul
+
+Running simulate_tb_modmul
+PASS tb_modmul: 17123 pipeline results, 20142 add/sub/full-width reductions
+tb/tb_modmul.sv:84: $finish called at 200590000 (1ps)
+Running compile_tb_ntt_accelerator
+
+Running simulate_tb_ntt_accelerator
+PASS core case=0 mode=0 masked=1 cycles=6144
+PASS core case=1 mode=1 masked=1 cycles=7680
+PASS core case=2 mode=0 masked=1 cycles=6144
+PASS core case=3 mode=1 masked=1 cycles=7680
+PASS core case=4 mode=0 masked=1 cycles=6144
+PASS core case=5 mode=1 masked=1 cycles=7680
+PASS core case=6 mode=0 masked=1 cycles=6144
+PASS core case=7 mode=1 masked=1 cycles=7680
+PASS core case=8 mode=0 masked=1 cycles=6144
+PASS core case=9 mode=1 masked=1 cycles=7680
+PASS core case=10 mode=0 masked=1 cycles=6144
+PASS core case=11 mode=1 masked=1 cycles=7680
+PASS core case=12 mode=0 masked=1 cycles=6144
+PASS core case=13 mode=1 masked=1 cycles=7680
+PASS core case=14 mode=0 masked=1 cycles=6144
+PASS core case=15 mode=1 masked=1 cycles=7680
+PASS core case=16 mode=0 masked=1 cycles=6144
+PASS core case=17 mode=1 masked=1 cycles=7680
+PASS core case=18 mode=0 masked=1 cycles=6144
+PASS core case=19 mode=1 masked=1 cycles=7680
+PASS core case=20 mode=0 masked=1 cycles=6144
+PASS core case=21 mode=1 masked=1 cycles=7680
+PASS core case=22 mode=0 masked=1 cycles=6144
+PASS core case=23 mode=1 masked=1 cycles=7680
+PASS core case=100 mode=0 masked=1 cycles=6144
+PASS core case=101 mode=0 masked=1 cycles=6144
+PASS core case=102 mode=0 masked=0 cycles=6144
+PASS core case=200 mode=0 masked=1 cycles=6144
+PASS core case=201 mode=0 masked=1 cycles=6144
+PASS core case=202 mode=1 masked=1 cycles=7680
+PASS core case=210 mode=0 masked=1 cycles=6144
+PASS core case=211 mode=1 masked=1 cycles=7680
+PASS core case=300 mode=0 masked=1 cycles=6144
+PASS tb_ntt_accelerator: 33 complete transforms; sharewise/vector correctness, fixed traces, protocol and zeroization
+tb/tb_ntt_accelerator.sv:512: $finish called at 2633436000 (1ps)
+Running compile_tb_mmio
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+Running simulate_tb_mmio
+PASS tb_mmio: 14514 checked responses, forward/inverse and protocol recovery
+tb/tb_mmio.sv:227: $finish called at 290400000 (1ps)
+Running verilator_lint
+- V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
+- Verilator: Built from 0.114 MB sources in 6 modules, into 0.257 MB in 5 C++ files needing 0.000 MB
+- Verilator: Walltime 0.016 s (elab=0.001, cvt=0.008, bld=0.000); cpu 0.016 s on 1 threads; alloced 9.980 MB
+Running driver_compile
+
+Report: build/verification_report.json
+
+Running compile_tb_ntt_uart_bridge
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+Running simulate_tb_ntt_uart_bridge
+INFO tb_ntt_uart_bridge: starting pin-level serial regression
+INFO tb_ntt_uart_bridge: checking transform mode=0
+INFO tb_ntt_uart_bridge: checking transform mode=1
+PASS tb_ntt_uart_bridge: 2091 serial responses, 2080 MMIO edges, forward/inverse lanes, corruption/timeouts/reset
+fpga/tb/tb_ntt_uart_bridge.sv:225: $finish called at 215339980000 (1ps)
+
+Running compile_tb_ntt_uart_phy
+
+Running simulate_tb_ntt_uart_phy
+INFO tb_ntt_uart_phy: starting production-baud UART regression
+PASS tb_ntt_uart_phy: 13 byte checks, production divisor 217, baud mismatch, glitch/break/framing/reset
+fpga/tb/tb_ntt_uart_phy.sv:116: $finish called at 1791360000 (1ps)
+
+Running compile_tb_ntt_fpga_clock_reset
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/ntt_mmio.sv:40: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+Running simulate_tb_ntt_fpga_clock_reset
+INFO tb_ntt_fpga_clock_reset: starting clock/reset wiring regression
+PASS tb_ntt_fpga_clock_reset: 276 clock periods, startup/reset/lock-loss wiring (simplified primitives only)
+fpga/tb/tb_ntt_fpga_clock_reset.sv:74: $finish called at 11655000 (1ps)
+
+Report: /home/shaunak08/minor_project_fpga/ntt_accelerator_standalone/build/fpga/fpga_verification_report.json

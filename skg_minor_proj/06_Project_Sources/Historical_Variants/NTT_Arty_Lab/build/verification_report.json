@@ -1,0 +1,213 @@
+{
+  "started_utc": "2026-11-15T16:59:41Z",
+  "scope": "rtl_regression",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "generate_vectors",
+      "status": "PASS",
+      "seconds": 1.436,
+      "command": [
+        "/usr/bin/python3",
+        "tools/generate_vectors.py"
+      ],
+      "log": "build/logs/generate_vectors.log"
+    },
+    {
+      "name": "reference",
+      "status": "PASS",
+      "seconds": 3.397,
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "log": "build/logs/reference.log"
+    },
+    {
+      "name": "iverilog_version",
+      "status": "PASS",
+      "seconds": 0.229,
+      "command": [
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/tools/iverilog/usr/bin/iverilog",
+        "-B",
+        "build/tools/iverilog/usr/lib/x86_64-linux-gnu/ivl",
+        "-V"
+      ],
+      "log": "build/logs/iverilog_version.log"
+    },
+    {
+      "name": "vvp_version",
+      "status": "PASS",
+      "seconds": 0.177,
+      "command": [
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/tools/iverilog/usr/bin/vvp",
+        "-V"
+      ],
+      "log": "build/logs/vvp_version.log"
+    },
+    {
+      "name": "compile_tb_modmul",
+      "status": "PASS",
+      "seconds": 1.843,
+      "command": [
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/tools/iverilog/usr/bin/iverilog",
+        "-g2012",
+        "-Wall",
+        "-Ibuild/vectors",
+        "-s",
+        "tb_modmul",
+        "-o",
+        "build/tb_modmul.vvp",
+        "-B",
+        "build/tools/iverilog/usr/lib/x86_64-linux-gnu/ivl",
+        "rtl/ntt_pkg.sv",
+        "rtl/ntt_modmul.sv",
+        "rtl/ntt_twiddle_rom.sv",
+        "rtl/ntt_accelerator.sv",
+        "rtl/ntt_mmio.sv",
+        "tb/tb_modmul.sv"
+      ],
+      "log": "build/logs/compile_tb_modmul.log"
+    },
+    {
+      "name": "simulate_tb_modmul",
+      "status": "PASS",
+      "seconds": 2.23,
+      "command": [
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/tools/iverilog/usr/bin/vvp",
+        "build/tb_modmul.vvp"
+      ],
+      "log": "build/logs/simulate_tb_modmul.log"
+    },
+    {
+      "name": "compile_tb_ntt_accelerator",
+      "status": "PASS",
+      "seconds": 1.075,
+      "command": [
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/tools/iverilog/usr/bin/iverilog",
+        "-g2012",
+        "-Wall",
+        "-Ibuild/vectors",
+        "-s",
+        "tb_ntt_accelerator",
+        "-o",
+        "build/tb_ntt_accelerator.vvp",
+        "-B",
+        "build/tools/iverilog/usr/lib/x86_64-linux-gnu/ivl",
+        "rtl/ntt_pkg.sv",
+        "rtl/ntt_modmul.sv",
+        "rtl/ntt_twiddle_rom.sv",
+        "rtl/ntt_accelerator.sv",
+        "rtl/ntt_mmio.sv",
+        "tb/tb_ntt_accelerator.sv"
+      ],
+      "log": "build/logs/compile_tb_ntt_accelerator.log"
+    },
+    {
+      "name": "simulate_tb_ntt_accelerator",
+      "status": "PASS",
+      "seconds": 12.405,
+      "command": [
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/tools/iverilog/usr/bin/vvp",
+        "build/tb_ntt_accelerator.vvp"
+      ],
+      "log": "build/logs/simulate_tb_ntt_accelerator.log"
+    },
+    {
+      "name": "compile_tb_mmio",
+      "status": "PASS",
+      "seconds": 0.551,
+      "command": [
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/tools/iverilog/usr/bin/iverilog",
+        "-g2012",
+        "-Wall",
+        "-Ibuild/vectors",
+        "-s",
+        "tb_mmio",
+        "-o",
+        "build/tb_mmio.vvp",
+        "-B",
+        "build/tools/iverilog/usr/lib/x86_64-linux-gnu/ivl",
+        "rtl/ntt_pkg.sv",
+        "rtl/ntt_modmul.sv",
+        "rtl/ntt_twiddle_rom.sv",
+        "rtl/ntt_accelerator.sv",
+        "rtl/ntt_mmio.sv",
+        "tb/tb_mmio.sv"
+      ],
+      "log": "build/logs/compile_tb_mmio.log"
+    },
+    {
+      "name": "simulate_tb_mmio",
+      "status": "PASS",
+      "seconds": 1.356,
+      "command": [
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/tools/iverilog/usr/bin/vvp",
+        "build/tb_mmio.vvp"
+      ],
+      "log": "build/logs/simulate_tb_mmio.log"
+    },
+    {
+      "name": "verilator_lint",
+      "status": "NOT_RUN",
+      "reason": "Verilator is not installed."
+    },
+    {
+      "name": "driver_compile",
+      "status": "PASS",
+      "seconds": 0.12,
+      "command": [
+        "/usr/bin/gcc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-fsyntax-only",
+        "-Isw",
+        "/mnt/c/Users/Dell/Desktop/minor project/ntt_accelerator/build/driver_compile.c"
+      ],
+      "log": "build/logs/driver_compile.log"
+    }
+  ],
+  "source_sha256": {
+    "fpga/host/ntt_fpga.py": "7d4aa663724cfbd4e6191f97d45234158f5118512710eee86ee6b53956bac7a6",
+    "fpga/host/tests/test_host.py": "a92cf4a156eabed5d664def2b87e1808c611fc66cc33e7536d3d92b34363fcaa",
+    "fpga/rtl/ntt_fpga_clock_reset.sv": "ce5c23f56b2899f11f4b9ec02cb5e95861fbd9274f1f4c112fe8e993fe6f0f67",
+    "fpga/rtl/ntt_fpga_top.sv": "1564f566177de574b435040142993b165ece3b45aa1bf8e61a9ca22d528b447a",
+    "fpga/rtl/ntt_uart_bridge.sv": "4913448b233d972681f3ac7f5a2ede262f1e47d029d9a3bf7f4aeb0d5a4e89c8",
+    "fpga/rtl/ntt_uart_rx.sv": "59326d05ce033f760929789a660714dc6feada05016cf3b118dd2564ce543976",
+    "fpga/rtl/ntt_uart_tx.sv": "e0e7ce0ca2f05164b6f4b8fd72be6f2cd2c5d0f40c9edbdcd5269c8aca6ead7f",
+    "fpga/tb/tb_ntt_fpga_clock_reset.sv": "ccbcd723f14be70cf49a804a5eb00126c6960cb32480a98310090db93411f868",
+    "fpga/tb/tb_ntt_uart_bridge.sv": "e72bba3bddb37dcc7aabb53f4d45ae5e26d48bdd5b6e8a113dccc002e7d07e54",
+    "fpga/tb/tb_ntt_uart_phy.sv": "8eb3d2e83fb480020439e1cd6fdc428b94174d3c2a82632060a1db7715cdc6fe",
+    "fpga/tb/xilinx_clock_sim_models.sv": "78e1b4014888648c1200e84f1bafd53a73ecda16b3e55d8fbb2245d83365d0c1",
+    "rtl/ntt_accelerator.sv": "bef7a28de0cfcdffee5275208a258335e429f305c4708ef33ee28d2cbd717918",
+    "rtl/ntt_mmio.sv": "fcaf14f2bbbe8bb521de21c4956e17288e41bb40dad7d9cffe5b07a3a0ffab52",
+    "rtl/ntt_modmul.sv": "ec71c1ad834d806b89f33cc1cc61eb21de026bbda105b171fb4c2dbac33d82bd",
+    "rtl/ntt_pkg.sv": "4489fc52a6477daa7edce7d54038d73e6dbad09605c006a5aaa297c2e0338bfb",
+    "rtl/ntt_twiddle_rom.sv": "12d0e5c7851a7946b614e411c91c1fea6d4013df82c6be19a59ca2a415cebbb2",
+    "sw/ntt_accelerator.h": "8a8a9516b59548f629c5d1a046377675fb8fe952d2307af7a5ca000481dc5719",
+    "tb/tb_mmio.sv": "2dca525e7e8602c3a83e715d5729afe2655afff450fdf3e8968722f4e807a9f1",
+    "tb/tb_modmul.sv": "fe6c8103cb34206a4c4c58bc9e74b8b19e8331c80f5b21a4171f7e8657f6d28f",
+    "tb/tb_ntt_accelerator.sv": "f5ba9953ffb9c46d340293d12cfb744565709e0a537d84ab71feb9a34455e1cb",
+    "tests/reference_dilithium/config.h": "92e97e7c390b3cb95be2d11c8e98fd7cb93879fc730d19373d6d69c0419556a4",
+    "tests/reference_dilithium/ntt.c": "18e62693c22d4bc37260b557103aecd7fffa74be301569e7241d8403504e3061",
+    "tests/reference_dilithium/ntt.h": "e0ec661ec23b124f6cf1f7ad7165d1286386f9f4ae6d23ca48ccac8469d94ab2",
+    "tests/reference_dilithium/params.h": "7f502697a69bbf5674d529db5fb8a937f4287576e08f7b0580c5646d5fe3e726",
+    "tests/reference_dilithium/reduce.c": "cfc6d557ca9b99eadbd848788a8d5ddc7f087dfa28464a06d2883b3a9918cdbf",
+    "tests/reference_dilithium/reduce.h": "37462804fe2d42956e8d0fc0027db55d721c3338ab99cdd967fbad67d0950fa3",
+    "tests/test_reference.py": "a167d8a13d4a2871955563b33af72bd406e7d15d36e19d71adb1a7ff14eee79b",
+    "tools/explain_accelerator.py": "4d0e901eb0b2348d86fad686b05e330aa81235171119b970dece4e9e2ef73236",
+    "tools/generate_vectors.py": "ad4cea2c1c1e27109f602502bfa857650608049822ece5c067684f9061d9e19a",
+    "tools/reference_model.py": "b903fa24d0b7443dde654e4b92dbe8253bc4b21ecf9f458eb122accf122dfe6b",
+    "tools/run_fpga_tests.py": "fb2a2afdce4786e1bd842d3919330d1a31f15565c12809d8679a6e904d812991",
+    "tools/run_tests.py": "46dabf3e1364772cde607eb5637d61fee9792441e7e49a3462a572d3ce7e4a33"
+  },
+  "limitation": "Functional RTL/control-trace verification, not synthesis, timing closure, physical leakage assessment, or full ML-DSA validation.",
+  "finished_utc": "2026-11-15T17:00:09Z"
+}

@@ -1,0 +1,48 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Nov 16 18:23:17 2026
+| Host         : SKG-DELL running 64-bit Ubuntu 26.04.1 LTS
+| Command      : report_methodology -file ntt_fpga_top_methodology_drc_routed.rpt -pb ntt_fpga_top_methodology_drc_routed.pb -rpx ntt_fpga_top_methodology_drc_routed.rpx
+| Design       : ntt_fpga_top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 2
++---------+----------+---------------------------------------------+--------+
+| Rule    | Severity | Description                                 | Checks |
++---------+----------+---------------------------------------------+--------+
+| LUTAR-1 | Warning  | LUT drives async reset alert                | 1      |
+| XDCB-5  | Warning  | Runtime inefficient way to find pin objects | 1      |
++---------+----------+---------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell u_clock_reset/release_q[2]_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) u_clock_reset/release_q_reg[0]/CLR, u_clock_reset/release_q_reg[1]/CLR
+u_clock_reset/release_q_reg[2]/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+XDCB-5#1 Warning
+Runtime inefficient way to find pin objects  
+The option '-to : [get_pins -hier -filter {NAME =~ */rx_meta_q_reg/D}]' of constraint 'set_false_path' uses inefficient query to find pin objects (see constraint position '2' in the Timing Constraint window in Vivado IDE). To reduce runtime, it is recommended to get the pins through the cell objects. Please refer to Using Constraints Guide (Constraints Efficiency). An example of optimal query is: get_pins -filter {REF_PIN_NAME=~yy*} -of_objects [get_cells -hierarchical xx*].
+Current XDC: /home/shaunak08/Desktop/ntt_arty_a7_100t_lab/ntt_accelerator/fpga/constraints/arty_a7_100t.xdc (Line: 28)
+Related violations: <none>
+
+

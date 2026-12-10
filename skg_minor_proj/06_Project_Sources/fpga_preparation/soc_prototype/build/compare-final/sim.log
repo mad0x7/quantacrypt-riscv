@@ -1,0 +1,91 @@
+Ibex ML-DSA-44 prototype clock_hz=25000000
+DEMO ONLY: public fixed seed/randomness
+MODE 00000000
+BENCH mode=00000000 op=keygen cycles=0x000000000049fc24
+PASS: keygen reference bytes
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000000 op=verify cycles=0x00000000004eb6c7
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000000 inv_calls=0x0000000000000000 convert=0x0000000000000000 driver=0x0000000000000000 map_clear=0x0000000000000000
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+BENCH mode=00000001 op=ntt_software cycles=0x00000000000136bc
+BENCH mode=00000001 op=ntt_offload_total cycles=0x000000000000cf98
+BENCH mode=00000001 op=intt_software cycles=0x0000000000015088
+BENCH mode=00000001 op=intt_offload_total cycles=0x000000000000ff98
+PASS: independent forward/inverse software comparison
+MODE 00000001
+BENCH mode=00000001 op=keygen cycles=0x0000000000485ca8
+PASS: keygen reference bytes
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000001 op=verify cycles=0x00000000004b0e85
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000082 inv_calls=0x0000000000000000 convert=0x00000000001b064c driver=0x0000000000381a76 map_clear=0x0000000000156850
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+MODE 00000002
+BENCH mode=00000002 op=keygen cycles=0x00000000004714e0
+PASS: keygen reference bytes
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000002 op=verify cycles=0x000000000049c677
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000082 inv_calls=0x0000000000000078 convert=0x000000000033e862 driver=0x00000000006f2c1e map_clear=0x00000000003c6310
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+ALL TESTS PASSED
+Boot 1 passed after 207408130 clocks.
+Ibex ML-DSA-44 prototype clock_hz=25000000
+DEMO ONLY: public fixed seed/randomness
+MODE 00000000
+BENCH mode=00000000 op=keygen cycles=0x000000000049fc24
+PASS: keygen reference bytes
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+BENCH mode=00000000 op=sign cycles=0x0000000000c678d3
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000000 op=verify cycles=0x00000000004eb6c7
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000000 inv_calls=0x0000000000000000 convert=0x0000000000000000 driver=0x0000000000000000 map_clear=0x0000000000000000
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+BENCH mode=00000001 op=ntt_software cycles=0x00000000000136bc
+BENCH mode=00000001 op=ntt_offload_total cycles=0x000000000000cf98
+BENCH mode=00000001 op=intt_software cycles=0x0000000000015088
+BENCH mode=00000001 op=intt_offload_total cycles=0x000000000000ff98
+PASS: independent forward/inverse software comparison
+MODE 00000001
+BENCH mode=00000001 op=keygen cycles=0x0000000000485ca8
+PASS: keygen reference bytes
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+BENCH mode=00000001 op=sign cycles=0x0000000000bb820b
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000001 op=verify cycles=0x00000000004b0e85
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000082 inv_calls=0x0000000000000000 convert=0x00000000001b064c driver=0x0000000000381a76 map_clear=0x0000000000156850
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+MODE 00000002
+BENCH mode=00000002 op=keygen cycles=0x00000000004714e0
+PASS: keygen reference bytes
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+BENCH mode=00000002 op=sign cycles=0x0000000000b143bf
+PASS: signature reference bytes (3 runs)
+BENCH mode=00000002 op=verify cycles=0x000000000049c677
+PASS: valid signature accepted
+PASS: message/signature/context/key tamper and malformed input rejection
+NTT_STATS fwd_calls=0x0000000000000082 inv_calls=0x0000000000000078 convert=0x000000000033e862 driver=0x00000000006f2c1e map_clear=0x00000000003c6310
+STACK used_bytes=0x000000000000cd38 reserve_bytes=0x00020000
+ALL TESTS PASSED
+Boot 2 passed after 207408130 clocks.
+PASS: two successful Ibex boots, including reset with retained RAM.
